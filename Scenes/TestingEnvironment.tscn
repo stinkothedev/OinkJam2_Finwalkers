@@ -1,0 +1,107 @@
+[gd_scene format=3 uid="uid://dkdxcv1ahpwr7"]
+
+[ext_resource type="Texture2D" uid="uid://s4b2ee6whe03" path="res://Art/TestingBackground.png" id="1_guown"]
+[ext_resource type="Script" uid="uid://malmm5orpeqm" path="res://Scenes/player_cam.gd" id="1_jegum"]
+[ext_resource type="Texture2D" uid="uid://b1ymh2buv3d80" path="res://Art/TestingBackground2.png" id="2_la7k2"]
+[ext_resource type="Texture2D" uid="uid://b1j7l2clonouh" path="res://Art/TestingBackground3.png" id="3_fkwth"]
+[ext_resource type="Texture2D" uid="uid://0u8ongwudbwq" path="res://Art/placeholder.png" id="5_f0bte"]
+[ext_resource type="Script" uid="uid://54hgb6qvyx1m" path="res://Scenes/timer_label.gd" id="6_f0bte"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_qk0xr"]
+font_size = 64
+
+[node name="Node2D" type="Node2D" unique_id=1552619959]
+
+[node name="MiddleEnv" type="Sprite2D" parent="." unique_id=914308634]
+texture_filter = 1
+scale = Vector2(4, 4)
+texture = ExtResource("1_guown")
+
+[node name="MiddleNode" type="Node2D" parent="MiddleEnv" unique_id=1290972170]
+
+[node name="LeftEnv" type="Sprite2D" parent="." unique_id=1967810658]
+texture_filter = 1
+position = Vector2(-1920, 0)
+scale = Vector2(4, 4)
+texture = ExtResource("2_la7k2")
+
+[node name="LeftNode" type="Node2D" parent="LeftEnv" unique_id=333678548]
+
+[node name="RightEnv" type="Sprite2D" parent="." unique_id=1859116324]
+texture_filter = 1
+position = Vector2(1920, 0)
+scale = Vector2(4, 4)
+texture = ExtResource("3_fkwth")
+
+[node name="RightNode" type="Node2D" parent="RightEnv" unique_id=1108067385]
+
+[node name="PlayerCam" type="Camera2D" parent="." unique_id=906582582]
+script = ExtResource("1_jegum")
+
+[node name="LeftRightButtons" type="Control" parent="PlayerCam" unique_id=1270247880]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PlayerCam/LeftRightButtons" unique_id=1073751659]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -36.0
+offset_bottom = 36.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 1600
+alignment = 1
+
+[node name="Left" type="Button" parent="PlayerCam/LeftRightButtons/HBoxContainer" unique_id=825496399]
+unique_name_in_owner = true
+layout_mode = 2
+icon = ExtResource("5_f0bte")
+
+[node name="Right" type="Button" parent="PlayerCam/LeftRightButtons/HBoxContainer" unique_id=2129033294]
+unique_name_in_owner = true
+layout_mode = 2
+icon = ExtResource("5_f0bte")
+
+[node name="Control" type="Control" parent="PlayerCam" unique_id=1805057109]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TimerLabel" type="Label" parent="PlayerCam/Control" unique_id=1059422238]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -63.5
+offset_top = -500.0
+offset_right = 63.5
+offset_bottom = -412.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "0:00"
+label_settings = SubResource("LabelSettings_qk0xr")
+horizontal_alignment = 1
+script = ExtResource("6_f0bte")
+
+[node name="Timer" type="Timer" parent="PlayerCam/Control" unique_id=814754477]
+autostart = true
+
+[connection signal="pressed" from="PlayerCam/LeftRightButtons/HBoxContainer/Left" to="PlayerCam" method="_on_left_pressed"]
+[connection signal="pressed" from="PlayerCam/LeftRightButtons/HBoxContainer/Right" to="PlayerCam" method="_on_right_pressed"]
+[connection signal="timeout" from="PlayerCam/Control/Timer" to="PlayerCam/Control/TimerLabel" method="_on_timer_timeout"]
