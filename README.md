@@ -109,3 +109,13 @@ Themes:
 | 'Glitch' (Happens randomly)         | Hard       |
 | Infected (slight green hue, sludge) | Hard       |
 | Wrong colors                        | Hard       |
+
+## Day 2 - 5/1
+
+- Added clicking functionality to fish
+- Added friendly/hostile fish
+- Added a progress bar under timer for oxygen
+- Added basic main menu
+- Added temporary photos from google for placeholders
+- Added slight lerp effect on room transition
+- Added error markers, for when player shoots the wrong fish
