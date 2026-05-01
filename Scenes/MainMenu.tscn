@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://c1ke7omglxx57"]
+
+[ext_resource type="Script" uid="uid://kjqbqdgr6uaj" path="res://Scenes/level_one_button.gd" id="1_tt5f1"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_bnhvo"]
+size = Vector3(100, 100, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_bnhvo"]
+font_size = 100
+font_color = Color(0, 0, 0.54901963, 1)
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_853f1"]
+
+[node name="MainMenu" type="Node2D" unique_id=1881833560]
+
+[node name="PlayerCam" type="Camera2D" parent="." unique_id=845027445]
+
+[node name="Artandstuff" type="Node" parent="." unique_id=515156275]
+
+[node name="Background" type="MeshInstance2D" parent="Artandstuff" unique_id=1406061445]
+visible = false
+position = Vector2(-13, -37)
+scale = Vector2(25.06, 13.7)
+mesh = SubResource("BoxMesh_bnhvo")
+
+[node name="Label" type="Label" parent="Artandstuff" unique_id=1661545039]
+offset_left = -648.0
+offset_top = -448.0
+offset_right = 650.0
+offset_bottom = -311.0
+text = "WELCOME TO FINWALKERS"
+label_settings = SubResource("LabelSettings_bnhvo")
+
+[node name="LevelOneButton" type="Button" parent="." unique_id=1124818395]
+offset_left = -808.0
+offset_top = 64.0
+offset_right = -600.0
+offset_bottom = 128.0
+text = "LEVEL ONE"
+icon = SubResource("PlaceholderTexture2D_853f1")
+script = ExtResource("1_tt5f1")
+
+[connection signal="pressed" from="LevelOneButton" to="LevelOneButton" method="_on_pressed"]
