@@ -119,3 +119,114 @@ Themes:
 - Added temporary photos from google for placeholders
 - Added slight lerp effect on room transition
 - Added error markers, for when player shoots the wrong fish
+
+## Day 3 - 5/2
+
+- Created more refined lists for game assets
+##### Finwalker Traits
+
+
+
+Sunlight = 0
+Twilight = 1
+Midnight = 2
+Abyss = 3
+Trenches = 4
+
+##### Environment List
+
+| Environment | Tileable? (Only Horizontally) | Dimensions (will be scaled up) | Themes                                 | Specific Notes                                                                                           | Light?          | Depth Number |
+| ----------- | ----------------------------- | ------------------------------ | -------------------------------------- | -------------------------------------------------------------------------------------------------------- | --------------- | ------------ |
+| Sunlight    | Yes                           | 480x270                        | Bright, sunny happy                    | Maybe there is no sand/ground visible? Only water                                                        | Sunlight        | 0            |
+| Twilight    | Yes                           | 480x270                        | Gleamy, Sparkling, Dimmed              | Can start experimenting with ground/ocean floor                                                          | Dimmed Sunlight | 1            |
+| Midnight    | Yes                           | 480x270                        | Dull, almost boring, not much activity | This layer should have barely any light, this is the last level before the player will have 'flashlight' | Low Light       | 2            |
+| Abyss       | Yes                           | 480x270                        | Caves, cliffs, gloomy and dark         |                                                                                                          | None            | 3            |
+| Trenches    | Yes                           | 480x270                        | Unsettling. Ocean Floor.               |                                                                                                          | None            | 4            |
+
+##### Fish List
+
+| Fish                  | Dimension   | Top Layer | Bottom Layer |     |
+| --------------------- | ----------- | --------- | ------------ | --- |
+| Humpback Whale        | x64         | Sunlight  | Sunlight     |     |
+| Clownfish             | x32         | Sunlight  | Sunlight     |     |
+| Sardine               | x32         | Sunlight  | Twilight     |     |
+| Tilapia               | x32         | Sunlight  | Twilight     |     |
+| Herring               | x32         | Sunlight  | Twilight     |     |
+| Nautilus              | x32         | Sunlight  | Twilight     |     |
+| Carp                  | x32/x64     | Sunlight  | Twilight     |     |
+| Capelin               | x32         | Sunlight  | Twilight     |     |
+| Pollock               | x32         | Sunlight  | Twilight     |     |
+| Sea Horse             | x32         | Sunlight  | Twilight     |     |
+| Sea Turtle            | x32         | Sunlight  | Twilight     |     |
+| Wahoo                 | x32         | Sunlight  | Twilight     |     |
+| Great White Shark     | x32/x64     | Sunlight  | Twilight     |     |
+| Blue Tang             | x32         | Sunlight  | Twilight     |     |
+| Stingray              | x32/x64     | Sunlight  | Twilight     |     |
+| Surgeon Fish          | x32         | Sunlight  | Twilight     |     |
+| Lobster               | x32         | Sunlight  | Midnight     |     |
+| Crab                  | x32         | Sunlight  | Midnight     |     |
+| Lantern Fish          | x32         | Twilight  | Midnight     |     |
+| Vampire Squid         | x32         | Twilight  | Midnight     |     |
+| Gigantocypris         | x32         | Twilight  | Midnight     |     |
+| Swordfish             | x64         | Twilight  | Midnight     |     |
+| Wolf Eel              | x64         | Twilight  | Midnight     |     |
+| Catshark              | x64         | Twilight  | Midnight     |     |
+| Hogfish               | x32         | Twilight  | Midnight     |     |
+| Tomopteris Worm       | x32         | Twilight  | Abyss        |     |
+| Bristlemouth          | x32         | Twilight  | Abyss        |     |
+| Octopus               | x32/x64     | Twilight  | Abyss        |     |
+| Blobfish              | x32         | Midnight  | Abyss        |     |
+| Fangtooth             | x32         | Midnight  | Abyss        |     |
+| Deep-Sea Lizardfish   | x32         | Midnight  | Abyss        |     |
+| Squid                 | x32/x64     | Midnight  | Abyss        |     |
+| Viperfish             | x32/x64     | Midnight  | Abyss        |     |
+| Dragonfish            | x32         | Midnight  | Abyss        |     |
+| Anglerfish            | x32/x64     | Midnight  | Trenches     |     |
+| Giant Isopod          | x32         | Midnight  | Trenches     |     |
+| Deep-sea sea spider   | x32/x64     | Midnight  | Trenches     |     |
+| Pufferfish            | x32         | Abyss     | Abyss        |     |
+| Sea Stars             | x16/x32/x64 | Abyss     | Trenches     |     |
+| Shrimp                | x16/x32/x64 | Abyss     | Abyss        |     |
+| Hatchet Fish          | x32         | Abyss     | Abyss        |     |
+| Squid                 | x64         | Abyss     | Abyss        |     |
+| Viperfish             | x32         | Abyss     | Abyss        |     |
+| Rattail Fish          | x32         | Abyss     | Abyss        |     |
+| Dumbo Octopus         | x16/x32     | Abyss     | Trenches     |     |
+| Sea Cucumber          | x32         | Trenches  | ---          |     |
+| Snailfish             | x32/x64     | Trenches  | ---          |     |
+| Japanese Spider Crab  | x64         | Trenches  | ---          |     |
+| Bathypterois          | x64         | Trenches  | ---          |     |
+| Bassozetus            | x64         | Trenches  | ---          |     |
+| Ilyophis              | x64         | Trenches  | ---          |     |
+| Coryphaenids Rudis    | x64         | Trenches  | ---          |     |
+| Hadal Polychaete Worm | x32/x64     | Trenches  | ---          |     |
+|                       |             |           |              |     |
+
+##### Lovecraftian Tell-Signs
+
+| Trait                               | Difficulty |
+| ----------------------------------- | ---------- |
+| Human Limbs                         | Easy       |
+| Large Eyes                          | Easy       |
+| Black Tentacles                     | Easy       |
+| Slight black particle trail         | Medium     |
+| Long/Short Body                     | Medium     |
+| Not a registered fish               | Medium     |
+| Rigid Movements                     | Medium     |
+| 'Glitch' (Happens randomly)         | Hard       |
+| Infected (slight green hue, sludge) | Hard       |
+| Wrong colors                        | Hard       |
+
+##### Other Icons and pictures needed
+
+
+| Icon                            | Description                                                                                          | Usage  |
+| ------------------------------- | ---------------------------------------------------------------------------------------------------- | ------ |
+| Closed Book/Notepad             | Bestiary for fish and info                                                                           | Button |
+| Left/Right Arrow Icons          | Used to move between sections of a sector                                                            | Button |
+| Harpoon Scope?                  | UI elements around player's cursor                                                                   | HUD    |
+| Oxygen Bubbles/Cannister        | UI element for oxygen levels (creative freedom on this)                                              | HUD    |
+| Some form of heart of life icon | UI element for keeping track of errors                                                               | HUD    |
+| Game Logo                       | Some sort of logo for menus and apps (i'm literally imaging the shark in the forest from jjk modulo) | Logo   |
+|                                 |                                                                                                      |        |
+
