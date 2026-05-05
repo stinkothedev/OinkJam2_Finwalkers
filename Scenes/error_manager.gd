@@ -9,10 +9,12 @@ extends Control
 
 var amount_of_errors = -1 #Always starts at -1 for array indexing
 
-func _process(delta: float) -> void:
-	pass
+func _ready() -> void:
+	print(error_array)
+	Global.mistake_made.connect(made_an_error)
 	
 func made_an_error():
 	amount_of_errors += 1
-
 	error_array[amount_of_errors].visible = true
+	
+	print("Error UI updated")

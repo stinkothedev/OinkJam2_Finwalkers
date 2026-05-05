@@ -13,6 +13,10 @@ config_version=5
 config/name="Finwalkers"
 config/features=PackedStringArray("4.6", "Forward Plus")
 
+[autoload]
+
+Global="*uid://bhkx1a0rjr10h"
+
 [display]
 
 window/size/viewport_width=1920

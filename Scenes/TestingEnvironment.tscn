@@ -7,20 +7,11 @@
 [ext_resource type="Texture2D" uid="uid://0u8ongwudbwq" path="res://Art/placeholder.png" id="5_f0bte"]
 [ext_resource type="Script" uid="uid://54hgb6qvyx1m" path="res://Scenes/timer_label.gd" id="6_f0bte"]
 [ext_resource type="Script" uid="uid://dvpa0jfvbg2hu" path="res://Scenes/error_manager.gd" id="7_6o0tx"]
-[ext_resource type="Script" uid="uid://bxtu5db2qu733" path="res://Scenes/test_fish.gd" id="7_qk0xr"]
 [ext_resource type="Texture2D" uid="uid://rsygg2q410xq" path="res://Art/red_x.png" id="8_ghwf5"]
 [ext_resource type="Script" uid="uid://clov3lukjdj05" path="res://Scenes/bestiary_button.gd" id="9_gjbv1"]
 [ext_resource type="Texture2D" uid="uid://dhyyem50w0iii" path="res://Art/book_icon.png" id="9_qbdml"]
 [ext_resource type="PackedScene" uid="uid://bwgcdcnp2hiu6" path="res://scrolling_list.tscn" id="11_h1i4w"]
-
-[sub_resource type="LabelSettings" id="LabelSettings_qk0xr"]
-font_size = 64
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qk0xr"]
-bg_color = Color(0.07450981, 0, 0.45882353, 0.47058824)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_70o4s"]
-bg_color = Color(0, 0.74509805, 0.92941177, 0.47058824)
+[ext_resource type="PackedScene" uid="uid://b8ar6l0o7dkso" path="res://Scenes/fish_spawner.tscn" id="12_h1i4w"]
 
 [sub_resource type="SegmentShape2D" id="SegmentShape2D_70o4s"]
 a = Vector2(-2888, -536)
@@ -38,8 +29,14 @@ b = Vector2(-2872, -552)
 a = Vector2(2872, -560)
 b = Vector2(2872, 576)
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_gjbv1"]
-radius = 32.984844
+[sub_resource type="LabelSettings" id="LabelSettings_qk0xr"]
+font_size = 64
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qk0xr"]
+bg_color = Color(0.07450981, 0, 0.45882353, 0.47058824)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_70o4s"]
+bg_color = Color(0, 0.74509805, 0.92941177, 0.47058824)
 
 [node name="Node2D" type="Node2D" unique_id=1552619959]
 
@@ -69,196 +66,6 @@ texture = ExtResource("3_fkwth")
 [node name="PlayerCam" type="Camera2D" parent="." unique_id=906582582]
 script = ExtResource("1_jegum")
 
-[node name="LeftRightButtons" type="Control" parent="PlayerCam" unique_id=1270247880]
-layout_mode = 3
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="HBoxContainer" type="HBoxContainer" parent="PlayerCam/LeftRightButtons" unique_id=1073751659]
-layout_mode = 1
-anchors_preset = 14
-anchor_top = 0.5
-anchor_right = 1.0
-anchor_bottom = 0.5
-offset_top = -36.0
-offset_bottom = 36.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_constants/separation = 1600
-alignment = 1
-
-[node name="Left" type="Button" parent="PlayerCam/LeftRightButtons/HBoxContainer" unique_id=825496399]
-unique_name_in_owner = true
-layout_mode = 2
-icon = ExtResource("5_f0bte")
-
-[node name="Right" type="Button" parent="PlayerCam/LeftRightButtons/HBoxContainer" unique_id=2129033294]
-unique_name_in_owner = true
-layout_mode = 2
-icon = ExtResource("5_f0bte")
-
-[node name="TimerAndBar" type="Control" parent="PlayerCam" unique_id=1805057109]
-layout_mode = 3
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="TimerLabel" type="Label" parent="PlayerCam/TimerAndBar" unique_id=1059422238]
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -63.5
-offset_top = -500.0
-offset_right = 63.5
-offset_bottom = -412.0
-grow_horizontal = 2
-grow_vertical = 2
-text = "0:00"
-label_settings = SubResource("LabelSettings_qk0xr")
-horizontal_alignment = 1
-script = ExtResource("6_f0bte")
-
-[node name="Timer" type="Timer" parent="PlayerCam/TimerAndBar" unique_id=814754477]
-autostart = true
-
-[node name="OxygenBar" type="ProgressBar" parent="PlayerCam/TimerAndBar" unique_id=572548867]
-layout_mode = 0
-offset_left = -256.0
-offset_top = -416.0
-offset_right = 256.0
-offset_bottom = -389.0
-theme_override_styles/background = SubResource("StyleBoxFlat_qk0xr")
-theme_override_styles/fill = SubResource("StyleBoxFlat_70o4s")
-step = 1.0
-value = 100.0
-
-[node name="ErrorManager" type="Control" parent="PlayerCam" unique_id=1495789086]
-layout_mode = 3
-anchors_preset = 0
-script = ExtResource("7_6o0tx")
-
-[node name="HBoxContainer" type="HBoxContainer" parent="PlayerCam/ErrorManager" unique_id=790358995]
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -50.0
-offset_top = -350.0
-offset_right = 50.0
-offset_bottom = -250.0
-grow_horizontal = 2
-grow_vertical = 2
-alignment = 1
-
-[node name="ColorRect" type="ColorRect" parent="PlayerCam/ErrorManager/HBoxContainer" unique_id=2066635527]
-custom_minimum_size = Vector2(100, 100)
-layout_mode = 2
-color = Color(0.49354547, 0.49354553, 0.49354553, 1)
-
-[node name="x_1" type="TextureRect" parent="PlayerCam/ErrorManager/HBoxContainer/ColorRect" unique_id=1142328538]
-visible = false
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -25.0
-offset_top = -25.0
-offset_right = 25.0
-offset_bottom = 25.0
-grow_horizontal = 2
-grow_vertical = 2
-texture = ExtResource("8_ghwf5")
-expand_mode = 1
-
-[node name="ColorRect2" type="ColorRect" parent="PlayerCam/ErrorManager/HBoxContainer" unique_id=617185408]
-custom_minimum_size = Vector2(100, 100)
-layout_mode = 2
-color = Color(0.49354547, 0.49354553, 0.49354553, 1)
-
-[node name="x_2" type="TextureRect" parent="PlayerCam/ErrorManager/HBoxContainer/ColorRect2" unique_id=126426453]
-visible = false
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -25.0
-offset_top = -25.0
-offset_right = 25.0
-offset_bottom = 25.0
-grow_horizontal = 2
-grow_vertical = 2
-texture = ExtResource("8_ghwf5")
-expand_mode = 1
-
-[node name="ColorRect3" type="ColorRect" parent="PlayerCam/ErrorManager/HBoxContainer" unique_id=1364221511]
-custom_minimum_size = Vector2(100, 100)
-layout_mode = 2
-color = Color(0.49354547, 0.49354553, 0.49354553, 1)
-
-[node name="x_3" type="TextureRect" parent="PlayerCam/ErrorManager/HBoxContainer/ColorRect3" unique_id=1118750164]
-visible = false
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -25.0
-offset_top = -25.0
-offset_right = 25.0
-offset_bottom = 25.0
-grow_horizontal = 2
-grow_vertical = 2
-texture = ExtResource("8_ghwf5")
-expand_mode = 1
-
-[node name="BestiaryContainer" type="Control" parent="PlayerCam" unique_id=554235469]
-layout_mode = 3
-anchors_preset = 0
-
-[node name="BestiaryButton" type="Button" parent="PlayerCam/BestiaryContainer" unique_id=1100172897]
-layout_mode = 1
-anchors_preset = 3
-anchor_left = 1.0
-anchor_top = 1.0
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = 784.0
-offset_top = 376.0
-offset_right = 880.0
-offset_bottom = 480.0
-grow_horizontal = 0
-grow_vertical = 0
-script = ExtResource("9_gjbv1")
-
-[node name="TextureRect" type="TextureRect" parent="PlayerCam/BestiaryContainer/BestiaryButton" unique_id=200360488]
-layout_mode = 0
-offset_right = 96.0
-offset_bottom = 104.0
-texture = ExtResource("9_qbdml")
-expand_mode = 1
-
-[node name="BestiaryScrollingList" parent="PlayerCam" unique_id=803939928 instance=ExtResource("11_h1i4w")]
-visible = false
-
 [node name="Top" type="Area2D" parent="." unique_id=2058118966 groups=["TopColl"]]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Top" unique_id=1742314863]
@@ -279,39 +86,215 @@ shape = SubResource("SegmentShape2D_ghwf5")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="right" unique_id=625156984]
 shape = SubResource("SegmentShape2D_qbdml")
 
+[node name="FishSpawner" parent="." unique_id=465246732 instance=ExtResource("12_h1i4w")]
+total_num_of_fish = 100
+total_num_of_evil_fish = 1
+
 [node name="Objects" type="Node" parent="." unique_id=1585093953]
 
-[node name="Fish" type="Area2D" parent="Objects" unique_id=103288172]
-modulate = Color(0.15838999, 0.88823295, 0, 1)
-script = ExtResource("7_qk0xr")
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=11098716]
+offset = Vector2(960, 540)
+transform = Transform2D(1, 0, 0, 1, 960, 540)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Objects/Fish" unique_id=1831545857]
-shape = SubResource("CircleShape2D_gjbv1")
-debug_color = Color(0.9839038, 0, 0.35305634, 0.41960785)
+[node name="LeftRightButtons" type="Control" parent="CanvasLayer" unique_id=1270247880]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -960.0
+offset_top = -540.0
+offset_right = -960.0
+offset_bottom = -540.0
+grow_horizontal = 2
+grow_vertical = 2
 
-[node name="Sprite2D" type="Sprite2D" parent="Objects/Fish" unique_id=1019112104]
-texture = ExtResource("5_f0bte")
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/LeftRightButtons" unique_id=1073751659]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -36.0
+offset_bottom = 36.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 1600
+alignment = 1
 
-[node name="Fish2" type="Area2D" parent="Objects" unique_id=921960331]
-modulate = Color(0.15838999, 0.88823295, 0, 1)
-position = Vector2(-200, 0)
-script = ExtResource("7_qk0xr")
-am_i_evil = false
+[node name="Left" type="Button" parent="CanvasLayer/LeftRightButtons/HBoxContainer" unique_id=825496399]
+unique_name_in_owner = true
+layout_mode = 2
+icon = ExtResource("5_f0bte")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Objects/Fish2" unique_id=774504792]
-shape = SubResource("CircleShape2D_gjbv1")
-debug_color = Color(0.9839038, 0, 0.35305634, 0.41960785)
+[node name="Right" type="Button" parent="CanvasLayer/LeftRightButtons/HBoxContainer" unique_id=2129033294]
+unique_name_in_owner = true
+layout_mode = 2
+icon = ExtResource("5_f0bte")
 
-[node name="Sprite2D" type="Sprite2D" parent="Objects/Fish2" unique_id=1426002974]
-texture = ExtResource("5_f0bte")
+[node name="TimerAndBar" type="Control" parent="CanvasLayer" unique_id=1805057109]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -960.0
+offset_top = -540.0
+offset_right = -960.0
+offset_bottom = -540.0
+grow_horizontal = 2
+grow_vertical = 2
 
-[connection signal="pressed" from="PlayerCam/LeftRightButtons/HBoxContainer/Left" to="PlayerCam" method="_on_left_pressed"]
-[connection signal="pressed" from="PlayerCam/LeftRightButtons/HBoxContainer/Right" to="PlayerCam" method="_on_right_pressed"]
-[connection signal="timeout" from="PlayerCam/TimerAndBar/Timer" to="PlayerCam/TimerAndBar/TimerLabel" method="_on_timer_timeout"]
-[connection signal="pressed" from="PlayerCam/BestiaryContainer/BestiaryButton" to="PlayerCam/BestiaryContainer/BestiaryButton" method="_on_pressed"]
-[connection signal="area_entered" from="Objects/Fish" to="Objects/Fish" method="_on_area_entered"]
-[connection signal="input_event" from="Objects/Fish" to="Objects/Fish" method="_on_input_event"]
-[connection signal="mouse_entered" from="Objects/Fish" to="Objects/Fish" method="_on_mouse_entered"]
-[connection signal="area_entered" from="Objects/Fish2" to="Objects/Fish2" method="_on_area_entered"]
-[connection signal="input_event" from="Objects/Fish2" to="Objects/Fish2" method="_on_input_event"]
-[connection signal="mouse_entered" from="Objects/Fish2" to="Objects/Fish2" method="_on_mouse_entered"]
+[node name="TimerLabel" type="Label" parent="CanvasLayer/TimerAndBar" unique_id=1059422238]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -63.5
+offset_top = -500.0
+offset_right = 63.5
+offset_bottom = -412.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "0:00"
+label_settings = SubResource("LabelSettings_qk0xr")
+horizontal_alignment = 1
+script = ExtResource("6_f0bte")
+
+[node name="Timer" type="Timer" parent="CanvasLayer/TimerAndBar" unique_id=814754477]
+autostart = true
+
+[node name="OxygenBar" type="ProgressBar" parent="CanvasLayer/TimerAndBar" unique_id=572548867]
+layout_mode = 0
+offset_left = -256.0
+offset_top = -416.0
+offset_right = 256.0
+offset_bottom = -389.0
+theme_override_styles/background = SubResource("StyleBoxFlat_qk0xr")
+theme_override_styles/fill = SubResource("StyleBoxFlat_70o4s")
+step = 1.0
+value = 100.0
+
+[node name="ErrorManager" type="Control" parent="CanvasLayer" unique_id=1495789086]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("7_6o0tx")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/ErrorManager" unique_id=790358995]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -50.0
+offset_top = -350.0
+offset_right = 50.0
+offset_bottom = -250.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer/ErrorManager/HBoxContainer" unique_id=2066635527]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+color = Color(0.49354547, 0.49354553, 0.49354553, 1)
+
+[node name="x_1" type="TextureRect" parent="CanvasLayer/ErrorManager/HBoxContainer/ColorRect" unique_id=1142328538]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -25.0
+offset_top = -25.0
+offset_right = 25.0
+offset_bottom = 25.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8_ghwf5")
+expand_mode = 1
+
+[node name="ColorRect2" type="ColorRect" parent="CanvasLayer/ErrorManager/HBoxContainer" unique_id=617185408]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+color = Color(0.49354547, 0.49354553, 0.49354553, 1)
+
+[node name="x_2" type="TextureRect" parent="CanvasLayer/ErrorManager/HBoxContainer/ColorRect2" unique_id=126426453]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -25.0
+offset_top = -25.0
+offset_right = 25.0
+offset_bottom = 25.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8_ghwf5")
+expand_mode = 1
+
+[node name="ColorRect3" type="ColorRect" parent="CanvasLayer/ErrorManager/HBoxContainer" unique_id=1364221511]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+color = Color(0.49354547, 0.49354553, 0.49354553, 1)
+
+[node name="x_3" type="TextureRect" parent="CanvasLayer/ErrorManager/HBoxContainer/ColorRect3" unique_id=1118750164]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -25.0
+offset_top = -25.0
+offset_right = 25.0
+offset_bottom = 25.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8_ghwf5")
+expand_mode = 1
+
+[node name="BestiaryContainer" type="Control" parent="CanvasLayer" unique_id=554235469]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="BestiaryButton" type="Button" parent="CanvasLayer/BestiaryContainer" unique_id=1100172897]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 784.0
+offset_top = 376.0
+offset_right = 880.0
+offset_bottom = 480.0
+grow_horizontal = 0
+grow_vertical = 0
+script = ExtResource("9_gjbv1")
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/BestiaryContainer/BestiaryButton" unique_id=200360488]
+layout_mode = 0
+offset_right = 96.0
+offset_bottom = 104.0
+texture = ExtResource("9_qbdml")
+expand_mode = 1
+
+[node name="BestiaryScrollingList" parent="CanvasLayer" unique_id=803939928 instance=ExtResource("11_h1i4w")]
+visible = false
+
+[connection signal="pressed" from="CanvasLayer/LeftRightButtons/HBoxContainer/Left" to="PlayerCam" method="_on_left_pressed"]
+[connection signal="pressed" from="CanvasLayer/LeftRightButtons/HBoxContainer/Right" to="PlayerCam" method="_on_right_pressed"]
+[connection signal="timeout" from="CanvasLayer/TimerAndBar/Timer" to="CanvasLayer/TimerAndBar/TimerLabel" method="_on_timer_timeout"]
+[connection signal="pressed" from="CanvasLayer/BestiaryContainer/BestiaryButton" to="CanvasLayer/BestiaryContainer/BestiaryButton" method="_on_pressed"]
