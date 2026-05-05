@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bwgcdcnp2hiu6"]
 
-[ext_resource type="Texture2D" uid="uid://dvdaum2bystkq" path="res://Art/fish.jpg" id="1_74oge"]
+[ext_resource type="Texture2D" uid="uid://dvdaum2bystkq" path="res://Art/TempArt/fish.jpg" id="1_74oge"]
 
 [node name="ScrollingList" type="Control" unique_id=803939928]
 layout_mode = 3
