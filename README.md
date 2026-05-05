@@ -236,3 +236,19 @@ Trenches = 4
 - Added a 'fish spawner' that allows for easier time spawning in fish at random locations (as well as having those fish be randomly selected to be evil)
 - Added simple fish icons to designate horizontal sprite flipping based on direction
 - Created global script specifically for error manger/mistake events, might be used for other data as well in the future.
+
+## Day 5 - 5/5
+
+- Created some new testing art that more closely resembles end scope
+- Identified bug where certain fish cannot be clicked- think its related to GUI mouse filter, which has been changed, but will need more testing later
+- Added rotation to the fish, so that they look where they are going
+- Fixed a bug causing the camera to constantly be lerping/ running unnecessary code
+- Added a zoom mechanic, bound to 'right click'
+- Added simple game over menu for formatting and testing
+- Added simple/subte water waves shader
+- Update arrow sprite to more closely represent end goal
+- Spotted issue with arrow buttons and fish areas overlapping and triggering at the same time
+- Updated 'Fihctionary' sprite
+- Added simple bubble effect on click
+- Added font- changed any UI that was relevant, and the menus
+- Updated 'error' tracker to be a bit more interested- will need more work
