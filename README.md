@@ -230,3 +230,9 @@ Trenches = 4
 | Game Logo                       | Some sort of logo for menus and apps (i'm literally imaging the shark in the forest from jjk modulo) | Logo   |
 |                                 |                                                                                                      |        |
 
+## Day 4 - 5/4
+
+- Worked on fish objects- specifically, converted fish to character bodys instead of plain areas for better clicking on physics tick.
+- Added a 'fish spawner' that allows for easier time spawning in fish at random locations (as well as having those fish be randomly selected to be evil)
+- Added simple fish icons to designate horizontal sprite flipping based on direction
+- Created global script specifically for error manger/mistake events, might be used for other data as well in the future.
