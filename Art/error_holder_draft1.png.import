@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dhyyem50w0iii"
-path="res://.godot/imported/book_icon.png-68b2b15ab879da4b3d8071e6e94ba11e.ctex"
+uid="uid://cw5b5o3ydvbsh"
+path="res://.godot/imported/error_holder_draft1.png-5c7c945459328d4592d7af23039b96f7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/book_icon.png"
-dest_files=["res://.godot/imported/book_icon.png-68b2b15ab879da4b3d8071e6e94ba11e.ctex"]
+source_file="res://Art/error_holder_draft1.png"
+dest_files=["res://.godot/imported/error_holder_draft1.png-5c7c945459328d4592d7af23039b96f7.ctex"]
 
 [params]
 

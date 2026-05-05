@@ -2,8 +2,8 @@ extends CharacterBody2D
 
 ### References and preloads
 @onready var fish_sprite: Sprite2D = $Sprite2D
-@onready var friendly_sprite : Texture2D = preload("res://Art/TempArt/test_friendlyfish.png")
-@onready var enemy_sprite : Texture2D = preload("res://Art/TempArt/test_enemyfish.png")
+@onready var friendly_sprite : Texture2D = preload("res://Art/pixelsalmon_1.png")
+@onready var enemy_sprite : Texture2D = preload("res://Art/grungefish_1.png")
 
 
 ### Other vals
@@ -16,8 +16,11 @@ var speed: int
 func _ready() -> void:
 	### Determines what sprite the fish will have (currently only good or evil)
 	fish_sprite.texture = friendly_sprite
+	
 	if am_i_evil == true:
 		fish_sprite.texture = enemy_sprite
+	else:
+		fish_sprite.modulate = Color(randf_range(0, 1), randf_range(0, 1), randf_range(0, 1), 1.0)
 		
 	
 	random_vert_val = randf_range(-1, 1)
@@ -29,12 +32,13 @@ func _ready() -> void:
 func _physics_process(delta: float) -> void:
 	var direction = Vector2(random_hor_val, random_vert_val)
 	velocity = direction * speed
+	look_at(position + velocity)
 	move_and_slide()
 	
-	if random_hor_val < 0:
-		fish_sprite.flip_h = true
+	if velocity.x < 0:
+		fish_sprite.flip_v = true
 	else:
-		fish_sprite.flip_h = false
+		fish_sprite.flip_v = false
 
 
 

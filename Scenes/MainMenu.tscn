@@ -1,13 +1,14 @@
 [gd_scene format=3 uid="uid://c1ke7omglxx57"]
 
-[ext_resource type="Script" uid="uid://kjqbqdgr6uaj" path="res://Scenes/level_one_button.gd" id="1_tt5f1"]
+[ext_resource type="FontFile" uid="uid://ty6tbqn57plb" path="res://Fonts/BlackMetalSans.ttf" id="1_853f1"]
+[ext_resource type="Script" uid="uid://kjqbqdgr6uaj" path="res://Scripts/level_one_button.gd" id="1_tt5f1"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_bnhvo"]
 size = Vector3(100, 100, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_bnhvo"]
+font = ExtResource("1_853f1")
 font_size = 100
-font_color = Color(0, 0, 0.54901963, 1)
 
 [sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_853f1"]
 
@@ -24,11 +25,11 @@ scale = Vector2(25.06, 13.7)
 mesh = SubResource("BoxMesh_bnhvo")
 
 [node name="Label" type="Label" parent="Artandstuff" unique_id=1661545039]
-offset_left = -648.0
-offset_top = -448.0
-offset_right = 650.0
-offset_bottom = -311.0
-text = "WELCOME TO FINWALKERS"
+offset_left = -900.0
+offset_top = -500.0
+offset_right = -367.0
+offset_bottom = -346.0
+text = "Finwalkers"
 label_settings = SubResource("LabelSettings_bnhvo")
 
 [node name="LevelOneButton" type="Button" parent="." unique_id=1124818395]

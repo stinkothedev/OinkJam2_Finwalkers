@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://ba05yiqu1lxr0"]
+
+[ext_resource type="Texture2D" uid="uid://c5jvguhvbowut" path="res://Art/rough_bubble.png" id="1_u7ev2"]
+[ext_resource type="Script" uid="uid://yd1w5ymiajqg" path="res://Particles/particles_bubbles.gd" id="2_n2mnb"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_n2mnb"]
+lifetime_randomness = 0.15
+particle_flag_disable_z = true
+emission_shape = 1
+emission_sphere_radius = 34.55
+angle_min = -29.99999
+angle_max = 30.000011
+direction = Vector3(0, -100, 0)
+spread = 150.688
+flatness = 0.817
+initial_velocity_min = -100.0
+initial_velocity_max = 100.0
+gravity = Vector3(0, -300, 0)
+scale_min = 0.5
+turbulence_enabled = true
+turbulence_noise_strength = 0.1
+turbulence_noise_scale = 0.1
+turbulence_influence_min = 0.028
+turbulence_influence_max = 0.07700001
+turbulence_initial_displacement_min = 29.300001
+turbulence_initial_displacement_max = 29.300001
+
+[node name="MainBubbles" type="GPUParticles2D" unique_id=898333988]
+texture_filter = 1
+emitting = false
+amount = 5
+texture = ExtResource("1_u7ev2")
+lifetime = 10.0
+one_shot = true
+speed_scale = 1.5
+explosiveness = 1.0
+randomness = 0.25
+trail_lifetime = 0.5
+trail_sections = 10
+trail_section_subdivisions = 2
+process_material = SubResource("ParticleProcessMaterial_n2mnb")
+script = ExtResource("2_n2mnb")
+
+[node name="Timer" type="Timer" parent="." unique_id=1689575805]
+wait_time = 5.0
+one_shot = true
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://b7w7ul6h8vhrm"]
+
+[ext_resource type="FontFile" uid="uid://ty6tbqn57plb" path="res://Fonts/BlackMetalSans.ttf" id="1_k52d1"]
+[ext_resource type="Script" uid="uid://kjqbqdgr6uaj" path="res://Scripts/level_one_button.gd" id="1_m5628"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_bnhvo"]
+font = ExtResource("1_k52d1")
+font_size = 100
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_853f1"]
+
+[node name="GameOver" type="Node2D" unique_id=1881833560]
+
+[node name="PlayerCam" type="Camera2D" parent="." unique_id=845027445]
+
+[node name="Artandstuff" type="Node" parent="." unique_id=515156275]
+
+[node name="PressureLabel" type="Label" parent="Artandstuff" unique_id=1661545039]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1752.0
+offset_top = -1020.0
+offset_right = -175.0
+offset_bottom = -866.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "You let the pressure get to you."
+label_settings = SubResource("LabelSettings_bnhvo")
+horizontal_alignment = 1
+
+[node name="TryAgain?" type="Label" parent="Artandstuff" unique_id=1757019839]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1752.0
+offset_top = -740.0
+offset_right = -175.0
+offset_bottom = -585.9999
+grow_horizontal = 2
+grow_vertical = 2
+text = "Try again?"
+label_settings = SubResource("LabelSettings_bnhvo")
+horizontal_alignment = 1
+
+[node name="LevelOneButton" type="Button" parent="." unique_id=1124818395]
+offset_left = -808.0
+offset_top = 64.0
+offset_right = -600.0
+offset_bottom = 128.0
+text = "LEVEL ONE"
+icon = SubResource("PlaceholderTexture2D_853f1")
+script = ExtResource("1_m5628")
+
+[connection signal="pressed" from="LevelOneButton" to="LevelOneButton" method="_on_pressed"]

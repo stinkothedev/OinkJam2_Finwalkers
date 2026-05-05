@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b1ymh2buv3d80"
-path="res://.godot/imported/TestingBackground2.png-9c9961d939b35104abb37a0ae6d0140c.ctex"
+uid="uid://k2yiypv7bua3"
+path="res://.godot/imported/harpoon_cursor.png-edcee169dc7a73db3c795bc9f01bb1e7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/TestingBackground2.png"
-dest_files=["res://.godot/imported/TestingBackground2.png-9c9961d939b35104abb37a0ae6d0140c.ctex"]
+source_file="res://Art/harpoon_cursor.png"
+dest_files=["res://.godot/imported/harpoon_cursor.png-edcee169dc7a73db3c795bc9f01bb1e7.ctex"]
 
 [params]
 
