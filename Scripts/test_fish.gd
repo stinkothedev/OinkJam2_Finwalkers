@@ -5,6 +5,9 @@ extends CharacterBody2D
 @onready var friendly_sprite : Texture2D = preload("res://Art/pixelsalmon_1.png")
 @onready var enemy_sprite : Texture2D = preload("res://Art/grungefish_1.png")
 
+@onready var camera: Camera2D = get_tree().get_first_node_in_group("Camera")
+@onready var fish_spawner: Node2D = get_tree().get_first_node_in_group("FishSpawner")
+
 
 ### Other vals
 @export var am_i_evil = true
@@ -14,6 +17,7 @@ var speed: int
 
 
 func _ready() -> void:
+	
 	### Determines what sprite the fish will have (currently only good or evil)
 	fish_sprite.texture = friendly_sprite
 	
@@ -26,6 +30,9 @@ func _ready() -> void:
 	random_vert_val = randf_range(-1, 1)
 	random_hor_val = randf_range(-1, 1)
 	speed = randi_range(50, 200)
+	
+
+	
 
 
 
@@ -52,6 +59,8 @@ func _on_area_2d_area_entered(area: Area2D) -> void:
 func _on_area_2d_input_event(viewport: Node, event: InputEvent, shape_idx: int) -> void:
 	if (event is InputEventMouseButton) and (event.button_index == MOUSE_BUTTON_LEFT) and (event.pressed):
 		if am_i_evil == false:
+			camera.trigger_shake()
 			Global.current_mistakes += 1
-		print("Clicked in")
+		else:
+			fish_spawner.current_evil_fish -= 1
 		queue_free()

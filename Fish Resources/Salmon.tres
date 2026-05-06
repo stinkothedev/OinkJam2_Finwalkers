@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="FishClass" format=3 uid="uid://cn4xgdsqhq1ar"]
+
+[ext_resource type="Script" uid="uid://dan8mo2t512bj" path="res://Fish Resources/FishClass.gd" id="1_iyydx"]
+[ext_resource type="Texture2D" uid="uid://bjbd64acoql7l" path="res://Art/pixelsalmon_1.png" id="1_uso5d"]
+
+[resource]
+script = ExtResource("1_iyydx")
+fish_name = "Salmon"
+fish_desc = "A normal salmon."
+fish_sprite = ExtResource("1_uso5d")
+metadata/_custom_type_script = "uid://dan8mo2t512bj"

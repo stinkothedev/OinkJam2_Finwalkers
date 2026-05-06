@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://ct8pvsbdcm1wh"]
+
+[ext_resource type="Shader" uid="uid://dkobri1i5i7xa" path="res://Shaders/button_outline.gdshader" id="1_15lj7"]
+
+[resource]
+shader = ExtResource("1_15lj7")
+shader_parameter/color = Color(1, 1, 1, 1)
+shader_parameter/thickness = 1.0
+shader_parameter/tolerance = 0.0
+shader_parameter/diagonals = true
+shader_parameter/rounded = true
