@@ -252,3 +252,20 @@ Trenches = 4
 - Added simple bubble effect on click
 - Added font- changed any UI that was relevant, and the menus
 - Updated 'error' tracker to be a bit more interested- will need more work
+
+## Day 6 - 5/6
+- Added camera shake when making a mistake
+- Changed oxygen bar to default style due to clipping issue- will update later
+- Added class script for button flavoring, such as scale/highlight on hover
+- Worked on better list format- still need to adjust position and actually add content
+- Fixed bug related to clicking through multiple area2Ds, causing player to error out too fast
+- Update test backgrounds to more closely resemble end goal
+- Set up timer to actually kick you to game over screen if you run out of time
+- Added a 'you win' screen for testing next level progression
+- Added a finwalker tracker in top right of screen for debugging/gameplay
+- Renamed test environment to sunlight environment- will need to rename certain file paths
+- Added a flashlight mechanic, which follows the mouse
+- Custom cursor needs to be centered in top left- will re-export later
+- Added a 'crack' HUD effect when player makes mistake
+- Began creating a fish class for easier method of organizing and spawning fish
+
