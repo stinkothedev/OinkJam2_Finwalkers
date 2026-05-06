@@ -3,6 +3,8 @@ extends Control
 @onready var x_1: Sprite2D = $ErrorHolder1/Banana
 @onready var x_2: Sprite2D = $ErrorHolder2/Banana2
 @onready var x_3: Sprite2D = $ErrorHolder3/Banana3
+@onready var cracks1: Sprite2D = $Cracks1
+@onready var cracks2: Sprite2D = $Cracks2
 
 
 @onready var error_array: Array = [x_1, x_2, x_3]
@@ -16,8 +18,12 @@ func _ready() -> void:
 func made_an_error():
 	amount_of_errors += 1
 	error_array[amount_of_errors].visible = true
-	if amount_of_errors == 2:
-		get_tree().change_scene_to_file("res://Scenes/GameOver.tscn")
-		amount_of_errors = -1
 	
-	print("Error UI updated")
+	match amount_of_errors:
+		0:
+			cracks1.visible = true
+		1:
+			cracks2.visible = true
+		2:
+			get_tree().change_scene_to_file("res://Scenes/GameOver.tscn")
+			amount_of_errors = -1

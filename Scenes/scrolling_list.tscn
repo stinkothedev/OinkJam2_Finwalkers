@@ -1,0 +1,149 @@
+[gd_scene format=3 uid="uid://bwgcdcnp2hiu6"]
+
+[ext_resource type="Script" uid="uid://b05ocsjk70ny2" path="res://Scripts/FihctionaryListControls.gd" id="1_dogt3"]
+[ext_resource type="Texture2D" uid="uid://bjbd64acoql7l" path="res://Art/pixelsalmon_1.png" id="1_dykr2"]
+[ext_resource type="Texture2D" uid="uid://dbpln3c4lo4p0" path="res://Art/light_text_plate.png" id="1_t7n0m"]
+[ext_resource type="LabelSettings" uid="uid://c78qj6wt0xbjc" path="res://Fonts/Fihctionary_SmallFormat.tres" id="3_dogt3"]
+[ext_resource type="LabelSettings" uid="uid://xepgras5341h" path="res://Fonts/Fihctionary_BigFormat.tres" id="3_fb2s8"]
+[ext_resource type="Texture2D" uid="uid://c8ew0enea1ud6" path="res://Art/dark_text_plate.png" id="6_dogt3"]
+
+[node name="ScrollingList" type="Control" unique_id=803939928]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_dogt3")
+
+[node name="FihctionaryScroll" type="ScrollContainer" parent="." unique_id=1404538283]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -400.0
+offset_right = 300.0
+offset_bottom = 400.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="FihctionaryScroll" unique_id=1415332683]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Fish1" type="Control" parent="FihctionaryScroll/VBoxContainer" unique_id=2060441612]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Fish1" unique_id=1479716608]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("1_t7n0m")
+
+[node name="Fish" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Fish1" unique_id=180539345]
+texture_filter = 1
+position = Vector2(140, 64)
+scale = Vector2(3, 3)
+texture = ExtResource("1_dykr2")
+
+[node name="Name" type="Label" parent="FihctionaryScroll/VBoxContainer/Fish1" unique_id=1488082983]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 8.44
+offset_right = 366.0
+offset_bottom = 46.44
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Carp"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FihctionaryScroll/VBoxContainer/Fish1/Name" unique_id=1634116293]
+layout_mode = 0
+offset_top = 8.835
+offset_right = 139.0
+offset_bottom = 106.835
+text = "
+A standard Carp.
+Depth:
+Colors:"
+label_settings = ExtResource("3_dogt3")
+
+[node name="FinwalkerTraitsList" type="ScrollContainer" parent="." unique_id=2067882167]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -400.0
+offset_right = 300.0
+offset_bottom = 400.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="FinwalkerTraitsList" unique_id=745790233]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Fish1" type="Control" parent="FinwalkerTraitsList/VBoxContainer" unique_id=975801810]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FinwalkerTraitsList/VBoxContainer/Fish1" unique_id=1805934036]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("6_dogt3")
+
+[node name="Fish" type="Sprite2D" parent="FinwalkerTraitsList/VBoxContainer/Fish1" unique_id=2026126972]
+texture_filter = 1
+position = Vector2(140, 64)
+scale = Vector2(3, 3)
+texture = ExtResource("1_dykr2")
+
+[node name="Name" type="Label" parent="FinwalkerTraitsList/VBoxContainer/Fish1" unique_id=786380428]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 8.44
+offset_right = 366.0
+offset_bottom = 46.44
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Carp"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FinwalkerTraitsList/VBoxContainer/Fish1/Name" unique_id=771499836]
+layout_mode = 0
+offset_top = 8.835
+offset_right = 139.0
+offset_bottom = 106.835
+text = "
+A standard Carp.
+Depth:
+Colors:"
+label_settings = ExtResource("3_dogt3")
+
+[node name="FihctionaryButton" type="Button" parent="." unique_id=195143933]
+layout_mode = 0
+offset_left = -168.0
+offset_top = -464.0
+offset_right = -83.0
+offset_bottom = -433.0
+toggle_mode = true
+text = "Fihctionary"
+
+[node name="FinwalkerTraitsButton" type="Button" parent="." unique_id=765346435]
+layout_mode = 0
+offset_left = 64.0
+offset_top = -464.0
+offset_right = 196.0
+offset_bottom = -433.0
+toggle_mode = true
+text = "Finwalker Traits"
+
+[connection signal="toggled" from="FihctionaryButton" to="." method="_on_fihctionary_button_toggled"]
+[connection signal="toggled" from="FinwalkerTraitsButton" to="." method="_on_finwalker_traits_button_toggled"]

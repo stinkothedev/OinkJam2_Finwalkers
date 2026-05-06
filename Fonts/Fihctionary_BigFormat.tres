@@ -1,0 +1,8 @@
+[gd_resource type="LabelSettings" format=3 uid="uid://xepgras5341h"]
+
+[ext_resource type="FontFile" uid="uid://ty6tbqn57plb" path="res://Fonts/BlackMetalSans.ttf" id="1_afa0e"]
+
+[resource]
+line_spacing = -2.0
+font = ExtResource("1_afa0e")
+font_size = 24

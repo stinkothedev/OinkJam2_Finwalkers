@@ -2,5 +2,5 @@
 
 [ext_resource type="Script" uid="uid://clff6pcs03lj5" path="res://Scripts/fish_spawner.gd" id="1_jmk7y"]
 
-[node name="FishSpawner" type="Node2D" unique_id=465246732]
+[node name="FishSpawner" type="Node2D" unique_id=465246732 groups=["FishSpawner"]]
 script = ExtResource("1_jmk7y")

@@ -1,21 +1,29 @@
 [gd_scene format=3 uid="uid://dkdxcv1ahpwr7"]
 
-[ext_resource type="Texture2D" uid="uid://s4b2ee6whe03" path="res://Art/TempArt/TestingBackground.png" id="1_guown"]
-[ext_resource type="Script" uid="uid://malmm5orpeqm" path="res://Scripts/player_cam.gd" id="1_jegum"]
-[ext_resource type="Texture2D" uid="uid://b1ymh2buv3d80" path="res://Art/TempArt/TestingBackground2.png" id="2_la7k2"]
-[ext_resource type="Texture2D" uid="uid://b1j7l2clonouh" path="res://Art/TempArt/TestingBackground3.png" id="3_fkwth"]
-[ext_resource type="Script" uid="uid://54hgb6qvyx1m" path="res://Scripts/timer_label.gd" id="6_f0bte"]
-[ext_resource type="Script" uid="uid://dvpa0jfvbg2hu" path="res://Scripts/error_manager.gd" id="7_6o0tx"]
-[ext_resource type="Texture2D" uid="uid://c1wmdqj278gh4" path="res://Art/TempArt/white.png" id="7_383wc"]
-[ext_resource type="Texture2D" uid="uid://c0u5pi7ggacfx" path="res://Art/brass-arrow.png" id="8_higff"]
-[ext_resource type="Script" uid="uid://clov3lukjdj05" path="res://Scripts/fihctionary_button.gd" id="9_gjbv1"]
-[ext_resource type="FontFile" uid="uid://ty6tbqn57plb" path="res://Fonts/BlackMetalSans.ttf" id="9_higff"]
-[ext_resource type="PackedScene" uid="uid://bwgcdcnp2hiu6" path="res://scrolling_list.tscn" id="11_h1i4w"]
-[ext_resource type="PackedScene" uid="uid://b8ar6l0o7dkso" path="res://Scenes/fish_spawner.tscn" id="12_h1i4w"]
-[ext_resource type="Texture2D" uid="uid://cw5b5o3ydvbsh" path="res://Art/error_holder_draft1.png" id="13_85hdp"]
-[ext_resource type="Shader" uid="uid://chhu1n1pkpq4o" path="res://Shaders/2d_water.gdshader" id="13_383wc"]
-[ext_resource type="Texture2D" uid="uid://e6rl7jy3vfcx" path="res://Art/banana_error_draftr1.png" id="14_c013g"]
-[ext_resource type="Texture2D" uid="uid://dean360ftdlib" path="res://Art/fihctionary-icon.png" id="14_higff"]
+[ext_resource type="Script" uid="uid://rftclgyfnsfk" path="res://Scenes/sunlight_environment.gd" id="1_76ew3"]
+[ext_resource type="Texture2D" uid="uid://83qtjh0br4e4" path="res://Art/background_draft1_tileable.png" id="2_u5e8x"]
+[ext_resource type="Texture2D" uid="uid://b0lpplobohifj" path="res://Art/tileable_sandhills.png" id="3_t3inh"]
+[ext_resource type="Texture2D" uid="uid://s4b2ee6whe03" path="res://Art/TempArt/TestingBackground.png" id="4_vlkcm"]
+[ext_resource type="Texture2D" uid="uid://b1ymh2buv3d80" path="res://Art/TempArt/TestingBackground2.png" id="5_xix5s"]
+[ext_resource type="Texture2D" uid="uid://b1j7l2clonouh" path="res://Art/TempArt/TestingBackground3.png" id="6_3kf0f"]
+[ext_resource type="Script" uid="uid://malmm5orpeqm" path="res://Scripts/player_cam.gd" id="7_5rd25"]
+[ext_resource type="PackedScene" uid="uid://b8ar6l0o7dkso" path="res://Scenes/fish_spawner.tscn" id="8_4360b"]
+[ext_resource type="Texture2D" uid="uid://0u8ongwudbwq" path="res://Art/TempArt/placeholder.png" id="8_t3inh"]
+[ext_resource type="Shader" uid="uid://chhu1n1pkpq4o" path="res://Shaders/2d_water.gdshader" id="9_fahnt"]
+[ext_resource type="Texture2D" uid="uid://giuglswx0hdc" path="res://Art/TempArt/cracks_1.png" id="9_xix5s"]
+[ext_resource type="Texture2D" uid="uid://dtfil56emwfmj" path="res://Art/TempArt/cracks_2.png" id="10_3kf0f"]
+[ext_resource type="Texture2D" uid="uid://c1wmdqj278gh4" path="res://Art/TempArt/white.png" id="10_s02gn"]
+[ext_resource type="Texture2D" uid="uid://c0u5pi7ggacfx" path="res://Art/brass-arrow.png" id="11_h7c7e"]
+[ext_resource type="Script" uid="uid://cv7d3ohvp3khw" path="res://Scripts/button_flavor.gd" id="12_xe1be"]
+[ext_resource type="FontFile" uid="uid://ty6tbqn57plb" path="res://Fonts/BlackMetalSans.ttf" id="13_avfp4"]
+[ext_resource type="Script" uid="uid://54hgb6qvyx1m" path="res://Scripts/timer_label.gd" id="14_j0qw6"]
+[ext_resource type="Script" uid="uid://dvpa0jfvbg2hu" path="res://Scripts/error_manager.gd" id="15_oi0m8"]
+[ext_resource type="Texture2D" uid="uid://cw5b5o3ydvbsh" path="res://Art/error_holder_draft1.png" id="16_wvw54"]
+[ext_resource type="Texture2D" uid="uid://e6rl7jy3vfcx" path="res://Art/banana_error_draftr1.png" id="17_vbynt"]
+[ext_resource type="Script" uid="uid://clov3lukjdj05" path="res://Scripts/fihctionary_button.gd" id="18_ijug0"]
+[ext_resource type="Texture2D" uid="uid://dean360ftdlib" path="res://Art/fihctionary-icon.png" id="19_ovb48"]
+[ext_resource type="PackedScene" uid="uid://bwgcdcnp2hiu6" path="res://Scenes/scrolling_list.tscn" id="20_jccqh"]
+[ext_resource type="Script" uid="uid://bq6xshstau75i" path="res://Scenes/finwalker_tracker_label.gd" id="21_u5e8x"]
 
 [sub_resource type="SegmentShape2D" id="SegmentShape2D_70o4s"]
 a = Vector2(-2888, -536)
@@ -48,7 +56,7 @@ color_ramp = SubResource("Gradient_higff")
 seamless = true
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_c013g"]
-shader = ExtResource("13_383wc")
+shader = ExtResource("9_fahnt")
 shader_parameter/waterNoise = SubResource("NoiseTexture2D_85hdp")
 shader_parameter/waterDistortionNoise = SubResource("NoiseTexture2D_85hdp")
 shader_parameter/waterColor = Color(0.021800937, 0.18554556, 0.20978743, 1)
@@ -70,60 +78,109 @@ size = Vector2(70, 70)
 size = Vector2(70, 70)
 
 [sub_resource type="LabelSettings" id="LabelSettings_qk0xr"]
-font = ExtResource("9_higff")
+font = ExtResource("13_avfp4")
 font_size = 64
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qk0xr"]
-bg_color = Color(0.07450981, 0, 0.45882353, 0.47058824)
-corner_radius_top_left = 100
-corner_radius_top_right = 100
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_70o4s"]
-bg_color = Color(0, 0.74509805, 0.92941177, 0.47058824)
-corner_radius_top_left = 100
-corner_radius_top_right = 100
-
 [sub_resource type="LabelSettings" id="LabelSettings_higff"]
-font = ExtResource("9_higff")
+font = ExtResource("13_avfp4")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nm8dd"]
 size = Vector2(90, 100)
 
-[node name="Node2D" type="Node2D" unique_id=1552619959]
+[sub_resource type="LabelSettings" id="LabelSettings_76ew3"]
+font = ExtResource("13_avfp4")
 
-[node name="BlackBackground" type="TextureRect" parent="." unique_id=485160697]
-modulate = Color(0, 0, 0, 1)
-offset_left = -3568.0
-offset_top = -1928.0
-offset_right = 3432.0
-offset_bottom = 2072.0
-texture = ExtResource("7_383wc")
+[node name="SunlightEnvironment" type="Node2D" unique_id=1552619959]
+script = ExtResource("1_76ew3")
+
+[node name="OceanBackground" type="TextureRect" parent="." unique_id=2048703118]
+offset_left = -3608.0
+offset_top = -2000.0
+offset_right = 3496.0
+offset_bottom = 2128.0
+texture = ExtResource("2_u5e8x")
+stretch_mode = 1
+
+[node name="Sandhills" type="Node2D" parent="." unique_id=1361389031]
+
+[node name="SandHils" type="Sprite2D" parent="Sandhills" unique_id=948932367]
+texture_filter = 1
+position = Vector2(0, 56)
+scale = Vector2(2, 2)
+texture = ExtResource("3_t3inh")
+
+[node name="SandHils2" type="Sprite2D" parent="Sandhills" unique_id=1884179962]
+texture_filter = 1
+position = Vector2(960, 56)
+scale = Vector2(2, 2)
+texture = ExtResource("3_t3inh")
+
+[node name="SandHils5" type="Sprite2D" parent="Sandhills" unique_id=1467625353]
+texture_filter = 1
+position = Vector2(-2880, 56)
+scale = Vector2(2, 2)
+texture = ExtResource("3_t3inh")
+
+[node name="SandHils7" type="Sprite2D" parent="Sandhills" unique_id=1032645689]
+texture_filter = 1
+position = Vector2(-1920, 56)
+scale = Vector2(2, 2)
+texture = ExtResource("3_t3inh")
+
+[node name="SandHils3" type="Sprite2D" parent="Sandhills" unique_id=2093060975]
+texture_filter = 1
+position = Vector2(-960, 56)
+scale = Vector2(2, 2)
+texture = ExtResource("3_t3inh")
+
+[node name="SandHils4" type="Sprite2D" parent="Sandhills" unique_id=1655372252]
+texture_filter = 1
+position = Vector2(2880, 56)
+scale = Vector2(2, 2)
+texture = ExtResource("3_t3inh")
+
+[node name="SandHils6" type="Sprite2D" parent="Sandhills" unique_id=2145784766]
+texture_filter = 1
+position = Vector2(1920, 56)
+scale = Vector2(2, 2)
+texture = ExtResource("3_t3inh")
 
 [node name="MiddleEnv" type="Sprite2D" parent="." unique_id=914308634]
+visible = false
 texture_filter = 1
 scale = Vector2(4, 4)
-texture = ExtResource("1_guown")
+texture = ExtResource("4_vlkcm")
 
 [node name="MiddleNode" type="Node2D" parent="MiddleEnv" unique_id=1290972170]
 
 [node name="LeftEnv" type="Sprite2D" parent="." unique_id=1967810658]
+visible = false
 texture_filter = 1
 position = Vector2(-1920, 0)
 scale = Vector2(4, 4)
-texture = ExtResource("2_la7k2")
+texture = ExtResource("5_xix5s")
 
 [node name="LeftNode" type="Node2D" parent="LeftEnv" unique_id=333678548]
 
 [node name="RightEnv" type="Sprite2D" parent="." unique_id=1859116324]
+visible = false
 texture_filter = 1
 position = Vector2(1920, 0)
 scale = Vector2(4, 4)
-texture = ExtResource("3_fkwth")
+texture = ExtResource("6_3kf0f")
 
 [node name="RightNode" type="Node2D" parent="RightEnv" unique_id=1108067385]
 
-[node name="PlayerCam" type="Camera2D" parent="." unique_id=906582582]
-script = ExtResource("1_jegum")
+[node name="PlayerCam" type="Camera2D" parent="." unique_id=906582582 groups=["Camera"]]
+script = ExtResource("7_5rd25")
+flashlight_on = true
+
+[node name="Flashlight" type="PointLight2D" parent="PlayerCam" unique_id=434818773]
+texture_filter = 1
+color = Color(1, 1, 0.8509804, 1)
+energy = 0.5
+texture = ExtResource("8_t3inh")
+texture_scale = 5.0
 
 [node name="Top" type="Area2D" parent="." unique_id=2058118966 groups=["TopColl"]]
 
@@ -145,7 +202,7 @@ shape = SubResource("SegmentShape2D_ghwf5")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="right" unique_id=625156984]
 shape = SubResource("SegmentShape2D_qbdml")
 
-[node name="FishSpawner" parent="." unique_id=465246732 instance=ExtResource("12_h1i4w")]
+[node name="FishSpawner" parent="." unique_id=465246732 instance=ExtResource("8_4360b")]
 total_num_of_fish = 100
 total_num_of_evil_fish = 1
 
@@ -154,11 +211,11 @@ total_num_of_evil_fish = 1
 [node name="WaterShader" type="TextureRect" parent="." unique_id=559983567]
 top_level = true
 material = SubResource("ShaderMaterial_c013g")
-offset_left = -3072.0
-offset_top = -784.0
-offset_right = 2928.0
-offset_bottom = 716.0
-texture = ExtResource("7_383wc")
+offset_left = -2984.0
+offset_top = -736.0
+offset_right = 3016.0
+offset_bottom = 764.0
+texture = ExtResource("10_s02gn")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=11098716]
 offset = Vector2(960, 540)
@@ -187,10 +244,15 @@ position = Vector2(-900, 0)
 [node name="Sprite2D" type="Sprite2D" parent="CanvasLayer/LeftRightButtons/LeftButton" unique_id=1376304463]
 texture_filter = 1
 scale = Vector2(2, 2)
-texture = ExtResource("8_higff")
+texture = ExtResource("11_h7c7e")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/LeftRightButtons/LeftButton" unique_id=1472601035]
+visible = false
 shape = SubResource("RectangleShape2D_383wc")
+
+[node name="ButtonFlavor" type="Node" parent="CanvasLayer/LeftRightButtons/LeftButton" unique_id=562298391]
+script = ExtResource("12_xe1be")
+metadata/_custom_type_script = "uid://cv7d3ohvp3khw"
 
 [node name="Rightbutton" type="Area2D" parent="CanvasLayer/LeftRightButtons" unique_id=1966551688]
 z_index = 1
@@ -200,11 +262,15 @@ position = Vector2(900, 0)
 [node name="Sprite2D" type="Sprite2D" parent="CanvasLayer/LeftRightButtons/Rightbutton" unique_id=15801074]
 texture_filter = 1
 scale = Vector2(2, 2)
-texture = ExtResource("8_higff")
+texture = ExtResource("11_h7c7e")
 flip_h = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/LeftRightButtons/Rightbutton" unique_id=662833858]
 shape = SubResource("RectangleShape2D_higff")
+
+[node name="ButtonFlavor" type="Node" parent="CanvasLayer/LeftRightButtons/Rightbutton" unique_id=387617846]
+script = ExtResource("12_xe1be")
+metadata/_custom_type_script = "uid://cv7d3ohvp3khw"
 
 [node name="TimerAndBar" type="Control" parent="CanvasLayer" unique_id=1805057109]
 layout_mode = 3
@@ -237,9 +303,14 @@ grow_vertical = 2
 text = "0:00"
 label_settings = SubResource("LabelSettings_qk0xr")
 horizontal_alignment = 1
-script = ExtResource("6_f0bte")
+script = ExtResource("14_j0qw6")
+max_time = 30
 
 [node name="Timer" type="Timer" parent="CanvasLayer/TimerAndBar" unique_id=814754477]
+autostart = true
+
+[node name="TimerForProgBarSmooth" type="Timer" parent="CanvasLayer/TimerAndBar" unique_id=832808603]
+wait_time = 0.1
 autostart = true
 
 [node name="OxygenBar" type="ProgressBar" parent="CanvasLayer/TimerAndBar" unique_id=572548867]
@@ -248,10 +319,8 @@ offset_left = -256.0
 offset_top = -508.0
 offset_right = 256.0
 offset_bottom = -481.0
-theme_override_fonts/font = ExtResource("9_higff")
-theme_override_styles/background = SubResource("StyleBoxFlat_qk0xr")
-theme_override_styles/fill = SubResource("StyleBoxFlat_70o4s")
-step = 1.0
+theme_override_fonts/font = ExtResource("13_avfp4")
+step = 0.1
 value = 100.0
 show_percentage = false
 
@@ -276,37 +345,49 @@ horizontal_alignment = 1
 layout_mode = 3
 anchors_preset = 0
 mouse_filter = 2
-script = ExtResource("7_6o0tx")
+script = ExtResource("15_oi0m8")
 
 [node name="ErrorHolder1" type="Sprite2D" parent="CanvasLayer/ErrorManager" unique_id=2136418250]
 texture_filter = 1
 position = Vector2(-70, -340)
 scale = Vector2(2, 2)
-texture = ExtResource("13_85hdp")
+texture = ExtResource("16_wvw54")
 
 [node name="Banana" type="Sprite2D" parent="CanvasLayer/ErrorManager/ErrorHolder1" unique_id=2061030986]
 visible = false
-texture = ExtResource("14_c013g")
+texture = ExtResource("17_vbynt")
 
 [node name="ErrorHolder2" type="Sprite2D" parent="CanvasLayer/ErrorManager" unique_id=556635082]
 texture_filter = 1
 position = Vector2(0, -340)
 scale = Vector2(2, 2)
-texture = ExtResource("13_85hdp")
+texture = ExtResource("16_wvw54")
 
 [node name="Banana2" type="Sprite2D" parent="CanvasLayer/ErrorManager/ErrorHolder2" unique_id=970267539]
 visible = false
-texture = ExtResource("14_c013g")
+texture = ExtResource("17_vbynt")
 
 [node name="ErrorHolder3" type="Sprite2D" parent="CanvasLayer/ErrorManager" unique_id=1105229613]
 texture_filter = 1
 position = Vector2(70, -340)
 scale = Vector2(2, 2)
-texture = ExtResource("13_85hdp")
+texture = ExtResource("16_wvw54")
 
 [node name="Banana3" type="Sprite2D" parent="CanvasLayer/ErrorManager/ErrorHolder3" unique_id=550582661]
 visible = false
-texture = ExtResource("14_c013g")
+texture = ExtResource("17_vbynt")
+
+[node name="Cracks1" type="Sprite2D" parent="CanvasLayer/ErrorManager" unique_id=890547968]
+visible = false
+top_level = true
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("9_xix5s")
+
+[node name="Cracks2" type="Sprite2D" parent="CanvasLayer/ErrorManager" unique_id=568073325]
+visible = false
+top_level = true
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("10_3kf0f")
 
 [node name="FihctionaryContain" type="Control" parent="CanvasLayer" unique_id=554235469]
 layout_mode = 3
@@ -315,21 +396,35 @@ mouse_filter = 2
 
 [node name="FihctionaryButton" type="Area2D" parent="CanvasLayer/FihctionaryContain" unique_id=821583114]
 position = Vector2(848, 436)
-script = ExtResource("9_gjbv1")
+script = ExtResource("18_ijug0")
 
 [node name="Sprite2D" type="Sprite2D" parent="CanvasLayer/FihctionaryContain/FihctionaryButton" unique_id=964859611]
 texture_filter = 1
 scale = Vector2(2, 2)
-texture = ExtResource("14_higff")
+texture = ExtResource("19_ovb48")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/FihctionaryContain/FihctionaryButton" unique_id=722468842]
 shape = SubResource("RectangleShape2D_nm8dd")
 
-[node name="FictionaryScrollingList" parent="CanvasLayer" unique_id=803939928 instance=ExtResource("11_h1i4w")]
+[node name="ButtonFlavor" type="Node" parent="CanvasLayer/FihctionaryContain/FihctionaryButton" unique_id=1355611464]
+script = ExtResource("12_xe1be")
+metadata/_custom_type_script = "uid://cv7d3ohvp3khw"
+
+[node name="FictionaryScrollingList" parent="CanvasLayer" unique_id=803939928 instance=ExtResource("20_jccqh")]
 visible = false
 mouse_filter = 2
+
+[node name="FinwalkerTrackerLabel" type="Label" parent="CanvasLayer" unique_id=1634622183]
+offset_left = -932.0
+offset_top = -516.0
+offset_right = -795.0
+offset_bottom = -490.0
+text = "Finwalkers left: 0"
+label_settings = SubResource("LabelSettings_76ew3")
+script = ExtResource("21_u5e8x")
 
 [connection signal="input_event" from="CanvasLayer/LeftRightButtons/LeftButton" to="PlayerCam" method="_on_left_button_input_event"]
 [connection signal="input_event" from="CanvasLayer/LeftRightButtons/Rightbutton" to="PlayerCam" method="_on_rightbutton_input_event"]
 [connection signal="timeout" from="CanvasLayer/TimerAndBar/Timer" to="CanvasLayer/TimerAndBar/TimerLabel" method="_on_timer_timeout"]
+[connection signal="timeout" from="CanvasLayer/TimerAndBar/TimerForProgBarSmooth" to="CanvasLayer/TimerAndBar/TimerLabel" method="_on_timer_for_prog_bar_smooth_timeout"]
 [connection signal="input_event" from="CanvasLayer/FihctionaryContain/FihctionaryButton" to="CanvasLayer/FihctionaryContain/FihctionaryButton" method="_on_input_event"]

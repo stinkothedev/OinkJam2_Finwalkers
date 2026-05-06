@@ -25,3 +25,6 @@ func _ready() -> void:
 		var random_y_pos = randi_range(-sector_vert_bound, sector_vert_bound)
 		spawned_fish.global_position = Vector2(random_x_pos, random_y_pos)
 		
+func _process(delta: float) -> void:
+	if current_evil_fish == 0:
+		get_tree().change_scene_to_file("res://Scenes/WinScreenTemp.tscn")
