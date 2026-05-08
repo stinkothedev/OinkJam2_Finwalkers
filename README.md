@@ -268,3 +268,12 @@ Trenches = 4
 - Custom cursor needs to be centered in top left- will re-export later
 - Added a 'crack' HUD effect when player makes mistake
 - Began creating a fish class for easier method of organizing and spawning fish
+
+## Day 7 - 5/7
+
+- Changed the way game environment works- it is no longer split into sectors but is one giant play area. Camera movement is based on WASD
+- Added a camera harness to separate movement from aiming
+- Created music for main menu, and each depth. Will import in a future update
+- Made some adjustments to scrolling list
+- Experimented with main menu- specifically pixel/dither video
+- Worked on evil traits, sepcifically otherwordly scales and human limbs
