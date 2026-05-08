@@ -268,4 +268,3 @@ Trenches = 4
 - Custom cursor needs to be centered in top left- will re-export later
 - Added a 'crack' HUD effect when player makes mistake
 - Began creating a fish class for easier method of organizing and spawning fish
-

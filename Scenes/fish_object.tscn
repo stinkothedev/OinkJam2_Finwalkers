@@ -9,7 +9,6 @@ height = 128.0
 
 [node name="Fish" type="CharacterBody2D" unique_id=1854498582]
 script = ExtResource("1_hpuoc")
-am_i_evil = false
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2121077879]
 texture_filter = 1

@@ -2,15 +2,29 @@
 
 [ext_resource type="FontFile" uid="uid://ty6tbqn57plb" path="res://Fonts/BlackMetalSans.ttf" id="1_853f1"]
 [ext_resource type="Script" uid="uid://kjqbqdgr6uaj" path="res://Scripts/level_one_button.gd" id="1_tt5f1"]
+[ext_resource type="Shader" uid="uid://b84p76yivtcvd" path="res://Shaders/squiggle.gdshader" id="2_ghw46"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_bnhvo"]
 size = Vector3(100, 100, 1)
 
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_df05h"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_8um5k"]
+noise = SubResource("FastNoiseLite_df05h")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_xim88"]
+shader = ExtResource("2_ghw46")
+shader_parameter/scale = Vector2(1, 1)
+shader_parameter/strength = 0.1
+shader_parameter/fps = 3.0
+shader_parameter/noise = SubResource("NoiseTexture2D_8um5k")
+
 [sub_resource type="LabelSettings" id="LabelSettings_bnhvo"]
 font = ExtResource("1_853f1")
 font_size = 100
-
-[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_853f1"]
+shadow_size = 20
+shadow_color = Color(0, 0, 0, 0.21568628)
+shadow_offset = Vector2(-1.77, 1)
 
 [node name="MainMenu" type="Node2D" unique_id=1881833560]
 
@@ -25,20 +39,66 @@ scale = Vector2(25.06, 13.7)
 mesh = SubResource("BoxMesh_bnhvo")
 
 [node name="Label" type="Label" parent="Artandstuff" unique_id=1661545039]
-offset_left = -900.0
-offset_top = -500.0
-offset_right = -367.0
-offset_bottom = -346.0
+material = SubResource("ShaderMaterial_xim88")
+offset_left = 400.0
+offset_top = 360.0
+offset_right = 933.0
+offset_bottom = 514.0
 text = "Finwalkers"
 label_settings = SubResource("LabelSettings_bnhvo")
 
-[node name="LevelOneButton" type="Button" parent="." unique_id=1124818395]
-offset_left = -808.0
-offset_top = 64.0
-offset_right = -600.0
-offset_bottom = 128.0
-text = "LEVEL ONE"
-icon = SubResource("PlaceholderTexture2D_853f1")
+[node name="SunlightButton" type="Button" parent="." unique_id=1124818395]
+offset_left = -896.0
+offset_top = -136.0
+offset_right = -688.0
+offset_bottom = -70.0
+theme_override_fonts/font = ExtResource("1_853f1")
+theme_override_font_sizes/font_size = 37
+text = "Sunlight"
 script = ExtResource("1_tt5f1")
 
-[connection signal="pressed" from="LevelOneButton" to="LevelOneButton" method="_on_pressed"]
+[node name="SunlightButton2" type="Button" parent="." unique_id=1784823157]
+offset_left = -896.0
+offset_top = -8.0
+offset_right = -688.0
+offset_bottom = 58.0
+theme_override_fonts/font = ExtResource("1_853f1")
+theme_override_font_sizes/font_size = 37
+text = "Twilight"
+script = ExtResource("1_tt5f1")
+
+[node name="SunlightButton3" type="Button" parent="." unique_id=363955231]
+offset_left = -896.0
+offset_top = 120.0
+offset_right = -688.0
+offset_bottom = 186.0
+theme_override_fonts/font = ExtResource("1_853f1")
+theme_override_font_sizes/font_size = 37
+text = "Midnight"
+script = ExtResource("1_tt5f1")
+
+[node name="SunlightButton4" type="Button" parent="." unique_id=895670130]
+offset_left = -896.0
+offset_top = 248.0
+offset_right = -688.0
+offset_bottom = 314.0
+theme_override_fonts/font = ExtResource("1_853f1")
+theme_override_font_sizes/font_size = 37
+text = "Abyss"
+script = ExtResource("1_tt5f1")
+
+[node name="SunlightButton5" type="Button" parent="." unique_id=2069107596]
+offset_left = -896.0
+offset_top = 384.0
+offset_right = -688.0
+offset_bottom = 450.0
+theme_override_fonts/font = ExtResource("1_853f1")
+theme_override_font_sizes/font_size = 37
+text = "Trench"
+script = ExtResource("1_tt5f1")
+
+[connection signal="pressed" from="SunlightButton" to="SunlightButton" method="_on_pressed"]
+[connection signal="pressed" from="SunlightButton2" to="SunlightButton2" method="_on_pressed"]
+[connection signal="pressed" from="SunlightButton3" to="SunlightButton3" method="_on_pressed"]
+[connection signal="pressed" from="SunlightButton4" to="SunlightButton4" method="_on_pressed"]
+[connection signal="pressed" from="SunlightButton5" to="SunlightButton5" method="_on_pressed"]
