@@ -2,15 +2,14 @@ extends CharacterBody2D
 
 ### References and preloads
 @onready var fish_sprite: Sprite2D = $Sprite2D
-@onready var friendly_sprite : Texture2D = preload("res://Art/pixelsalmon_1.png")
-@onready var enemy_sprite : Texture2D = preload("res://Art/grungefish_1.png")
 
 @onready var camera: Camera2D = get_tree().get_first_node_in_group("Camera")
 @onready var fish_spawner: Node2D = get_tree().get_first_node_in_group("FishSpawner")
 
+var selected_fish_resource
 
 ### Other vals
-@export var am_i_evil = true
+var am_i_evil : bool
 var random_vert_val: float
 var random_hor_val: float
 var speed: int
@@ -18,23 +17,15 @@ var speed: int
 
 func _ready() -> void:
 	
-	### Determines what sprite the fish will have (currently only good or evil)
-	fish_sprite.texture = friendly_sprite
-	
-	if am_i_evil == true:
-		fish_sprite.texture = enemy_sprite
-	else:
-		fish_sprite.modulate = Color(randf_range(0, 1), randf_range(0, 1), randf_range(0, 1), 1.0)
+	if am_i_evil == false:
+		selected_fish_resource = Global.fish_list.pick_random()
+		fish_sprite.texture = selected_fish_resource.fish_sprite
 		
 	
 	random_vert_val = randf_range(-1, 1)
 	random_hor_val = randf_range(-1, 1)
 	speed = randi_range(50, 200)
 	
-
-	
-
-
 
 func _physics_process(delta: float) -> void:
 	var direction = Vector2(random_hor_val, random_vert_val)

@@ -5,7 +5,7 @@ class_name FishClass
 @export var fish_name: String
 @export var fish_desc: String
 @export var fish_sprite: CompressedTexture2D
-@export var evil: bool = false
+
 
 @export_category("Fish Properties")
 @export var min_size: Vector2 = Vector2(2, 2)
