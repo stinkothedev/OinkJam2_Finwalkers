@@ -9,6 +9,11 @@ var current_mistakes: int = 0:
 
 var max_mistakes: int = 3
 
+var current_depth: String
+
+var sector_hor_bound = 2840 #This is the dimension of cam * 1.5 (specifically 1920 * 1.5), rounded down some
+var sector_vert_bound = 1620 #This is total sector height / 2 to get the upper and lower bound of screen
+
 
 ###############################################################################
 ### Fish Stuff ###
@@ -23,14 +28,15 @@ var evil_traits : Array[Array] = [easy_evil_traits, med_evil_traits, hard_evil_t
 var otherwordly_scales_content : Array[CompressedTexture2D] = [preload("res://Art/grungefish_1.png"), preload("res://Art/grungefish_2.png"), preload("res://Art/toyfish.png"), preload("res://Art/fishstick.png"), preload("res://Art/fortnitefish.png")]
 var human_limbs_content : Array[CompressedTexture2D] = [preload("res://Art/humanear.png"), preload("res://Art/humaneye.png"), preload("res://Art/humanfoot.png"), preload("res://Art/humanhand.png")]
 ###abnormal movements
-###lovecraftiant essence
+var lovecraftian_essence_content = preload("res://Particles/LovecraftianParts.tscn")
 ###abnormal_size
 ###glitch
 ###infection
 var unregistered_fish : Array[CompressedTexture2D] = []
 
 var fish_list : Array[FishClass] = [
-	preload("res://Fish Resources/Salmon.tres")
+	preload("res://Fish Resources/Salmon.tres"),
+	preload("res://Fish Resources/Snailfish.tres")
 	
 	
 	

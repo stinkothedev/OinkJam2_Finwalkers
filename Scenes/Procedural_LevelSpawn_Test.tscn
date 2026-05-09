@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bg42608ca28jd"]
 
-[ext_resource type="Script" uid="uid://bpqxtr5akagcb" path="res://Scenes/procedural_level_spawn_test.gd" id="1_lxi07"]
+[ext_resource type="Script" uid="uid://bpqxtr5akagcb" path="res://Scripts/procedural_level_spawn_test.gd" id="1_lxi07"]
 [ext_resource type="Texture2D" uid="uid://b1ymh2buv3d80" path="res://Art/TempArt/TestingBackground2.png" id="2_pkcen"]
 [ext_resource type="Script" uid="uid://malmm5orpeqm" path="res://Scripts/player_cam.gd" id="3_6ctra"]
 [ext_resource type="Texture2D" uid="uid://0u8ongwudbwq" path="res://Art/TempArt/placeholder.png" id="4_c06ew"]

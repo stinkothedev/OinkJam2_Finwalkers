@@ -8,4 +8,7 @@ script = ExtResource("1_iyydx")
 fish_name = "Salmon"
 fish_desc = "A normal salmon."
 fish_sprite = ExtResource("1_uso5d")
+can_spawn_sunlight = true
+can_spawn_twilight = true
+can_spawn_midnight = true
 metadata/_custom_type_script = "uid://dan8mo2t512bj"

@@ -3,6 +3,12 @@
 [ext_resource type="Texture2D" uid="uid://c5jvguhvbowut" path="res://Art/rough_bubble.png" id="1_u7ev2"]
 [ext_resource type="Script" uid="uid://yd1w5ymiajqg" path="res://Particles/particles_bubbles.gd" id="2_n2mnb"]
 
+[sub_resource type="Gradient" id="Gradient_n2mnb"]
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_lxdha"]
+gradient = SubResource("Gradient_n2mnb")
+
 [sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_n2mnb"]
 lifetime_randomness = 0.15
 particle_flag_disable_z = true
@@ -17,6 +23,7 @@ initial_velocity_min = -100.0
 initial_velocity_max = 100.0
 gravity = Vector3(0, -300, 0)
 scale_min = 0.5
+color_ramp = SubResource("GradientTexture1D_lxdha")
 turbulence_enabled = true
 turbulence_noise_strength = 0.1
 turbulence_noise_scale = 0.1
