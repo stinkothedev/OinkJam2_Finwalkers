@@ -7,6 +7,8 @@
 [ext_resource type="LabelSettings" uid="uid://xepgras5341h" path="res://Fonts/Fihctionary_BigFormat.tres" id="3_fb2s8"]
 [ext_resource type="Texture2D" uid="uid://c8ew0enea1ud6" path="res://Art/dark_text_plate.png" id="6_dogt3"]
 [ext_resource type="Texture2D" uid="uid://cairfmhr4vooe" path="res://Art/grungefish_1.png" id="7_k662b"]
+[ext_resource type="Texture2D" uid="uid://dscxpdqwhmy7x" path="res://Art/humaneye.png" id="8_gt23f"]
+[ext_resource type="Texture2D" uid="uid://c4ct1ejnevaiq" path="res://Art/lovecraftian_particles.png" id="9_tlg6b"]
 
 [node name="ScrollingList" type="Control" unique_id=803939928]
 layout_mode = 3
@@ -22,6 +24,7 @@ offset_bottom = 376.0
 color = Color(0.16078432, 0.16078432, 0.16078432, 0.5058824)
 
 [node name="FihctionaryScroll" type="ScrollContainer" parent="." unique_id=1404538283]
+visible = false
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -79,7 +82,6 @@ Colors:"
 label_settings = ExtResource("3_dogt3")
 
 [node name="FinwalkerTraitsList" type="ScrollContainer" parent="." unique_id=2067882167]
-visible = false
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -132,26 +134,31 @@ offset_right = 139.0
 offset_bottom = 106.835
 text = "
 
-Something isn't right..."
+Appears to have 'different' scales."
 label_settings = ExtResource("3_dogt3")
 
-[node name="Fish2" type="Control" parent="FinwalkerTraitsList/VBoxContainer" unique_id=975880150]
+[node name="Fish2" type="Control" parent="FinwalkerTraitsList/VBoxContainer" unique_id=196193346]
 custom_minimum_size = Vector2(0, 128)
 layout_mode = 2
 
-[node name="Background" type="Sprite2D" parent="FinwalkerTraitsList/VBoxContainer/Fish2" unique_id=322563523]
+[node name="Background" type="Sprite2D" parent="FinwalkerTraitsList/VBoxContainer/Fish2" unique_id=1708336588]
 texture_filter = 1
 position = Vector2(298, 63.70501)
 scale = Vector2(4.71875, 5.3579164)
 texture = ExtResource("6_dogt3")
 
-[node name="Fish" type="Sprite2D" parent="FinwalkerTraitsList/VBoxContainer/Fish2" unique_id=1012249769]
+[node name="Fish" type="Sprite2D" parent="FinwalkerTraitsList/VBoxContainer/Fish2" unique_id=67917538]
 texture_filter = 1
 position = Vector2(140, 64)
 scale = Vector2(3, 3)
-texture = ExtResource("7_k662b")
+texture = ExtResource("1_dykr2")
 
-[node name="Name" type="Label" parent="FinwalkerTraitsList/VBoxContainer/Fish2" unique_id=2137212761]
+[node name="Sprite2D" type="Sprite2D" parent="FinwalkerTraitsList/VBoxContainer/Fish2/Fish" unique_id=426091189]
+position = Vector2(10.666664, -2.000002)
+scale = Vector2(0.34375, 0.34375)
+texture = ExtResource("8_gt23f")
+
+[node name="Name" type="Label" parent="FinwalkerTraitsList/VBoxContainer/Fish2" unique_id=147160440]
 layout_mode = 0
 offset_left = 310.0
 offset_top = 8.44
@@ -159,36 +166,52 @@ offset_right = 366.0
 offset_bottom = 46.44
 size_flags_horizontal = 3
 size_flags_vertical = 1
-text = "Otherwordly Scales"
+text = "Humanoid Limbs"
 label_settings = ExtResource("3_fb2s8")
 
-[node name="Description" type="Label" parent="FinwalkerTraitsList/VBoxContainer/Fish2/Name" unique_id=11058925]
+[node name="Description" type="Label" parent="FinwalkerTraitsList/VBoxContainer/Fish2/Name" unique_id=272865023]
 layout_mode = 0
 offset_top = 8.835
 offset_right = 139.0
 offset_bottom = 106.835
 text = "
 
-Something isn't right..."
+Has human body parts."
 label_settings = ExtResource("3_dogt3")
 
-[node name="Fish3" type="Control" parent="FinwalkerTraitsList/VBoxContainer" unique_id=1797842239]
+[node name="Fish3" type="Control" parent="FinwalkerTraitsList/VBoxContainer" unique_id=885435375]
 custom_minimum_size = Vector2(0, 128)
 layout_mode = 2
 
-[node name="Background" type="Sprite2D" parent="FinwalkerTraitsList/VBoxContainer/Fish3" unique_id=848628541]
+[node name="Background" type="Sprite2D" parent="FinwalkerTraitsList/VBoxContainer/Fish3" unique_id=2102067235]
 texture_filter = 1
 position = Vector2(298, 63.70501)
 scale = Vector2(4.71875, 5.3579164)
 texture = ExtResource("6_dogt3")
 
-[node name="Fish" type="Sprite2D" parent="FinwalkerTraitsList/VBoxContainer/Fish3" unique_id=730562537]
+[node name="Fish" type="Sprite2D" parent="FinwalkerTraitsList/VBoxContainer/Fish3" unique_id=479072898]
 texture_filter = 1
 position = Vector2(140, 64)
 scale = Vector2(3, 3)
-texture = ExtResource("7_k662b")
+texture = ExtResource("1_dykr2")
 
-[node name="Name" type="Label" parent="FinwalkerTraitsList/VBoxContainer/Fish3" unique_id=1193312343]
+[node name="Sprite2D" type="Sprite2D" parent="FinwalkerTraitsList/VBoxContainer/Fish3/Fish" unique_id=2120795380]
+position = Vector2(7.687, -9.1)
+texture = ExtResource("9_tlg6b")
+
+[node name="Sprite2D2" type="Sprite2D" parent="FinwalkerTraitsList/VBoxContainer/Fish3/Fish" unique_id=1004764715]
+position = Vector2(-5.163, -6.78)
+texture = ExtResource("9_tlg6b")
+
+[node name="Sprite2D3" type="Sprite2D" parent="FinwalkerTraitsList/VBoxContainer/Fish3/Fish" unique_id=333831460]
+position = Vector2(-19.213, 3.43)
+texture = ExtResource("9_tlg6b")
+
+[node name="Sprite2D4" type="Sprite2D" parent="FinwalkerTraitsList/VBoxContainer/Fish3/Fish" unique_id=877873628]
+position = Vector2(-30.558, -8.415)
+texture = ExtResource("9_tlg6b")
+
+[node name="Name" type="Label" parent="FinwalkerTraitsList/VBoxContainer/Fish3" unique_id=1109761203]
 layout_mode = 0
 offset_left = 310.0
 offset_top = 8.44
@@ -196,165 +219,17 @@ offset_right = 366.0
 offset_bottom = 46.44
 size_flags_horizontal = 3
 size_flags_vertical = 1
-text = "Otherwordly Scales"
+text = "Lovecraftian Particles"
 label_settings = ExtResource("3_fb2s8")
 
-[node name="Description" type="Label" parent="FinwalkerTraitsList/VBoxContainer/Fish3/Name" unique_id=1376807620]
+[node name="Description" type="Label" parent="FinwalkerTraitsList/VBoxContainer/Fish3/Name" unique_id=682029202]
 layout_mode = 0
 offset_top = 8.835
 offset_right = 139.0
 offset_bottom = 106.835
 text = "
 
-Something isn't right..."
-label_settings = ExtResource("3_dogt3")
-
-[node name="Fish4" type="Control" parent="FinwalkerTraitsList/VBoxContainer" unique_id=659589924]
-custom_minimum_size = Vector2(0, 128)
-layout_mode = 2
-
-[node name="Background" type="Sprite2D" parent="FinwalkerTraitsList/VBoxContainer/Fish4" unique_id=362426720]
-texture_filter = 1
-position = Vector2(298, 63.70501)
-scale = Vector2(4.71875, 5.3579164)
-texture = ExtResource("6_dogt3")
-
-[node name="Fish" type="Sprite2D" parent="FinwalkerTraitsList/VBoxContainer/Fish4" unique_id=2105697166]
-texture_filter = 1
-position = Vector2(140, 64)
-scale = Vector2(3, 3)
-texture = ExtResource("7_k662b")
-
-[node name="Name" type="Label" parent="FinwalkerTraitsList/VBoxContainer/Fish4" unique_id=1989225720]
-layout_mode = 0
-offset_left = 310.0
-offset_top = 8.44
-offset_right = 366.0
-offset_bottom = 46.44
-size_flags_horizontal = 3
-size_flags_vertical = 1
-text = "Otherwordly Scales"
-label_settings = ExtResource("3_fb2s8")
-
-[node name="Description" type="Label" parent="FinwalkerTraitsList/VBoxContainer/Fish4/Name" unique_id=1351692165]
-layout_mode = 0
-offset_top = 8.835
-offset_right = 139.0
-offset_bottom = 106.835
-text = "
-
-Something isn't right..."
-label_settings = ExtResource("3_dogt3")
-
-[node name="Fish5" type="Control" parent="FinwalkerTraitsList/VBoxContainer" unique_id=253804909]
-custom_minimum_size = Vector2(0, 128)
-layout_mode = 2
-
-[node name="Background" type="Sprite2D" parent="FinwalkerTraitsList/VBoxContainer/Fish5" unique_id=1839543860]
-texture_filter = 1
-position = Vector2(298, 63.70501)
-scale = Vector2(4.71875, 5.3579164)
-texture = ExtResource("6_dogt3")
-
-[node name="Fish" type="Sprite2D" parent="FinwalkerTraitsList/VBoxContainer/Fish5" unique_id=1238858041]
-texture_filter = 1
-position = Vector2(140, 64)
-scale = Vector2(3, 3)
-texture = ExtResource("7_k662b")
-
-[node name="Name" type="Label" parent="FinwalkerTraitsList/VBoxContainer/Fish5" unique_id=1126228784]
-layout_mode = 0
-offset_left = 310.0
-offset_top = 8.44
-offset_right = 366.0
-offset_bottom = 46.44
-size_flags_horizontal = 3
-size_flags_vertical = 1
-text = "Otherwordly Scales"
-label_settings = ExtResource("3_fb2s8")
-
-[node name="Description" type="Label" parent="FinwalkerTraitsList/VBoxContainer/Fish5/Name" unique_id=655464011]
-layout_mode = 0
-offset_top = 8.835
-offset_right = 139.0
-offset_bottom = 106.835
-text = "
-
-Something isn't right..."
-label_settings = ExtResource("3_dogt3")
-
-[node name="Fish6" type="Control" parent="FinwalkerTraitsList/VBoxContainer" unique_id=54197475]
-custom_minimum_size = Vector2(0, 128)
-layout_mode = 2
-
-[node name="Background" type="Sprite2D" parent="FinwalkerTraitsList/VBoxContainer/Fish6" unique_id=980782431]
-texture_filter = 1
-position = Vector2(298, 63.70501)
-scale = Vector2(4.71875, 5.3579164)
-texture = ExtResource("6_dogt3")
-
-[node name="Fish" type="Sprite2D" parent="FinwalkerTraitsList/VBoxContainer/Fish6" unique_id=1057929046]
-texture_filter = 1
-position = Vector2(140, 64)
-scale = Vector2(3, 3)
-texture = ExtResource("7_k662b")
-
-[node name="Name" type="Label" parent="FinwalkerTraitsList/VBoxContainer/Fish6" unique_id=1557703175]
-layout_mode = 0
-offset_left = 310.0
-offset_top = 8.44
-offset_right = 366.0
-offset_bottom = 46.44
-size_flags_horizontal = 3
-size_flags_vertical = 1
-text = "Otherwordly Scales"
-label_settings = ExtResource("3_fb2s8")
-
-[node name="Description" type="Label" parent="FinwalkerTraitsList/VBoxContainer/Fish6/Name" unique_id=1305516336]
-layout_mode = 0
-offset_top = 8.835
-offset_right = 139.0
-offset_bottom = 106.835
-text = "
-
-Something isn't right..."
-label_settings = ExtResource("3_dogt3")
-
-[node name="Fish7" type="Control" parent="FinwalkerTraitsList/VBoxContainer" unique_id=243612172]
-custom_minimum_size = Vector2(0, 128)
-layout_mode = 2
-
-[node name="Background" type="Sprite2D" parent="FinwalkerTraitsList/VBoxContainer/Fish7" unique_id=671169737]
-texture_filter = 1
-position = Vector2(298, 63.70501)
-scale = Vector2(4.71875, 5.3579164)
-texture = ExtResource("6_dogt3")
-
-[node name="Fish" type="Sprite2D" parent="FinwalkerTraitsList/VBoxContainer/Fish7" unique_id=1212226932]
-texture_filter = 1
-position = Vector2(140, 64)
-scale = Vector2(3, 3)
-texture = ExtResource("7_k662b")
-
-[node name="Name" type="Label" parent="FinwalkerTraitsList/VBoxContainer/Fish7" unique_id=43107830]
-layout_mode = 0
-offset_left = 310.0
-offset_top = 8.44
-offset_right = 366.0
-offset_bottom = 46.44
-size_flags_horizontal = 3
-size_flags_vertical = 1
-text = "Otherwordly Scales"
-label_settings = ExtResource("3_fb2s8")
-
-[node name="Description" type="Label" parent="FinwalkerTraitsList/VBoxContainer/Fish7/Name" unique_id=1262370810]
-layout_mode = 0
-offset_top = 8.835
-offset_right = 139.0
-offset_bottom = 106.835
-text = "
-
-Something isn't right..."
+Emits small, black particles."
 label_settings = ExtResource("3_dogt3")
 
 [node name="FihctionaryButton" type="Button" parent="." unique_id=195143933]
@@ -363,7 +238,6 @@ offset_left = -168.0
 offset_top = -408.0
 offset_right = -73.0
 offset_bottom = -377.0
-toggle_mode = true
 text = "Fihctionary"
 
 [node name="FinwalkerTraitsButton" type="Button" parent="." unique_id=765346435]
@@ -372,8 +246,7 @@ offset_left = 64.0
 offset_top = -408.0
 offset_right = 196.0
 offset_bottom = -377.0
-toggle_mode = true
 text = "Finwalker Traits"
 
-[connection signal="toggled" from="FihctionaryButton" to="." method="_on_fihctionary_button_toggled"]
-[connection signal="toggled" from="FinwalkerTraitsButton" to="." method="_on_finwalker_traits_button_toggled"]
+[connection signal="pressed" from="FihctionaryButton" to="." method="_on_fihctionary_button_pressed"]
+[connection signal="pressed" from="FinwalkerTraitsButton" to="." method="_on_finwalker_traits_button_pressed"]

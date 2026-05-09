@@ -6,6 +6,12 @@ class_name FishClass
 @export var fish_desc: String
 @export var fish_sprite: CompressedTexture2D
 
+@export_category("Depths found in")
+@export var can_spawn_sunlight: bool
+@export var can_spawn_twilight: bool
+@export var can_spawn_midnight: bool
+@export var can_spawn_abyss: bool
+@export var can_spawn_trenches: bool
 
 @export_category("Fish Properties")
 @export var min_size: Vector2 = Vector2(2, 2)

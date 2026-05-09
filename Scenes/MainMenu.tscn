@@ -1,11 +1,14 @@
 [gd_scene format=3 uid="uid://c1ke7omglxx57"]
 
 [ext_resource type="FontFile" uid="uid://ty6tbqn57plb" path="res://Fonts/BlackMetalSans.ttf" id="1_853f1"]
+[ext_resource type="AudioStream" uid="uid://cxj2djmdtcyus" path="res://Music/MainMenu_draft1.wav" id="1_cmrfp"]
+[ext_resource type="Texture2D" uid="uid://1pq2scph2peo" path="res://Art/mainmenu_screen.png" id="1_koqhg"]
 [ext_resource type="Script" uid="uid://kjqbqdgr6uaj" path="res://Scripts/level_one_button.gd" id="1_tt5f1"]
 [ext_resource type="Shader" uid="uid://b84p76yivtcvd" path="res://Shaders/squiggle.gdshader" id="2_ghw46"]
-
-[sub_resource type="BoxMesh" id="BoxMesh_bnhvo"]
-size = Vector3(100, 100, 1)
+[ext_resource type="Script" uid="uid://d4ds1d2tm8wck" path="res://Scripts/twilight_button.gd" id="4_ghw46"]
+[ext_resource type="Script" uid="uid://b75q63uoxh8s0" path="res://Scripts/midnight_button.gd" id="5_df05h"]
+[ext_resource type="Script" uid="uid://hv3kqoyxi62a" path="res://Scripts/abyss_button.gd" id="6_8um5k"]
+[ext_resource type="Script" uid="uid://cc63w7eyj0x6m" path="res://Scripts/trench_button.gd" id="7_xim88"]
 
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_df05h"]
 
@@ -28,22 +31,28 @@ shadow_offset = Vector2(-1.77, 1)
 
 [node name="MainMenu" type="Node2D" unique_id=1881833560]
 
+[node name="MusicPlayer" type="AudioStreamPlayer2D" parent="." unique_id=1016340839]
+stream = ExtResource("1_cmrfp")
+autoplay = true
+max_distance = 6000.0
+attenuation = 0.0009111678
+panning_strength = 0.0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=557311209]
+texture_filter = 1
+scale = Vector2(4, 4)
+texture = ExtResource("1_koqhg")
+
 [node name="PlayerCam" type="Camera2D" parent="." unique_id=845027445]
 
 [node name="Artandstuff" type="Node" parent="." unique_id=515156275]
 
-[node name="Background" type="MeshInstance2D" parent="Artandstuff" unique_id=1406061445]
-visible = false
-position = Vector2(-13, -37)
-scale = Vector2(25.06, 13.7)
-mesh = SubResource("BoxMesh_bnhvo")
-
 [node name="Label" type="Label" parent="Artandstuff" unique_id=1661545039]
 material = SubResource("ShaderMaterial_xim88")
-offset_left = 400.0
-offset_top = 360.0
-offset_right = 933.0
-offset_bottom = 514.0
+offset_left = -928.0
+offset_top = -520.0
+offset_right = -395.0
+offset_bottom = -366.0
 text = "Finwalkers"
 label_settings = SubResource("LabelSettings_bnhvo")
 
@@ -57,7 +66,7 @@ theme_override_font_sizes/font_size = 37
 text = "Sunlight"
 script = ExtResource("1_tt5f1")
 
-[node name="SunlightButton2" type="Button" parent="." unique_id=1784823157]
+[node name="TwilightButton" type="Button" parent="." unique_id=1784823157]
 offset_left = -896.0
 offset_top = -8.0
 offset_right = -688.0
@@ -65,9 +74,9 @@ offset_bottom = 58.0
 theme_override_fonts/font = ExtResource("1_853f1")
 theme_override_font_sizes/font_size = 37
 text = "Twilight"
-script = ExtResource("1_tt5f1")
+script = ExtResource("4_ghw46")
 
-[node name="SunlightButton3" type="Button" parent="." unique_id=363955231]
+[node name="MidnightButton" type="Button" parent="." unique_id=363955231]
 offset_left = -896.0
 offset_top = 120.0
 offset_right = -688.0
@@ -75,9 +84,9 @@ offset_bottom = 186.0
 theme_override_fonts/font = ExtResource("1_853f1")
 theme_override_font_sizes/font_size = 37
 text = "Midnight"
-script = ExtResource("1_tt5f1")
+script = ExtResource("5_df05h")
 
-[node name="SunlightButton4" type="Button" parent="." unique_id=895670130]
+[node name="AbyssButton" type="Button" parent="." unique_id=895670130]
 offset_left = -896.0
 offset_top = 248.0
 offset_right = -688.0
@@ -85,9 +94,9 @@ offset_bottom = 314.0
 theme_override_fonts/font = ExtResource("1_853f1")
 theme_override_font_sizes/font_size = 37
 text = "Abyss"
-script = ExtResource("1_tt5f1")
+script = ExtResource("6_8um5k")
 
-[node name="SunlightButton5" type="Button" parent="." unique_id=2069107596]
+[node name="TrenchButton" type="Button" parent="." unique_id=2069107596]
 offset_left = -896.0
 offset_top = 384.0
 offset_right = -688.0
@@ -95,10 +104,10 @@ offset_bottom = 450.0
 theme_override_fonts/font = ExtResource("1_853f1")
 theme_override_font_sizes/font_size = 37
 text = "Trench"
-script = ExtResource("1_tt5f1")
+script = ExtResource("7_xim88")
 
 [connection signal="pressed" from="SunlightButton" to="SunlightButton" method="_on_pressed"]
-[connection signal="pressed" from="SunlightButton2" to="SunlightButton2" method="_on_pressed"]
-[connection signal="pressed" from="SunlightButton3" to="SunlightButton3" method="_on_pressed"]
-[connection signal="pressed" from="SunlightButton4" to="SunlightButton4" method="_on_pressed"]
-[connection signal="pressed" from="SunlightButton5" to="SunlightButton5" method="_on_pressed"]
+[connection signal="pressed" from="TwilightButton" to="TwilightButton" method="_on_pressed"]
+[connection signal="pressed" from="MidnightButton" to="MidnightButton" method="_on_pressed"]
+[connection signal="pressed" from="AbyssButton" to="AbyssButton" method="_on_pressed"]
+[connection signal="pressed" from="TrenchButton" to="TrenchButton" method="_on_pressed"]

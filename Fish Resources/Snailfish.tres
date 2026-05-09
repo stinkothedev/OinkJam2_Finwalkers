@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="FishClass" format=3 uid="uid://b2vda4w8n2t3c"]
+
+[ext_resource type="Texture2D" uid="uid://62vx8scwo3xd" path="res://Art/snailfish.png" id="1_36dn3"]
+[ext_resource type="Script" uid="uid://dan8mo2t512bj" path="res://Fish Resources/FishClass.gd" id="1_e3pxh"]
+
+[resource]
+script = ExtResource("1_e3pxh")
+fish_name = "Snailfish"
+fish_desc = "uhh"
+fish_sprite = ExtResource("1_36dn3")
+can_spawn_abyss = true
+can_spawn_trenches = true
+metadata/_custom_type_script = "uid://dan8mo2t512bj"
