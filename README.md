@@ -277,3 +277,21 @@ Trenches = 4
 - Made some adjustments to scrolling list
 - Experimented with main menu- specifically pixel/dither video
 - Worked on evil traits, sepcifically otherwordly scales and human limbs
+
+## Day 8 - 5/9
+- Fixed some bugs with Fihctionary GUI
+- Updated cursor to be correctly position for click and added white border for visibility
+- Added backgrounds for each level
+- Imported music and added music player for each level
+- Swapped flashlight texture to not be pixelated
+- Actually created seperate levels and added to main menu
+- Reworked the fish spawner/fish object- fish spawner now has less responsibility while fish object dictates necessary changes for evil traits
+- Added Lovecraftian Particles as a trait, and to the Fihctionary
+
+## Day 9 - 5/10
+- Added 'glitch' evil trait
+- Added 'infection' evil trait
+- Added 'abnormal size' evil trait
+- Added all current evil traits to Fihctionary
+- Added all current fish to Fihctionary
+- Create a small tutorial at Main Menu
