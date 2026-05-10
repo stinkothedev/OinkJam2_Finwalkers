@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://ew548kd2v7ei"]
+
+[ext_resource type="Shader" uid="uid://dshrupgcf6hu" path="res://Shaders/glitch.gdshader" id="1_gupes"]
+
+[resource]
+shader = ExtResource("1_gupes")
+shader_parameter/resolution = Vector2(64, 64)
+shader_parameter/noise = 0.50000002375
+shader_parameter/distort = 0.06
+shader_parameter/offset = 0.0

@@ -1,6 +1,6 @@
 extends Area2D
 
-@onready var list: Control = $"../../FictionaryScrollingList"
+@onready var list: Control = $"../../ScrollingList"
 	
 
 

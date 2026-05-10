@@ -146,7 +146,6 @@ shape = SubResource("SegmentShape2D_qbdml")
 [node name="FishSpawner" parent="." unique_id=465246732 instance=ExtResource("7_slqmw")]
 total_num_of_fish = 100
 total_num_of_evil_fish = 99
-allow_easy_evil = false
 allow_med_evil = true
 
 [node name="Objects" type="Node" parent="." unique_id=1585093953]
