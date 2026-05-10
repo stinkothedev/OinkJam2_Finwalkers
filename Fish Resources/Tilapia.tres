@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="FishClass" format=3 uid="uid://b0r5dw6l4rn76"]
+
+[ext_resource type="Texture2D" uid="uid://0u5oevcjjnyq" path="res://Art/Tilapia.png" id="1_2q608"]
+[ext_resource type="Script" uid="uid://dan8mo2t512bj" path="res://Fish Resources/FishClass.gd" id="1_64kv8"]
+
+[resource]
+script = ExtResource("1_64kv8")
+fish_name = "Tilapia"
+fish_desc = "teehee"
+fish_sprite = ExtResource("1_2q608")
+can_spawn_sunlight = true
+can_spawn_twilight = true
+metadata/_custom_type_script = "uid://dan8mo2t512bj"

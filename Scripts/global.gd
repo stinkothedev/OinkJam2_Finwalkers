@@ -36,7 +36,13 @@ var unregistered_fish : Array[CompressedTexture2D] = []
 
 var fish_list : Array[FishClass] = [
 	preload("res://Fish Resources/Salmon.tres"),
-	preload("res://Fish Resources/Snailfish.tres")
+	preload("res://Fish Resources/Snailfish.tres"),
+	preload("res://Fish Resources/Clownfish.tres"),
+	preload("res://Fish Resources/Herring.tres"),
+	preload("res://Fish Resources/HumpbackWhale.tres"),
+	preload("res://Fish Resources/Nautilus.tres"),
+	preload("res://Fish Resources/Sardine.tres"),
+	preload("res://Fish Resources/Tilapia.tres")
 	
 	
 	

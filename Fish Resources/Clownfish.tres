@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="FishClass" format=3 uid="uid://bjc6hit43qd1l"]
+
+[ext_resource type="Script" uid="uid://dan8mo2t512bj" path="res://Fish Resources/FishClass.gd" id="1_7gpkj"]
+[ext_resource type="Texture2D" uid="uid://voihhw4blvko" path="res://Art/clownfish.png" id="1_r8t8h"]
+
+[resource]
+script = ExtResource("1_7gpkj")
+fish_name = "Clownfish"
+fish_desc = "rawr"
+fish_sprite = ExtResource("1_r8t8h")
+can_spawn_sunlight = true
+metadata/_custom_type_script = "uid://dan8mo2t512bj"
