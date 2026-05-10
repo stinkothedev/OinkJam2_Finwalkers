@@ -3,9 +3,8 @@
 [ext_resource type="Script" uid="uid://bxtu5db2qu733" path="res://Scripts/test_fish.gd" id="1_hpuoc"]
 [ext_resource type="Texture2D" uid="uid://0u8ongwudbwq" path="res://Art/TempArt/placeholder.png" id="2_qltd8"]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_hgemj"]
-radius = 24.0
-height = 128.0
+[sub_resource type="CircleShape2D" id="CircleShape2D_hpuoc"]
+radius = 56.0
 
 [node name="Fish" type="CharacterBody2D" unique_id=1854498582]
 script = ExtResource("1_hpuoc")
@@ -19,7 +18,7 @@ texture = ExtResource("2_qltd8")
 
 [node name="ClickArea" type="CollisionShape2D" parent="Area2D" unique_id=1154190289]
 rotation = 1.5707964
-shape = SubResource("CapsuleShape2D_hgemj")
+shape = SubResource("CircleShape2D_hpuoc")
 debug_color = Color(0.9839038, 0, 0.35305634, 0.41960785)
 
 [connection signal="input_event" from="." to="." method="_on_input_event"]

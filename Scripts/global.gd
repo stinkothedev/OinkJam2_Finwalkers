@@ -18,7 +18,10 @@ var sector_vert_bound = 1620 #This is total sector height / 2 to get the upper a
 ###############################################################################
 ### Fish Stuff ###
 
-#, "abnormal_movements",
+#abnormal movement
+#unregistered fish
+
+
 var easy_evil_traits : Array[String] = [ "human_limbs", "otherwordly_scales"]
 var med_evil_traits : Array[String] = ["lovecraftian_essence", "abnormal_size"]
 var hard_evil_traits : Array[String] = ["glitch", "infection", "unregistered_fish"]
@@ -27,11 +30,10 @@ var evil_traits : Array[Array] = [easy_evil_traits, med_evil_traits, hard_evil_t
 
 var otherwordly_scales_content : Array[CompressedTexture2D] = [preload("res://Art/grungefish_1.png"), preload("res://Art/grungefish_2.png"), preload("res://Art/toyfish.png"), preload("res://Art/fishstick.png"), preload("res://Art/fortnitefish.png")]
 var human_limbs_content : Array[CompressedTexture2D] = [preload("res://Art/humanear.png"), preload("res://Art/humaneye.png"), preload("res://Art/humanfoot.png"), preload("res://Art/humanhand.png")]
-###abnormal movements
 var lovecraftian_essence_content = preload("res://Particles/LovecraftianParts.tscn")
-###abnormal_size
-###glitch
-###infection
+var abnormal_size_content = [Vector2(2, 1), Vector2(0.5, 0.5)]
+var glitch_content = preload("res://Materials/glitch_MAT.tres")
+var infection_content = Color(0.518, 0.745, 0.165, 1.0)
 var unregistered_fish : Array[CompressedTexture2D] = []
 
 var fish_list : Array[FishClass] = [

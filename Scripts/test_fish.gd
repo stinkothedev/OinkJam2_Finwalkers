@@ -159,13 +159,13 @@ func lovecraftian_essence(fish):
 	self.add_child(particle_system)
 	
 func abnormal_size(fish):
-	pass
+	fish.scale = Global.abnormal_size_content.pick_random()
 	
 func glitch(fish):
-	pass
-	
+	fish.fish_sprite.material = Global.glitch_content
+
 func infection(fish):
-	pass
+	fish.fish_sprite.modulate = Global.infection_content
 	
 func unregistered_fish(fish):
 	pass

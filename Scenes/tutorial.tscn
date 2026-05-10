@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://cnbybsvfyfppm"]
+
+[ext_resource type="LabelSettings" uid="uid://xepgras5341h" path="res://Fonts/Fihctionary_BigFormat.tres" id="1_ka2pi"]
+[ext_resource type="LabelSettings" uid="uid://c78qj6wt0xbjc" path="res://Fonts/Fihctionary_SmallFormat.tres" id="2_omtrn"]
+[ext_resource type="Texture2D" uid="uid://dean360ftdlib" path="res://Art/fihctionary-icon.png" id="3_i6t4g"]
+
+[node name="Tutorial" type="Control" unique_id=293854786]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1452984448]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -250.0
+offset_top = -250.0
+offset_right = 250.0
+offset_bottom = 250.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.38039216, 0.38039216, 0.38039216, 0.5882353)
+
+[node name="Welcome" type="Label" parent="." unique_id=624468980]
+layout_mode = 0
+offset_left = -176.0
+offset_top = -244.0
+offset_right = 176.0
+offset_bottom = -206.0
+text = "Can you handle the pressure?"
+label_settings = ExtResource("1_ka2pi")
+horizontal_alignment = 1
+
+[node name="Part1" type="Label" parent="." unique_id=171950135]
+layout_mode = 0
+offset_left = -216.0
+offset_top = -196.0
+offset_right = 216.0
+offset_bottom = 166.0
+text = "In Finwalkers, you are a deep sea diver, tasked with 
+searching the deep for Finwalkers: evil entities that 
+have invaded the ocean.
+
+Use WASD to pan the camera around the environment,
+Right-Click to zoom in,
+Left-Click to throw your harpoon.
+
+Your objective is to sniff out which creatures are
+the Finwalkers and eliminate them.
+
+Use your handy Fihctionary to reference what
+the Finwalkers could be hiding as.
+
+It looks like this!"
+label_settings = ExtResource("2_omtrn")
+horizontal_alignment = 1
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1458455620]
+position = Vector2(0, 204)
+texture = ExtResource("3_i6t4g")
