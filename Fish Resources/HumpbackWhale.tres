@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="FishClass" format=3 uid="uid://cro1nnx0kcnon"]
+
+[ext_resource type="Texture2D" uid="uid://bwj8avk2o3kiq" path="res://Art/HumpbackWhale.png" id="1_3k261"]
+[ext_resource type="Script" uid="uid://dan8mo2t512bj" path="res://Fish Resources/FishClass.gd" id="1_fr5hj"]
+
+[resource]
+script = ExtResource("1_fr5hj")
+fish_name = "Humpback Whale"
+fish_desc = "wow a whale"
+fish_sprite = ExtResource("1_3k261")
+can_spawn_sunlight = true
+metadata/_custom_type_script = "uid://dan8mo2t512bj"
