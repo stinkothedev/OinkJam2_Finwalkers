@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://d8kivebla40e"]
+
+[ext_resource type="Script" uid="uid://br3jee62nrewh" path="res://control.gd" id="1_0rqdt"]
+
+[node name="VolumeSlider" type="HSlider" unique_id=1512417272]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+max_value = 1.0
+step = 0.001
+script = ExtResource("1_0rqdt")
+bus_name = "Master"

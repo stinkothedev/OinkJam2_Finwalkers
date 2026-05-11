@@ -5,6 +5,7 @@ extends Control
 @onready var x_3: Sprite2D = $ErrorHolder3/Banana3
 @onready var cracks1: Sprite2D = $Cracks1
 @onready var cracks2: Sprite2D = $Cracks2
+@onready var crack_sound_player: AudioStreamPlayer2D = $CrackSoundPlayer
 
 
 @onready var error_array: Array = [x_1, x_2, x_3]
@@ -16,6 +17,7 @@ func _ready() -> void:
 	Global.mistake_made.connect(made_an_error)
 	
 func made_an_error():
+	crack_sound_player.play()
 	amount_of_errors += 1
 	error_array[amount_of_errors].visible = true
 	

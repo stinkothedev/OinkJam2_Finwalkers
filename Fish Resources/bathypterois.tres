@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="FishClass" format=3 uid="uid://drvm25q222ggy"]
+
+[ext_resource type="Script" uid="uid://dan8mo2t512bj" path="res://Fish Resources/FishClass.gd" id="1_j7fqy"]
+[ext_resource type="Texture2D" uid="uid://jpmpnfcja6sc" path="res://Art/new fish added/bathypterois.png" id="1_q6p8t"]
+
+[resource]
+script = ExtResource("1_j7fqy")
+fish_name = "Bathyoterois"
+fish_sprite = ExtResource("1_q6p8t")
+can_spawn_trenches = true
+metadata/_custom_type_script = "uid://dan8mo2t512bj"

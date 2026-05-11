@@ -1,7 +1,14 @@
 [gd_scene format=3 uid="uid://cu3t17f20cxfl"]
 
+[ext_resource type="Texture2D" uid="uid://xofkogbrtpxb" path="res://Art/winscreenpixel.jpg" id="1_0qspk"]
 [ext_resource type="FontFile" uid="uid://ty6tbqn57plb" path="res://Fonts/BlackMetalSans.ttf" id="1_ooyn7"]
 [ext_resource type="Script" uid="uid://kjqbqdgr6uaj" path="res://Scripts/level_one_button.gd" id="2_uehx3"]
+[ext_resource type="Script" uid="uid://d4ds1d2tm8wck" path="res://Scripts/twilight_button.gd" id="3_4qa2t"]
+[ext_resource type="Script" uid="uid://b75q63uoxh8s0" path="res://Scripts/midnight_button.gd" id="4_2hkld"]
+[ext_resource type="Script" uid="uid://hv3kqoyxi62a" path="res://Scripts/abyss_button.gd" id="5_0qspk"]
+[ext_resource type="Script" uid="uid://cc63w7eyj0x6m" path="res://Scripts/trench_button.gd" id="6_2mc46"]
+[ext_resource type="Script" uid="uid://bldkx2deqwfdh" path="res://Scenes/main_menu_button.gd" id="7_2hkld"]
+[ext_resource type="Script" uid="uid://cwipq1q4t5jw0" path="res://Scenes/quit_button.gd" id="9_2mc46"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_bnhvo"]
 size = Vector3(100, 100, 1)
@@ -10,9 +17,12 @@ size = Vector3(100, 100, 1)
 font = ExtResource("1_ooyn7")
 font_size = 100
 
-[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_853f1"]
-
 [node name="MainMenu" type="Node2D" unique_id=1881833560]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1039679530]
+position = Vector2(0, 47.5)
+scale = Vector2(1, 0.9256651)
+texture = ExtResource("1_0qspk")
 
 [node name="PlayerCam" type="Camera2D" parent="." unique_id=845027445]
 
@@ -25,20 +35,87 @@ scale = Vector2(25.06, 13.7)
 mesh = SubResource("BoxMesh_bnhvo")
 
 [node name="Label" type="Label" parent="Artandstuff" unique_id=1661545039]
-offset_left = -900.0
-offset_top = -500.0
-offset_right = -367.0
-offset_bottom = -346.0
-text = "you win wow hooray"
+offset_left = -624.0
+offset_top = -488.0
+offset_right = 628.0
+offset_bottom = -334.0
+text = "You've cleared this depth!"
 label_settings = SubResource("LabelSettings_bnhvo")
 
-[node name="LevelOneButton" type="Button" parent="." unique_id=1124818395]
-offset_left = -808.0
-offset_top = 64.0
-offset_right = -600.0
-offset_bottom = 128.0
-text = "LEVEL ONE"
-icon = SubResource("PlaceholderTexture2D_853f1")
+[node name="SunlightButton" type="Button" parent="." unique_id=504850841]
+offset_left = -680.0
+offset_top = -104.0
+offset_right = -472.0
+offset_bottom = -38.0
+theme_override_fonts/font = ExtResource("1_ooyn7")
+theme_override_font_sizes/font_size = 37
+text = "Sunlight"
 script = ExtResource("2_uehx3")
 
-[connection signal="pressed" from="LevelOneButton" to="LevelOneButton" method="_on_pressed"]
+[node name="TwilightButton" type="Button" parent="." unique_id=24154840]
+offset_left = -680.0
+offset_top = 24.0
+offset_right = -472.0
+offset_bottom = 90.0
+theme_override_fonts/font = ExtResource("1_ooyn7")
+theme_override_font_sizes/font_size = 37
+text = "Twilight"
+script = ExtResource("3_4qa2t")
+
+[node name="MidnightButton" type="Button" parent="." unique_id=1253941209]
+offset_left = -680.0
+offset_top = 152.0
+offset_right = -472.0
+offset_bottom = 218.0
+theme_override_fonts/font = ExtResource("1_ooyn7")
+theme_override_font_sizes/font_size = 37
+text = "Midnight"
+script = ExtResource("4_2hkld")
+
+[node name="AbyssButton" type="Button" parent="." unique_id=342174161]
+offset_left = -680.0
+offset_top = 280.0
+offset_right = -472.0
+offset_bottom = 346.0
+theme_override_fonts/font = ExtResource("1_ooyn7")
+theme_override_font_sizes/font_size = 37
+text = "Abyss"
+script = ExtResource("5_0qspk")
+
+[node name="TrenchButton" type="Button" parent="." unique_id=50028908]
+offset_left = -680.0
+offset_top = 416.0
+offset_right = -472.0
+offset_bottom = 482.0
+theme_override_fonts/font = ExtResource("1_ooyn7")
+theme_override_font_sizes/font_size = 37
+text = "Trench"
+script = ExtResource("6_2mc46")
+
+[node name="MainMenuButton" type="Button" parent="." unique_id=1609959691]
+offset_left = 304.0
+offset_top = 144.0
+offset_right = 560.0
+offset_bottom = 227.0
+theme_override_fonts/font = ExtResource("1_ooyn7")
+theme_override_font_sizes/font_size = 48
+text = "Main Menu"
+script = ExtResource("7_2hkld")
+
+[node name="QuitButton" type="Button" parent="." unique_id=1804990737]
+offset_left = 360.0
+offset_top = 272.0
+offset_right = 491.0
+offset_bottom = 318.0
+theme_override_fonts/font = ExtResource("1_ooyn7")
+theme_override_font_sizes/font_size = 24
+text = "Quit Game"
+script = ExtResource("9_2mc46")
+
+[connection signal="pressed" from="SunlightButton" to="SunlightButton" method="_on_pressed"]
+[connection signal="pressed" from="TwilightButton" to="TwilightButton" method="_on_pressed"]
+[connection signal="pressed" from="MidnightButton" to="MidnightButton" method="_on_pressed"]
+[connection signal="pressed" from="AbyssButton" to="AbyssButton" method="_on_pressed"]
+[connection signal="pressed" from="TrenchButton" to="TrenchButton" method="_on_pressed"]
+[connection signal="pressed" from="MainMenuButton" to="MainMenuButton" method="_on_pressed"]
+[connection signal="pressed" from="QuitButton" to="QuitButton" method="_on_pressed"]

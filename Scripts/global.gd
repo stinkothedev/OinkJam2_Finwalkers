@@ -44,8 +44,30 @@ var fish_list : Array[FishClass] = [
 	preload("res://Fish Resources/HumpbackWhale.tres"),
 	preload("res://Fish Resources/Nautilus.tres"),
 	preload("res://Fish Resources/Sardine.tres"),
-	preload("res://Fish Resources/Tilapia.tres")
-	
-	
-	
+	preload("res://Fish Resources/Tilapia.tres"),
+	preload("res://Fish Resources/bassozetus.tres"),
+	preload("res://Fish Resources/polychaete_worm.tres"),
+	preload("res://Fish Resources/coryphaenids_rudis.tres"),
+	preload("res://Fish Resources/ilyophis.tres"),
+	preload("res://Fish Resources/bathypterois.tres"),
+	preload("res://Fish Resources/japanese_spider_crab.tres"),
+	preload("res://Fish Resources/sea_cucumber.tres"),
+	preload("res://Fish Resources/dumbo_octopus.tres"),
+	preload("res://Fish Resources/rattail.tres"),
+	preload("res://Fish Resources/viperfish.tres"),
+	preload("res://Fish Resources/squid.tres"),
+	preload("res://Fish Resources/hatchetfish.tres"),
+	preload("res://Fish Resources/shrimp.tres"),
+	preload("res://Fish Resources/seastar.tres"),
+	preload("res://Fish Resources/pufferfish.tres"),
+	preload("res://Fish Resources/deepseaspider.tres"),
+	preload("res://Fish Resources/giantisopod.tres"),
+	preload("res://Fish Resources/anglerfish.tres"),
+	preload("res://Fish Resources/dragonfish.tres"),
+	preload("res://Fish Resources/lizardfish.tres"),
+	preload("res://Fish Resources/fangtooth.tres"),
+	preload("res://Fish Resources/blobfish.tres"),
+	preload("res://Fish Resources/octopus.tres"),
+	preload("res://Fish Resources/tomopteris_worm.tres"),
+	preload("res://Fish Resources/hogfish.tres")
 ]

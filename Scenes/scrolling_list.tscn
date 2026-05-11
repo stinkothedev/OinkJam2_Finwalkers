@@ -17,6 +17,32 @@
 [ext_resource type="Texture2D" uid="uid://bb3rqh2q3wr1m" path="res://Art/sardine.png" id="10_ql5qm"]
 [ext_resource type="Texture2D" uid="uid://62vx8scwo3xd" path="res://Art/snailfish.png" id="11_fn8g1"]
 [ext_resource type="Texture2D" uid="uid://0u5oevcjjnyq" path="res://Art/Tilapia.png" id="12_0t7c5"]
+[ext_resource type="Texture2D" uid="uid://ba2bx8r31vbc0" path="res://Art/new fish added/polychaete worm.png" id="13_ql5qm"]
+[ext_resource type="Texture2D" uid="uid://cwi8oxy7r4jff" path="res://Art/new fish added/coryphaenids rudis.png" id="14_fn8g1"]
+[ext_resource type="Texture2D" uid="uid://kmgr356mbxuy" path="res://Art/new fish added/ilyophis.png" id="15_0t7c5"]
+[ext_resource type="Texture2D" uid="uid://ddhiap4je6eg8" path="res://Art/new fish added/bassozetus.png" id="16_fammr"]
+[ext_resource type="Texture2D" uid="uid://jpmpnfcja6sc" path="res://Art/new fish added/bathypterois.png" id="17_n2rta"]
+[ext_resource type="Texture2D" uid="uid://csk7jiuhtgay0" path="res://Art/new fish added/japanese spider crab.png" id="18_t5xqt"]
+[ext_resource type="Texture2D" uid="uid://c55v517uyhdra" path="res://Art/new fish added/sea cucumber.png" id="19_nlh6q"]
+[ext_resource type="Texture2D" uid="uid://syimrmdasliv" path="res://Art/new fish added/dumbo octopus.png" id="20_nlh6q"]
+[ext_resource type="Texture2D" uid="uid://dbcv1k72cccn" path="res://Art/new fish added/rattail fish.png" id="21_7vndy"]
+[ext_resource type="Texture2D" uid="uid://kiebfeivwgwa" path="res://Art/new fish added/viperfish.png" id="22_852h8"]
+[ext_resource type="Texture2D" uid="uid://du261ujghc22u" path="res://Art/new fish added/squid.png" id="23_ft4hd"]
+[ext_resource type="Texture2D" uid="uid://cna6kjr7ogbe2" path="res://Art/new fish added/hatchetfish.png" id="24_ft4hd"]
+[ext_resource type="Texture2D" uid="uid://dm6dml48dg3xi" path="res://Art/new fish added/shrimp.png" id="25_o1pqi"]
+[ext_resource type="Texture2D" uid="uid://bl82p1c8mcf0r" path="res://Art/new fish added/sea_star.png" id="26_s8bsa"]
+[ext_resource type="Texture2D" uid="uid://do2yf0qnrhikg" path="res://Art/new fish added/pufferfish.png" id="27_s8bsa"]
+[ext_resource type="Texture2D" uid="uid://daqdhqpyw1kle" path="res://Art/new fish added/deepseaspider.png" id="28_vl03w"]
+[ext_resource type="Texture2D" uid="uid://coluh510b1m51" path="res://Art/new fish added/giantisopod.png" id="29_0jjyo"]
+[ext_resource type="Texture2D" uid="uid://dl5pj730c1hkq" path="res://Art/new fish added/anglerfish.png" id="30_w3oks"]
+[ext_resource type="Texture2D" uid="uid://dm6u1j2hirgnw" path="res://Art/new fish added/dragonfish.png" id="31_lfybx"]
+[ext_resource type="Texture2D" uid="uid://4x5qhr2sm1sk" path="res://Art/new fish added/lizardfish.png" id="32_ye3wm"]
+[ext_resource type="Texture2D" uid="uid://cafgqjhgq2fc2" path="res://Art/new fish added/fangtooth.png" id="33_1l8i3"]
+[ext_resource type="Texture2D" uid="uid://dlw67qpyulmht" path="res://Art/new fish added/blobfish.png" id="34_rj4xi"]
+[ext_resource type="Texture2D" uid="uid://rrfl3iwwsat8" path="res://Art/new fish added/octopus.png" id="35_bantg"]
+[ext_resource type="Texture2D" uid="uid://d183rf7oldl67" path="res://Art/new fish added/bristlemouth.png" id="36_v4qli"]
+[ext_resource type="Texture2D" uid="uid://ctixgtj0be57s" path="res://Art/new fish added/tomopteris worm.png" id="37_0qqwx"]
+[ext_resource type="Texture2D" uid="uid://cvb7qgguio5rt" path="res://Art/new fish added/hogfish.png" id="38_eddty"]
 
 [node name="ScrollingList" type="Control" unique_id=803939928]
 layout_mode = 3
@@ -32,7 +58,6 @@ offset_bottom = 376.0
 color = Color(0.16078432, 0.16078432, 0.16078432, 0.5058824)
 
 [node name="FihctionaryScroll" type="ScrollContainer" parent="." unique_id=1404538283]
-clip_contents = false
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -353,6 +378,994 @@ text = "
 
 Depths: 
 Sunlight, Twilight"
+label_settings = ExtResource("3_dogt3")
+
+[node name="Polychaete Worm" type="Control" parent="FihctionaryScroll/VBoxContainer" unique_id=1393968314]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Polychaete Worm" unique_id=1735732554]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("1_t7n0m")
+
+[node name="Fish" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Polychaete Worm" unique_id=1336393183]
+texture_filter = 1
+position = Vector2(140, 65.93)
+scale = Vector2(3, 3)
+texture = ExtResource("13_ql5qm")
+
+[node name="Name" type="Label" parent="FihctionaryScroll/VBoxContainer/Polychaete Worm" unique_id=1742314600]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 12.825
+offset_right = 366.0
+offset_bottom = 50.825
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Polychaete Worm"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FihctionaryScroll/VBoxContainer/Polychaete Worm/Name" unique_id=471784582]
+layout_mode = 0
+offset_top = -1.98
+offset_right = 220.0
+offset_bottom = 96.02
+text = "
+
+Depths: 
+Trenches"
+label_settings = ExtResource("3_dogt3")
+
+[node name="Coryphaenids Rudis" type="Control" parent="FihctionaryScroll/VBoxContainer" unique_id=1453352437]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Coryphaenids Rudis" unique_id=1386932682]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("1_t7n0m")
+
+[node name="Fish" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Coryphaenids Rudis" unique_id=378514899]
+texture_filter = 1
+position = Vector2(140, 65.93)
+scale = Vector2(3, 3)
+texture = ExtResource("14_fn8g1")
+
+[node name="Name" type="Label" parent="FihctionaryScroll/VBoxContainer/Coryphaenids Rudis" unique_id=184529554]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 12.825
+offset_right = 366.0
+offset_bottom = 50.825
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Coryphaenids Rudis"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FihctionaryScroll/VBoxContainer/Coryphaenids Rudis/Name" unique_id=1524062589]
+layout_mode = 0
+offset_top = -1.98
+offset_right = 220.0
+offset_bottom = 96.02
+text = "
+
+Depths: 
+Trenches"
+label_settings = ExtResource("3_dogt3")
+
+[node name="Ilyophis" type="Control" parent="FihctionaryScroll/VBoxContainer" unique_id=1840655057]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Ilyophis" unique_id=710358630]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("1_t7n0m")
+
+[node name="Fish" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Ilyophis" unique_id=567138838]
+texture_filter = 1
+position = Vector2(140, 65.93)
+scale = Vector2(3, 3)
+texture = ExtResource("15_0t7c5")
+
+[node name="Name" type="Label" parent="FihctionaryScroll/VBoxContainer/Ilyophis" unique_id=1299667274]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 12.825
+offset_right = 366.0
+offset_bottom = 50.825
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Ilyophis"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FihctionaryScroll/VBoxContainer/Ilyophis/Name" unique_id=291678961]
+layout_mode = 0
+offset_top = -1.98
+offset_right = 220.0
+offset_bottom = 96.02
+text = "
+
+Depths: 
+Trenches"
+label_settings = ExtResource("3_dogt3")
+
+[node name="Bassozetus" type="Control" parent="FihctionaryScroll/VBoxContainer" unique_id=1212198900]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Bassozetus" unique_id=938111316]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("1_t7n0m")
+
+[node name="Fish" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Bassozetus" unique_id=1124145337]
+texture_filter = 1
+position = Vector2(140, 65.93)
+scale = Vector2(3, 3)
+texture = ExtResource("16_fammr")
+
+[node name="Name" type="Label" parent="FihctionaryScroll/VBoxContainer/Bassozetus" unique_id=1000481106]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 12.825
+offset_right = 366.0
+offset_bottom = 50.825
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Bassozetus"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FihctionaryScroll/VBoxContainer/Bassozetus/Name" unique_id=1805860796]
+layout_mode = 0
+offset_top = -1.98
+offset_right = 220.0
+offset_bottom = 96.02
+text = "
+
+Depths: 
+Trenches"
+label_settings = ExtResource("3_dogt3")
+
+[node name="Bathypterois" type="Control" parent="FihctionaryScroll/VBoxContainer" unique_id=2059290759]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Bathypterois" unique_id=178690139]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("1_t7n0m")
+
+[node name="Fish" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Bathypterois" unique_id=1083271909]
+texture_filter = 1
+position = Vector2(140, 65.93)
+scale = Vector2(3, 3)
+texture = ExtResource("17_n2rta")
+
+[node name="Name" type="Label" parent="FihctionaryScroll/VBoxContainer/Bathypterois" unique_id=2140736395]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 12.825
+offset_right = 366.0
+offset_bottom = 50.825
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Bathypterois"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FihctionaryScroll/VBoxContainer/Bathypterois/Name" unique_id=1733815213]
+layout_mode = 0
+offset_top = -1.98
+offset_right = 220.0
+offset_bottom = 96.02
+text = "
+
+Depths: 
+Trenches"
+label_settings = ExtResource("3_dogt3")
+
+[node name="Japanese Spider Crab" type="Control" parent="FihctionaryScroll/VBoxContainer" unique_id=397794997]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Japanese Spider Crab" unique_id=226787839]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("1_t7n0m")
+
+[node name="Fish" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Japanese Spider Crab" unique_id=715949773]
+texture_filter = 1
+position = Vector2(140, 65.93)
+scale = Vector2(3, 3)
+texture = ExtResource("18_t5xqt")
+
+[node name="Name" type="Label" parent="FihctionaryScroll/VBoxContainer/Japanese Spider Crab" unique_id=869959776]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 12.825
+offset_right = 366.0
+offset_bottom = 50.825
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Japanese Spider Crab"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FihctionaryScroll/VBoxContainer/Japanese Spider Crab/Name" unique_id=1879286900]
+layout_mode = 0
+offset_top = -1.98
+offset_right = 220.0
+offset_bottom = 96.02
+text = "
+
+Depths: 
+Trenches"
+label_settings = ExtResource("3_dogt3")
+
+[node name="Sea Cucumber" type="Control" parent="FihctionaryScroll/VBoxContainer" unique_id=1961642931]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Sea Cucumber" unique_id=792342527]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("1_t7n0m")
+
+[node name="Fish" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Sea Cucumber" unique_id=1977923368]
+texture_filter = 1
+position = Vector2(140, 65.93)
+scale = Vector2(3, 3)
+texture = ExtResource("19_nlh6q")
+
+[node name="Name" type="Label" parent="FihctionaryScroll/VBoxContainer/Sea Cucumber" unique_id=710775310]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 12.825
+offset_right = 366.0
+offset_bottom = 50.825
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Sea Cucumber"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FihctionaryScroll/VBoxContainer/Sea Cucumber/Name" unique_id=1214127853]
+layout_mode = 0
+offset_top = -1.98
+offset_right = 220.0
+offset_bottom = 96.02
+text = "
+
+Depths: 
+Trenches"
+label_settings = ExtResource("3_dogt3")
+
+[node name="Dumbo Octopus" type="Control" parent="FihctionaryScroll/VBoxContainer" unique_id=758313893]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Dumbo Octopus" unique_id=1477383349]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("1_t7n0m")
+
+[node name="Fish" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Dumbo Octopus" unique_id=1256659921]
+texture_filter = 1
+position = Vector2(140, 65.93)
+scale = Vector2(3, 3)
+texture = ExtResource("20_nlh6q")
+
+[node name="Name" type="Label" parent="FihctionaryScroll/VBoxContainer/Dumbo Octopus" unique_id=1756061396]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 12.825
+offset_right = 366.0
+offset_bottom = 50.825
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Dumbo Octopus"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FihctionaryScroll/VBoxContainer/Dumbo Octopus/Name" unique_id=2039105026]
+layout_mode = 0
+offset_top = -1.98
+offset_right = 220.0
+offset_bottom = 96.02
+text = "
+
+Depths: 
+Abyss, Trenches"
+label_settings = ExtResource("3_dogt3")
+
+[node name="Rattail Fish" type="Control" parent="FihctionaryScroll/VBoxContainer" unique_id=662533963]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Rattail Fish" unique_id=1038051510]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("1_t7n0m")
+
+[node name="Fish" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Rattail Fish" unique_id=1059749507]
+texture_filter = 1
+position = Vector2(140, 65.93)
+scale = Vector2(3, 3)
+texture = ExtResource("21_7vndy")
+
+[node name="Name" type="Label" parent="FihctionaryScroll/VBoxContainer/Rattail Fish" unique_id=1244945800]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 12.825
+offset_right = 366.0
+offset_bottom = 50.825
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Rattail Fish"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FihctionaryScroll/VBoxContainer/Rattail Fish/Name" unique_id=1707608020]
+layout_mode = 0
+offset_top = -1.98
+offset_right = 220.0
+offset_bottom = 96.02
+text = "
+
+Depths: 
+Abyss"
+label_settings = ExtResource("3_dogt3")
+
+[node name="Viperfish" type="Control" parent="FihctionaryScroll/VBoxContainer" unique_id=757854963]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Viperfish" unique_id=1919339947]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("1_t7n0m")
+
+[node name="Fish" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Viperfish" unique_id=2004467548]
+texture_filter = 1
+position = Vector2(140, 65.93)
+scale = Vector2(3, 3)
+texture = ExtResource("22_852h8")
+
+[node name="Name" type="Label" parent="FihctionaryScroll/VBoxContainer/Viperfish" unique_id=1066532338]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 12.825
+offset_right = 366.0
+offset_bottom = 50.825
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Viperfish"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FihctionaryScroll/VBoxContainer/Viperfish/Name" unique_id=1410937260]
+layout_mode = 0
+offset_top = -1.98
+offset_right = 220.0
+offset_bottom = 96.02
+text = "
+
+Depths: 
+Abyss"
+label_settings = ExtResource("3_dogt3")
+
+[node name="Squid" type="Control" parent="FihctionaryScroll/VBoxContainer" unique_id=1719815018]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Squid" unique_id=147071757]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("1_t7n0m")
+
+[node name="Fish" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Squid" unique_id=1598684163]
+texture_filter = 1
+position = Vector2(140, 65.93)
+scale = Vector2(3, 3)
+texture = ExtResource("23_ft4hd")
+
+[node name="Name" type="Label" parent="FihctionaryScroll/VBoxContainer/Squid" unique_id=501410673]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 12.825
+offset_right = 366.0
+offset_bottom = 50.825
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Squid"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FihctionaryScroll/VBoxContainer/Squid/Name" unique_id=1974137708]
+layout_mode = 0
+offset_top = -1.98
+offset_right = 220.0
+offset_bottom = 96.02
+text = "
+
+Depths: 
+Abyss"
+label_settings = ExtResource("3_dogt3")
+
+[node name="Hatchet Fish" type="Control" parent="FihctionaryScroll/VBoxContainer" unique_id=1455873163]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Hatchet Fish" unique_id=1914986577]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("1_t7n0m")
+
+[node name="Fish" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Hatchet Fish" unique_id=1280196407]
+texture_filter = 1
+position = Vector2(140, 65.93)
+scale = Vector2(3, 3)
+texture = ExtResource("24_ft4hd")
+
+[node name="Name" type="Label" parent="FihctionaryScroll/VBoxContainer/Hatchet Fish" unique_id=2076869384]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 12.825
+offset_right = 366.0
+offset_bottom = 50.825
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Hatchet"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FihctionaryScroll/VBoxContainer/Hatchet Fish/Name" unique_id=1525646445]
+layout_mode = 0
+offset_top = -1.98
+offset_right = 220.0
+offset_bottom = 96.02
+text = "
+
+Depths: 
+Abyss"
+label_settings = ExtResource("3_dogt3")
+
+[node name="Shrimp" type="Control" parent="FihctionaryScroll/VBoxContainer" unique_id=1249495060]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Shrimp" unique_id=233795062]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("1_t7n0m")
+
+[node name="Fish" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Shrimp" unique_id=598244795]
+texture_filter = 1
+position = Vector2(140, 65.93)
+scale = Vector2(3, 3)
+texture = ExtResource("25_o1pqi")
+
+[node name="Name" type="Label" parent="FihctionaryScroll/VBoxContainer/Shrimp" unique_id=1412738220]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 12.825
+offset_right = 366.0
+offset_bottom = 50.825
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Shrimp"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FihctionaryScroll/VBoxContainer/Shrimp/Name" unique_id=1317433765]
+layout_mode = 0
+offset_top = -1.98
+offset_right = 220.0
+offset_bottom = 96.02
+text = "
+
+Depths: 
+Abyss"
+label_settings = ExtResource("3_dogt3")
+
+[node name="Sea Star" type="Control" parent="FihctionaryScroll/VBoxContainer" unique_id=1490784655]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Sea Star" unique_id=965082089]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("1_t7n0m")
+
+[node name="Fish" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Sea Star" unique_id=2007309960]
+texture_filter = 1
+position = Vector2(140, 65.93)
+scale = Vector2(3, 3)
+texture = ExtResource("26_s8bsa")
+
+[node name="Name" type="Label" parent="FihctionaryScroll/VBoxContainer/Sea Star" unique_id=1976725887]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 12.825
+offset_right = 366.0
+offset_bottom = 50.825
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Sea Star"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FihctionaryScroll/VBoxContainer/Sea Star/Name" unique_id=168400618]
+layout_mode = 0
+offset_top = -1.98
+offset_right = 220.0
+offset_bottom = 96.02
+text = "
+
+Depths: 
+Abyss"
+label_settings = ExtResource("3_dogt3")
+
+[node name="Pufferfish" type="Control" parent="FihctionaryScroll/VBoxContainer" unique_id=1515648183]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Pufferfish" unique_id=1803557132]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("1_t7n0m")
+
+[node name="Fish" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Pufferfish" unique_id=283116791]
+texture_filter = 1
+position = Vector2(140, 65.93)
+scale = Vector2(3, 3)
+texture = ExtResource("27_s8bsa")
+
+[node name="Name" type="Label" parent="FihctionaryScroll/VBoxContainer/Pufferfish" unique_id=1268621002]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 12.825
+offset_right = 366.0
+offset_bottom = 50.825
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Pufferfish"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FihctionaryScroll/VBoxContainer/Pufferfish/Name" unique_id=1829545550]
+layout_mode = 0
+offset_top = -1.98
+offset_right = 220.0
+offset_bottom = 96.02
+text = "
+
+Depths: 
+Abyss"
+label_settings = ExtResource("3_dogt3")
+
+[node name="Deep-Sea Spider" type="Control" parent="FihctionaryScroll/VBoxContainer" unique_id=1058203070]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Deep-Sea Spider" unique_id=1080395911]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("1_t7n0m")
+
+[node name="Fish" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Deep-Sea Spider" unique_id=2022049816]
+texture_filter = 1
+position = Vector2(140, 65.93)
+scale = Vector2(3, 3)
+texture = ExtResource("28_vl03w")
+
+[node name="Name" type="Label" parent="FihctionaryScroll/VBoxContainer/Deep-Sea Spider" unique_id=863632393]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 12.825
+offset_right = 366.0
+offset_bottom = 50.825
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Deep-Sea Spider"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FihctionaryScroll/VBoxContainer/Deep-Sea Spider/Name" unique_id=548702844]
+layout_mode = 0
+offset_top = -1.98
+offset_right = 220.0
+offset_bottom = 96.02
+text = "
+
+Depths: 
+Midnight, Abyss"
+label_settings = ExtResource("3_dogt3")
+
+[node name="Giant Isopod" type="Control" parent="FihctionaryScroll/VBoxContainer" unique_id=873483216]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Giant Isopod" unique_id=709771149]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("1_t7n0m")
+
+[node name="Fish" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Giant Isopod" unique_id=1747535464]
+texture_filter = 1
+position = Vector2(140, 65.93)
+scale = Vector2(3, 3)
+texture = ExtResource("29_0jjyo")
+
+[node name="Name" type="Label" parent="FihctionaryScroll/VBoxContainer/Giant Isopod" unique_id=461163397]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 12.825
+offset_right = 366.0
+offset_bottom = 50.825
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Giant Isopod"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FihctionaryScroll/VBoxContainer/Giant Isopod/Name" unique_id=1849277334]
+layout_mode = 0
+offset_top = -1.98
+offset_right = 220.0
+offset_bottom = 96.02
+text = "
+
+Depths: 
+Midnight, Abyss, Trenches"
+label_settings = ExtResource("3_dogt3")
+
+[node name="Anglerfish" type="Control" parent="FihctionaryScroll/VBoxContainer" unique_id=991604451]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Anglerfish" unique_id=1061349766]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("1_t7n0m")
+
+[node name="Fish" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Anglerfish" unique_id=1812349048]
+texture_filter = 1
+position = Vector2(140, 65.93)
+scale = Vector2(3, 3)
+texture = ExtResource("30_w3oks")
+
+[node name="Name" type="Label" parent="FihctionaryScroll/VBoxContainer/Anglerfish" unique_id=2076992435]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 12.825
+offset_right = 366.0
+offset_bottom = 50.825
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Anglerfish"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FihctionaryScroll/VBoxContainer/Anglerfish/Name" unique_id=1474259580]
+layout_mode = 0
+offset_top = -1.98
+offset_right = 220.0
+offset_bottom = 96.02
+text = "
+
+Depths: 
+Midnight, Abyss, Trenches"
+label_settings = ExtResource("3_dogt3")
+
+[node name="Dragonfish" type="Control" parent="FihctionaryScroll/VBoxContainer" unique_id=1935866680]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Dragonfish" unique_id=1945355693]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("1_t7n0m")
+
+[node name="Fish" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Dragonfish" unique_id=1449127588]
+texture_filter = 1
+position = Vector2(140, 65.93)
+scale = Vector2(3, 3)
+texture = ExtResource("31_lfybx")
+
+[node name="Name" type="Label" parent="FihctionaryScroll/VBoxContainer/Dragonfish" unique_id=424091487]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 12.825
+offset_right = 366.0
+offset_bottom = 50.825
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Dragonfish"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FihctionaryScroll/VBoxContainer/Dragonfish/Name" unique_id=1188588362]
+layout_mode = 0
+offset_top = -1.98
+offset_right = 220.0
+offset_bottom = 96.02
+text = "
+
+Depths: 
+Midnight, Abyss"
+label_settings = ExtResource("3_dogt3")
+
+[node name="Lizardfish" type="Control" parent="FihctionaryScroll/VBoxContainer" unique_id=1319769715]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Lizardfish" unique_id=1748952514]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("1_t7n0m")
+
+[node name="Fish" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Lizardfish" unique_id=1992430495]
+texture_filter = 1
+position = Vector2(140, 65.93)
+scale = Vector2(3, 3)
+texture = ExtResource("32_ye3wm")
+
+[node name="Name" type="Label" parent="FihctionaryScroll/VBoxContainer/Lizardfish" unique_id=1169508461]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 12.825
+offset_right = 366.0
+offset_bottom = 50.825
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Lizardfish"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FihctionaryScroll/VBoxContainer/Lizardfish/Name" unique_id=407678506]
+layout_mode = 0
+offset_top = -1.98
+offset_right = 220.0
+offset_bottom = 96.02
+text = "
+
+Depths: 
+Midnight, Abyss"
+label_settings = ExtResource("3_dogt3")
+
+[node name="Fangtooth" type="Control" parent="FihctionaryScroll/VBoxContainer" unique_id=1833663924]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Fangtooth" unique_id=1301960393]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("1_t7n0m")
+
+[node name="Fish" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Fangtooth" unique_id=2122914959]
+texture_filter = 1
+position = Vector2(140, 65.93)
+scale = Vector2(3, 3)
+texture = ExtResource("33_1l8i3")
+
+[node name="Name" type="Label" parent="FihctionaryScroll/VBoxContainer/Fangtooth" unique_id=154403371]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 12.825
+offset_right = 366.0
+offset_bottom = 50.825
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Fangtooth"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FihctionaryScroll/VBoxContainer/Fangtooth/Name" unique_id=83314556]
+layout_mode = 0
+offset_top = -1.98
+offset_right = 220.0
+offset_bottom = 96.02
+text = "
+
+Depths: 
+Midnight, Abyss"
+label_settings = ExtResource("3_dogt3")
+
+[node name="Blobfish" type="Control" parent="FihctionaryScroll/VBoxContainer" unique_id=2025661921]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Blobfish" unique_id=2035340175]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("1_t7n0m")
+
+[node name="Fish" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Blobfish" unique_id=505606556]
+texture_filter = 1
+position = Vector2(140, 65.93)
+scale = Vector2(3, 3)
+texture = ExtResource("34_rj4xi")
+
+[node name="Name" type="Label" parent="FihctionaryScroll/VBoxContainer/Blobfish" unique_id=950849646]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 12.825
+offset_right = 366.0
+offset_bottom = 50.825
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Blobfish"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FihctionaryScroll/VBoxContainer/Blobfish/Name" unique_id=961494085]
+layout_mode = 0
+offset_top = -1.98
+offset_right = 220.0
+offset_bottom = 96.02
+text = "
+
+Depths: 
+Midnight, Abyss"
+label_settings = ExtResource("3_dogt3")
+
+[node name="Octopus" type="Control" parent="FihctionaryScroll/VBoxContainer" unique_id=451862509]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Octopus" unique_id=597967725]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("1_t7n0m")
+
+[node name="Fish" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Octopus" unique_id=1296005548]
+texture_filter = 1
+position = Vector2(140, 65.93)
+scale = Vector2(3, 3)
+texture = ExtResource("35_bantg")
+
+[node name="Name" type="Label" parent="FihctionaryScroll/VBoxContainer/Octopus" unique_id=2001363796]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 12.825
+offset_right = 366.0
+offset_bottom = 50.825
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Octopus"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FihctionaryScroll/VBoxContainer/Octopus/Name" unique_id=1072679687]
+layout_mode = 0
+offset_top = -1.98
+offset_right = 220.0
+offset_bottom = 96.02
+text = "
+
+Depths: 
+Twilight, Midnight, Abyss"
+label_settings = ExtResource("3_dogt3")
+
+[node name="Bristlemouth" type="Control" parent="FihctionaryScroll/VBoxContainer" unique_id=911102909]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Bristlemouth" unique_id=267311369]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("1_t7n0m")
+
+[node name="Fish" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Bristlemouth" unique_id=977841421]
+texture_filter = 1
+position = Vector2(140, 65.93)
+scale = Vector2(3, 3)
+texture = ExtResource("36_v4qli")
+
+[node name="Name" type="Label" parent="FihctionaryScroll/VBoxContainer/Bristlemouth" unique_id=519145719]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 12.825
+offset_right = 366.0
+offset_bottom = 50.825
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Bristlemouth"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FihctionaryScroll/VBoxContainer/Bristlemouth/Name" unique_id=1419915234]
+layout_mode = 0
+offset_top = -1.98
+offset_right = 220.0
+offset_bottom = 96.02
+text = "
+
+Depths: 
+Twilight, Midnight, Abyss"
+label_settings = ExtResource("3_dogt3")
+
+[node name="Tomopteris Worm" type="Control" parent="FihctionaryScroll/VBoxContainer" unique_id=92759701]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Tomopteris Worm" unique_id=2018070891]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("1_t7n0m")
+
+[node name="Fish" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Tomopteris Worm" unique_id=1575199730]
+texture_filter = 1
+position = Vector2(140, 65.93)
+scale = Vector2(3, 3)
+texture = ExtResource("37_0qqwx")
+
+[node name="Name" type="Label" parent="FihctionaryScroll/VBoxContainer/Tomopteris Worm" unique_id=1421126519]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 12.825
+offset_right = 366.0
+offset_bottom = 50.825
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Tomopteris Worm"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FihctionaryScroll/VBoxContainer/Tomopteris Worm/Name" unique_id=1167254717]
+layout_mode = 0
+offset_top = -1.98
+offset_right = 220.0
+offset_bottom = 96.02
+text = "
+
+Depths: 
+Twilight, Midnight, Abyss"
+label_settings = ExtResource("3_dogt3")
+
+[node name="Hogfish" type="Control" parent="FihctionaryScroll/VBoxContainer" unique_id=2068570914]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="Background" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Hogfish" unique_id=106895042]
+texture_filter = 1
+position = Vector2(298, 63.70501)
+scale = Vector2(4.71875, 5.3579164)
+texture = ExtResource("1_t7n0m")
+
+[node name="Fish" type="Sprite2D" parent="FihctionaryScroll/VBoxContainer/Hogfish" unique_id=1734811468]
+texture_filter = 1
+position = Vector2(140, 65.93)
+scale = Vector2(3, 3)
+texture = ExtResource("38_eddty")
+
+[node name="Name" type="Label" parent="FihctionaryScroll/VBoxContainer/Hogfish" unique_id=892766468]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 12.825
+offset_right = 366.0
+offset_bottom = 50.825
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "Hogfish"
+label_settings = ExtResource("3_fb2s8")
+
+[node name="Description" type="Label" parent="FihctionaryScroll/VBoxContainer/Hogfish/Name" unique_id=1587956019]
+layout_mode = 0
+offset_top = -1.98
+offset_right = 220.0
+offset_bottom = 96.02
+text = "
+
+Depths: 
+Twilight, Midnight"
 label_settings = ExtResource("3_dogt3")
 
 [node name="FinwalkerTraitsList" type="ScrollContainer" parent="." unique_id=2067882167]

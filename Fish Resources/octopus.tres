@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="FishClass" format=3 uid="uid://br5t3dgs8jxyp"]
+
+[ext_resource type="Texture2D" uid="uid://rrfl3iwwsat8" path="res://Art/new fish added/octopus.png" id="1_3wq7x"]
+[ext_resource type="Script" uid="uid://dan8mo2t512bj" path="res://Fish Resources/FishClass.gd" id="1_ogrwe"]
+
+[resource]
+script = ExtResource("1_ogrwe")
+fish_name = "Octopus"
+fish_sprite = ExtResource("1_3wq7x")
+can_spawn_twilight = true
+can_spawn_midnight = true
+can_spawn_abyss = true
+metadata/_custom_type_script = "uid://dan8mo2t512bj"

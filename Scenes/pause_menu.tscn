@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://cxk7la2dj1lkx"]
+
+[ext_resource type="PackedScene" uid="uid://d8kivebla40e" path="res://Scenes/volume_slider.tscn" id="1_k0w1u"]
+[ext_resource type="Script" uid="uid://des3s3ecv6m2s" path="res://Scenes/pause_menu.gd" id="1_myy0f"]
+[ext_resource type="LabelSettings" uid="uid://xepgras5341h" path="res://Fonts/Fihctionary_BigFormat.tres" id="2_1och7"]
+[ext_resource type="FontFile" uid="uid://ty6tbqn57plb" path="res://Fonts/BlackMetalSans.ttf" id="3_bpi0q"]
+[ext_resource type="Script" uid="uid://bldkx2deqwfdh" path="res://Scenes/main_menu_button.gd" id="4_vmyb1"]
+[ext_resource type="Script" uid="uid://cwipq1q4t5jw0" path="res://Scenes/quit_button.gd" id="5_vmyb1"]
+
+[node name="PauseMenu" type="Control" unique_id=246373613]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_myy0f")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1276840563]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -248.0
+offset_top = -284.0
+offset_right = 248.0
+offset_bottom = 284.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.20871013, 0.20871016, 0.20871013, 1)
+
+[node name="VolumeSlider" parent="." unique_id=1512417272 instance=ExtResource("1_k0w1u")]
+layout_mode = 1
+offset_left = 768.0
+offset_top = 640.0
+offset_right = -768.0
+offset_bottom = -224.0
+
+[node name="Master Volume" type="Label" parent="." unique_id=1005309034]
+layout_mode = 0
+offset_left = 872.0
+offset_top = 680.0
+offset_right = 1046.0
+offset_bottom = 718.0
+text = "Master Volume"
+label_settings = ExtResource("2_1och7")
+
+[node name="MainMenuButton" type="Button" parent="." unique_id=1375401145]
+layout_mode = 0
+offset_left = 832.0
+offset_top = 392.0
+offset_right = 1088.0
+offset_bottom = 475.0
+theme_override_fonts/font = ExtResource("3_bpi0q")
+theme_override_font_sizes/font_size = 48
+text = "Main Menu"
+script = ExtResource("4_vmyb1")
+
+[node name="QuitButton" type="Button" parent="MainMenuButton" unique_id=1664919015]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 152.0
+offset_right = 195.0
+offset_bottom = 198.0
+theme_override_fonts/font = ExtResource("3_bpi0q")
+theme_override_font_sizes/font_size = 24
+text = "Quit Game"
+script = ExtResource("5_vmyb1")
+
+[connection signal="pressed" from="MainMenuButton" to="MainMenuButton" method="_on_pressed"]
+[connection signal="pressed" from="MainMenuButton/QuitButton" to="MainMenuButton/QuitButton" method="_on_pressed"]

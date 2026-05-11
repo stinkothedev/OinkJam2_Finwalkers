@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="FishClass" format=3 uid="uid://ct1lbeq3ewimu"]
+
+[ext_resource type="Script" uid="uid://dan8mo2t512bj" path="res://Fish Resources/FishClass.gd" id="1_wt8lb"]
+[ext_resource type="Texture2D" uid="uid://ctixgtj0be57s" path="res://Art/new fish added/tomopteris worm.png" id="1_yxtmo"]
+
+[resource]
+script = ExtResource("1_wt8lb")
+fish_name = "Tomopteris Worm"
+fish_sprite = ExtResource("1_yxtmo")
+can_spawn_twilight = true
+can_spawn_midnight = true
+can_spawn_abyss = true
+metadata/_custom_type_script = "uid://dan8mo2t512bj"

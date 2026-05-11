@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="FishClass" format=3 uid="uid://ca2ewwx75ekif"]
+
+[ext_resource type="Texture2D" uid="uid://bl82p1c8mcf0r" path="res://Art/new fish added/sea_star.png" id="1_2ls3b"]
+[ext_resource type="Script" uid="uid://dan8mo2t512bj" path="res://Fish Resources/FishClass.gd" id="1_u6wj7"]
+
+[resource]
+script = ExtResource("1_u6wj7")
+fish_name = "Sea Star"
+fish_sprite = ExtResource("1_2ls3b")
+can_spawn_abyss = true
+can_spawn_trenches = true
+metadata/_custom_type_script = "uid://dan8mo2t512bj"

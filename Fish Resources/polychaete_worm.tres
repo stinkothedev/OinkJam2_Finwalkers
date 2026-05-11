@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="FishClass" format=3 uid="uid://dpmhitua8ch3u"]
+
+[ext_resource type="Script" uid="uid://dan8mo2t512bj" path="res://Fish Resources/FishClass.gd" id="1_hugvr"]
+[ext_resource type="Texture2D" uid="uid://ba2bx8r31vbc0" path="res://Art/new fish added/polychaete worm.png" id="1_sq268"]
+
+[resource]
+script = ExtResource("1_hugvr")
+fish_name = "Polychaete Worm"
+fish_sprite = ExtResource("1_sq268")
+can_spawn_trenches = true
+metadata/_custom_type_script = "uid://dan8mo2t512bj"

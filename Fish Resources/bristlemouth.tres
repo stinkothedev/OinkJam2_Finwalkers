@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="FishClass" format=3 uid="uid://bnlu7cnp7fxbe"]
+
+[ext_resource type="Texture2D" uid="uid://d183rf7oldl67" path="res://Art/new fish added/bristlemouth.png" id="1_efjfs"]
+[ext_resource type="Script" uid="uid://dan8mo2t512bj" path="res://Fish Resources/FishClass.gd" id="1_jwp35"]
+
+[resource]
+script = ExtResource("1_jwp35")
+fish_name = "Bristlemouth"
+fish_sprite = ExtResource("1_efjfs")
+can_spawn_twilight = true
+can_spawn_midnight = true
+can_spawn_abyss = true
+metadata/_custom_type_script = "uid://dan8mo2t512bj"
