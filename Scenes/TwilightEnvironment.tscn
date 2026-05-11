@@ -8,20 +8,25 @@
 [ext_resource type="Script" uid="uid://malmm5orpeqm" path="res://Scripts/player_cam.gd" id="5_10hpf"]
 [ext_resource type="Texture2D" uid="uid://dppf22icirl8i" path="res://Art/flashlight_round.png" id="6_ioqrj"]
 [ext_resource type="PackedScene" uid="uid://b8ar6l0o7dkso" path="res://Scenes/fish_spawner.tscn" id="7_6on06"]
+[ext_resource type="AudioStream" uid="uid://bp7kvj1epub76" path="res://Sounds/harpoon_launch.wav" id="8_la8dv"]
 [ext_resource type="Shader" uid="uid://chhu1n1pkpq4o" path="res://Shaders/2d_water.gdshader" id="8_tm4cq"]
 [ext_resource type="Texture2D" uid="uid://c1wmdqj278gh4" path="res://Art/TempArt/white.png" id="9_fayt5"]
+[ext_resource type="AudioStream" uid="uid://cr7jb577323aq" path="res://Sounds/finwalker_kill.wav" id="9_ioqrj"]
 [ext_resource type="FontFile" uid="uid://ty6tbqn57plb" path="res://Fonts/BlackMetalSans.ttf" id="10_eo3c8"]
 [ext_resource type="Script" uid="uid://54hgb6qvyx1m" path="res://Scripts/timer_label.gd" id="11_6vyu0"]
 [ext_resource type="Script" uid="uid://dvpa0jfvbg2hu" path="res://Scripts/error_manager.gd" id="12_s7iov"]
 [ext_resource type="Texture2D" uid="uid://cw5b5o3ydvbsh" path="res://Art/error_holder_draft1.png" id="13_hispb"]
-[ext_resource type="Texture2D" uid="uid://e6rl7jy3vfcx" path="res://Art/banana_error_draftr1.png" id="14_74c6g"]
 [ext_resource type="Texture2D" uid="uid://giuglswx0hdc" path="res://Art/TempArt/cracks_1.png" id="15_6ybcp"]
+[ext_resource type="Texture2D" uid="uid://bh01m3x74775n" path="res://Art/x_icon.png" id="15_f7v7o"]
 [ext_resource type="Texture2D" uid="uid://dtfil56emwfmj" path="res://Art/TempArt/cracks_2.png" id="16_6kbij"]
 [ext_resource type="Script" uid="uid://clov3lukjdj05" path="res://Scripts/fihctionary_button.gd" id="17_76jwi"]
 [ext_resource type="Texture2D" uid="uid://dean360ftdlib" path="res://Art/fihctionary-icon.png" id="18_fd8lx"]
+[ext_resource type="AudioStream" uid="uid://ior0hafjo248" path="res://Sounds/pressurecrack_sound.wav" id="19_10hpf"]
 [ext_resource type="Script" uid="uid://cv7d3ohvp3khw" path="res://Scripts/button_flavor.gd" id="19_tyw5h"]
 [ext_resource type="PackedScene" uid="uid://bwgcdcnp2hiu6" path="res://Scenes/scrolling_list.tscn" id="20_kbgbe"]
 [ext_resource type="Script" uid="uid://bq6xshstau75i" path="res://Scripts/finwalker_tracker_label.gd" id="21_5xc2f"]
+[ext_resource type="LabelSettings" uid="uid://c78qj6wt0xbjc" path="res://Fonts/Fihctionary_SmallFormat.tres" id="23_f7v7o"]
+[ext_resource type="PackedScene" uid="uid://cxk7la2dj1lkx" path="res://Scenes/pause_menu.tscn" id="27_6on06"]
 
 [sub_resource type="SegmentShape2D" id="SegmentShape2D_70o4s"]
 a = Vector2(-2888, -1700)
@@ -69,17 +74,17 @@ shader_parameter/offSetSpeed = Vector2(0.02, 0.1)
 shader_parameter/backGroundDirX = 0.01
 shader_parameter/backGroundDirY = 0.01
 
-[sub_resource type="LabelSettings" id="LabelSettings_qk0xr"]
+[sub_resource type="LabelSettings" id="LabelSettings_la8dv"]
 font = ExtResource("10_eo3c8")
 font_size = 64
 
-[sub_resource type="LabelSettings" id="LabelSettings_higff"]
+[sub_resource type="LabelSettings" id="LabelSettings_10hpf"]
 font = ExtResource("10_eo3c8")
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_nm8dd"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ioqrj"]
 size = Vector2(90, 100)
 
-[sub_resource type="LabelSettings" id="LabelSettings_76ew3"]
+[sub_resource type="LabelSettings" id="LabelSettings_6on06"]
 font = ExtResource("10_eo3c8")
 
 [node name="SunlightEnvironment" type="Node2D" unique_id=1552619959]
@@ -122,6 +127,12 @@ texture_scale = 0.7
 scale = Vector2(4, 4)
 texture = ExtResource("5_4gc6q")
 
+[node name="HarpoonShootSoundPlayer" type="AudioStreamPlayer2D" parent="CameraMoveRig/PlayerCam" unique_id=2022732844]
+stream = ExtResource("8_la8dv")
+
+[node name="DeathSoundPlayer" type="AudioStreamPlayer2D" parent="CameraMoveRig/PlayerCam" unique_id=417673234]
+stream = ExtResource("9_ioqrj")
+
 [node name="Top" type="Area2D" parent="." unique_id=2058118966 groups=["TopColl"]]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Top" unique_id=1742314863]
@@ -160,11 +171,11 @@ offset_bottom = 2544.0
 texture = ExtResource("9_fayt5")
 metadata/_edit_lock_ = true
 
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=11098716]
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1427590514]
 offset = Vector2(960, 540)
 transform = Transform2D(1, 0, 0, 1, 960, 540)
 
-[node name="TimerAndBar" type="Control" parent="CanvasLayer" unique_id=1805057109]
+[node name="TimerAndBar" type="Control" parent="CanvasLayer" unique_id=667681108]
 layout_mode = 3
 anchors_preset = 8
 anchor_left = 0.5
@@ -179,7 +190,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="TimerLabel" type="Label" parent="CanvasLayer/TimerAndBar" unique_id=1059422238]
+[node name="TimerLabel" type="Label" parent="CanvasLayer/TimerAndBar" unique_id=2094644538]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -193,19 +204,19 @@ offset_bottom = -385.0
 grow_horizontal = 2
 grow_vertical = 2
 text = "0:00"
-label_settings = SubResource("LabelSettings_qk0xr")
+label_settings = SubResource("LabelSettings_la8dv")
 horizontal_alignment = 1
 script = ExtResource("11_6vyu0")
 max_time = 75
 
-[node name="Timer" type="Timer" parent="CanvasLayer/TimerAndBar" unique_id=814754477]
+[node name="Timer" type="Timer" parent="CanvasLayer/TimerAndBar" unique_id=1528419914]
 autostart = true
 
-[node name="TimerForProgBarSmooth" type="Timer" parent="CanvasLayer/TimerAndBar" unique_id=832808603]
+[node name="TimerForProgBarSmooth" type="Timer" parent="CanvasLayer/TimerAndBar" unique_id=1402616907]
 wait_time = 0.1
 autostart = true
 
-[node name="OxygenBar" type="ProgressBar" parent="CanvasLayer/TimerAndBar" unique_id=572548867]
+[node name="OxygenBar" type="ProgressBar" parent="CanvasLayer/TimerAndBar" unique_id=546826432]
 layout_mode = 0
 offset_left = -256.0
 offset_top = -508.0
@@ -216,7 +227,7 @@ step = 0.1
 value = 100.0
 show_percentage = false
 
-[node name="OxygenLevelLabel" type="Label" parent="CanvasLayer/TimerAndBar" unique_id=4902469]
+[node name="OxygenLevelLabel" type="Label" parent="CanvasLayer/TimerAndBar" unique_id=1529383769]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -230,75 +241,78 @@ offset_bottom = -482.00003
 grow_horizontal = 2
 grow_vertical = 2
 text = "Oxygen Remaining:"
-label_settings = SubResource("LabelSettings_higff")
+label_settings = SubResource("LabelSettings_10hpf")
 horizontal_alignment = 1
 
-[node name="ErrorManager" type="Control" parent="CanvasLayer" unique_id=1495789086]
+[node name="ErrorManager" type="Control" parent="CanvasLayer" unique_id=1421125812]
 layout_mode = 3
 anchors_preset = 0
 mouse_filter = 2
 script = ExtResource("12_s7iov")
 
-[node name="ErrorHolder1" type="Sprite2D" parent="CanvasLayer/ErrorManager" unique_id=2136418250]
+[node name="ErrorHolder1" type="Sprite2D" parent="CanvasLayer/ErrorManager" unique_id=1934963336]
 texture_filter = 1
 position = Vector2(-70, -340)
 scale = Vector2(2, 2)
 texture = ExtResource("13_hispb")
 
-[node name="Banana" type="Sprite2D" parent="CanvasLayer/ErrorManager/ErrorHolder1" unique_id=2061030986]
+[node name="Banana" type="Sprite2D" parent="CanvasLayer/ErrorManager/ErrorHolder1" unique_id=1829041235]
 visible = false
-texture = ExtResource("14_74c6g")
+texture = ExtResource("15_f7v7o")
 
-[node name="ErrorHolder2" type="Sprite2D" parent="CanvasLayer/ErrorManager" unique_id=556635082]
+[node name="ErrorHolder2" type="Sprite2D" parent="CanvasLayer/ErrorManager" unique_id=2070596629]
 texture_filter = 1
 position = Vector2(0, -340)
 scale = Vector2(2, 2)
 texture = ExtResource("13_hispb")
 
-[node name="Banana2" type="Sprite2D" parent="CanvasLayer/ErrorManager/ErrorHolder2" unique_id=970267539]
+[node name="Banana2" type="Sprite2D" parent="CanvasLayer/ErrorManager/ErrorHolder2" unique_id=1378298976]
 visible = false
-texture = ExtResource("14_74c6g")
+texture = ExtResource("15_f7v7o")
 
-[node name="ErrorHolder3" type="Sprite2D" parent="CanvasLayer/ErrorManager" unique_id=1105229613]
+[node name="ErrorHolder3" type="Sprite2D" parent="CanvasLayer/ErrorManager" unique_id=208855499]
 texture_filter = 1
 position = Vector2(70, -340)
 scale = Vector2(2, 2)
 texture = ExtResource("13_hispb")
 
-[node name="Banana3" type="Sprite2D" parent="CanvasLayer/ErrorManager/ErrorHolder3" unique_id=550582661]
+[node name="Banana3" type="Sprite2D" parent="CanvasLayer/ErrorManager/ErrorHolder3" unique_id=93622332]
 visible = false
-texture = ExtResource("14_74c6g")
+texture = ExtResource("15_f7v7o")
 
-[node name="Cracks1" type="Sprite2D" parent="CanvasLayer/ErrorManager" unique_id=890547968]
+[node name="Cracks1" type="Sprite2D" parent="CanvasLayer/ErrorManager" unique_id=1071435813]
 visible = false
 top_level = true
 scale = Vector2(0.2, 0.2)
 texture = ExtResource("15_6ybcp")
 
-[node name="Cracks2" type="Sprite2D" parent="CanvasLayer/ErrorManager" unique_id=568073325]
+[node name="Cracks2" type="Sprite2D" parent="CanvasLayer/ErrorManager" unique_id=877553251]
 visible = false
 top_level = true
 scale = Vector2(0.2, 0.2)
 texture = ExtResource("16_6kbij")
 
-[node name="FihctionaryContain" type="Control" parent="CanvasLayer" unique_id=554235469]
+[node name="CrackSoundPlayer" type="AudioStreamPlayer2D" parent="CanvasLayer/ErrorManager" unique_id=54718311]
+stream = ExtResource("19_10hpf")
+
+[node name="FihctionaryContain" type="Control" parent="CanvasLayer" unique_id=1531326713]
 layout_mode = 3
 anchors_preset = 0
 mouse_filter = 2
 
-[node name="FihctionaryButton" type="Area2D" parent="CanvasLayer/FihctionaryContain" unique_id=821583114]
+[node name="FihctionaryButton" type="Area2D" parent="CanvasLayer/FihctionaryContain" unique_id=997838799]
 position = Vector2(848, 436)
 script = ExtResource("17_76jwi")
 
-[node name="Sprite2D" type="Sprite2D" parent="CanvasLayer/FihctionaryContain/FihctionaryButton" unique_id=964859611]
+[node name="Sprite2D" type="Sprite2D" parent="CanvasLayer/FihctionaryContain/FihctionaryButton" unique_id=959730354]
 texture_filter = 1
 scale = Vector2(2, 2)
 texture = ExtResource("18_fd8lx")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/FihctionaryContain/FihctionaryButton" unique_id=722468842]
-shape = SubResource("RectangleShape2D_nm8dd")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/FihctionaryContain/FihctionaryButton" unique_id=802953169]
+shape = SubResource("RectangleShape2D_ioqrj")
 
-[node name="ButtonFlavor" type="Node" parent="CanvasLayer/FihctionaryContain/FihctionaryButton" unique_id=1355611464]
+[node name="ButtonFlavor" type="Node" parent="CanvasLayer/FihctionaryContain/FihctionaryButton" unique_id=717063755]
 script = ExtResource("19_tyw5h")
 metadata/_custom_type_script = "uid://cv7d3ohvp3khw"
 
@@ -308,14 +322,31 @@ offset_top = 128.3
 offset_bottom = 128.3
 mouse_filter = 2
 
-[node name="FinwalkerTrackerLabel" type="Label" parent="CanvasLayer" unique_id=1634622183]
-offset_left = -932.0
-offset_top = -516.0
-offset_right = -795.0
-offset_bottom = -490.0
+[node name="FinwalkerTrackerLabel" type="Label" parent="CanvasLayer" unique_id=1708279773]
+offset_left = -69.0
+offset_top = -404.0
+offset_right = 68.0
+offset_bottom = -378.0
 text = "Finwalkers left: 0"
-label_settings = SubResource("LabelSettings_76ew3")
+label_settings = SubResource("LabelSettings_6on06")
 script = ExtResource("21_5xc2f")
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=1701034675]
+offset_left = -944.0
+offset_top = -524.0
+offset_right = -760.0
+offset_bottom = -450.0
+text = "WASD to move camera.
+Right-Click to zoom.
+Left-Click to shoot."
+label_settings = ExtResource("23_f7v7o")
+
+[node name="PauseMenu" parent="CanvasLayer" unique_id=246373613 instance=ExtResource("27_6on06")]
+visible = false
+offset_left = -960.0
+offset_top = -540.0
+offset_right = -960.0
+offset_bottom = -540.0
 
 [connection signal="timeout" from="CanvasLayer/TimerAndBar/Timer" to="CanvasLayer/TimerAndBar/TimerLabel" method="_on_timer_timeout"]
 [connection signal="timeout" from="CanvasLayer/TimerAndBar/TimerForProgBarSmooth" to="CanvasLayer/TimerAndBar/TimerLabel" method="_on_timer_for_prog_bar_smooth_timeout"]

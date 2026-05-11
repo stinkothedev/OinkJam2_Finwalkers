@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="FishClass" format=3 uid="uid://e3l5yqbutuui"]
+
+[ext_resource type="Texture2D" uid="uid://dl5pj730c1hkq" path="res://Art/new fish added/anglerfish.png" id="1_inxl2"]
+[ext_resource type="Script" uid="uid://dan8mo2t512bj" path="res://Fish Resources/FishClass.gd" id="1_m2fj7"]
+
+[resource]
+script = ExtResource("1_m2fj7")
+fish_name = "Angler Fish"
+fish_sprite = ExtResource("1_inxl2")
+can_spawn_midnight = true
+can_spawn_abyss = true
+can_spawn_trenches = true
+metadata/_custom_type_script = "uid://dan8mo2t512bj"

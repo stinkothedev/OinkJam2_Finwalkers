@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="FishClass" format=3 uid="uid://dg0brxrgh2c6t"]
+
+[ext_resource type="Texture2D" uid="uid://ddhiap4je6eg8" path="res://Art/new fish added/bassozetus.png" id="1_588n5"]
+[ext_resource type="Script" uid="uid://dan8mo2t512bj" path="res://Fish Resources/FishClass.gd" id="1_qpmr6"]
+
+[resource]
+script = ExtResource("1_qpmr6")
+fish_name = "Bassozetus"
+fish_sprite = ExtResource("1_588n5")
+can_spawn_trenches = true
+metadata/_custom_type_script = "uid://dan8mo2t512bj"

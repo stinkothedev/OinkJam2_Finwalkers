@@ -16,6 +16,9 @@
 [ext_resource type="Script" uid="uid://bf18aj6lwdwsv" path="res://Scenes/tutorial_area.gd" id="13_7467j"]
 [ext_resource type="PackedScene" uid="uid://bwgcdcnp2hiu6" path="res://Scenes/scrolling_list.tscn" id="15_2x1g0"]
 [ext_resource type="PackedScene" uid="uid://cnbybsvfyfppm" path="res://Scenes/tutorial.tscn" id="16_2x1g0"]
+[ext_resource type="Script" uid="uid://b45ebp3f373rl" path="res://Scenes/credits.gd" id="17_yxkem"]
+[ext_resource type="LabelSettings" uid="uid://xepgras5341h" path="res://Fonts/Fihctionary_BigFormat.tres" id="18_yxkem"]
+[ext_resource type="Script" uid="uid://cwipq1q4t5jw0" path="res://Scenes/quit_button.gd" id="19_7v4os"]
 
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_df05h"]
 
@@ -160,13 +163,59 @@ shape = SubResource("RectangleShape2D_riqfo")
 script = ExtResource("12_7467j")
 metadata/_custom_type_script = "uid://cv7d3ohvp3khw"
 
-[node name="ScrollingList" parent="." unique_id=803939928 instance=ExtResource("15_2x1g0")]
+[node name="FictionaryScrollingList" parent="." unique_id=803939928 instance=ExtResource("15_2x1g0")]
 visible = false
 
 [node name="TutorialList" parent="." unique_id=293854786 instance=ExtResource("16_2x1g0")]
 visible = false
 offset_left = 650.0
 offset_right = 650.0
+
+[node name="Credits" type="Button" parent="." unique_id=50851008]
+offset_left = 784.0
+offset_top = -504.0
+offset_right = 908.0
+offset_bottom = -446.0
+theme_override_fonts/font = ExtResource("1_853f1")
+theme_override_font_sizes/font_size = 32
+text = "Credits"
+script = ExtResource("17_yxkem")
+
+[node name="CreditsPanel" type="Control" parent="." unique_id=2062426072]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect" type="ColorRect" parent="CreditsPanel" unique_id=575677302]
+layout_mode = 0
+offset_left = 464.0
+offset_top = -440.0
+offset_right = 950.0
+offset_bottom = -290.0
+color = Color(0.5882353, 0.5882353, 0.5882353, 0.5882353)
+
+[node name="Label" type="Label" parent="CreditsPanel" unique_id=1543632012]
+layout_mode = 0
+offset_left = 470.0
+offset_top = -440.0
+offset_right = 941.0
+offset_bottom = -294.0
+text = "Design, programming, music: stinko
+Art: mcbrib, stinko
+
+All other assets used under CC0 license"
+label_settings = ExtResource("18_yxkem")
+
+[node name="QuitButton" type="Button" parent="." unique_id=585195310]
+offset_left = -64.0
+offset_top = 432.0
+offset_right = 67.0
+offset_bottom = 478.0
+theme_override_fonts/font = ExtResource("1_853f1")
+theme_override_font_sizes/font_size = 24
+text = "Quit Game"
+script = ExtResource("19_7v4os")
 
 [connection signal="pressed" from="SunlightButton" to="SunlightButton" method="_on_pressed"]
 [connection signal="pressed" from="TwilightButton" to="TwilightButton" method="_on_pressed"]
@@ -175,3 +224,5 @@ offset_right = 650.0
 [connection signal="pressed" from="TrenchButton" to="TrenchButton" method="_on_pressed"]
 [connection signal="input_event" from="FihctionaryContain/FihctionaryButton" to="FihctionaryContain/FihctionaryButton" method="_on_input_event"]
 [connection signal="input_event" from="Tutorial/TutorialArea" to="Tutorial/TutorialArea" method="_on_input_event"]
+[connection signal="pressed" from="Credits" to="Credits" method="_on_pressed"]
+[connection signal="pressed" from="QuitButton" to="QuitButton" method="_on_pressed"]

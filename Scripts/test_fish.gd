@@ -76,6 +76,7 @@ func _on_area_2d_input_event(viewport: Node, event: InputEvent, shape_idx: int) 
 			Global.current_mistakes += 1
 		else:
 			fish_spawner.current_evil_fish -= 1
+			camera.play_finwalker_kill_sound()
 		queue_free()
 
 ### Checks if the randomly selected fish can be spawned at this depth

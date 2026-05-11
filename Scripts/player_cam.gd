@@ -4,6 +4,9 @@ extends Camera2D
 #The code for the room positions and the arrays will likely need to go in a separate script: In the future it might be easier to 
 #Transfer the camera along with HUD rather than making a new one for each scene
 
+@onready var harpoon_shoot_sound_player: AudioStreamPlayer2D = $HarpoonShootSoundPlayer
+@onready var death_sound_player: AudioStreamPlayer2D = $DeathSoundPlayer
+
 var bubble_particles = preload("res://Particles/Particles_Bubbles.tscn")
 @onready var objects: Node = $"../../Objects"
 
@@ -45,9 +48,13 @@ func _process(delta: float) -> void:
 		self.zoom = lerp(self.zoom, Vector2(1, 1), 0.5)
 		
 	if Input.is_action_just_pressed("click"):
+		harpoon_shoot_sound_player.play()
 		var bubbles = bubble_particles.instantiate()
 		objects.add_child(bubbles)
 		var click_location = get_global_mouse_position()
 		print(click_location)
 		bubbles.global_position = click_location
 		bubbles.emitting = true
+	
+func play_finwalker_kill_sound():
+	death_sound_player.play()

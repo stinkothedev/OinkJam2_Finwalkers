@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="FishClass" format=3 uid="uid://bfca2ii68hnyo"]
+
+[ext_resource type="Texture2D" uid="uid://dm6u1j2hirgnw" path="res://Art/new fish added/dragonfish.png" id="1_amuqq"]
+[ext_resource type="Script" uid="uid://dan8mo2t512bj" path="res://Fish Resources/FishClass.gd" id="1_tmqlw"]
+
+[resource]
+script = ExtResource("1_tmqlw")
+fish_name = "Dragon Fish"
+fish_sprite = ExtResource("1_amuqq")
+metadata/_custom_type_script = "uid://dan8mo2t512bj"

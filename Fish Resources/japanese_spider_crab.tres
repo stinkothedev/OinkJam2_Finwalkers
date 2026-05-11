@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="FishClass" format=3 uid="uid://cardyq1wm6vor"]
+
+[ext_resource type="Script" uid="uid://dan8mo2t512bj" path="res://Fish Resources/FishClass.gd" id="1_0e46g"]
+[ext_resource type="Texture2D" uid="uid://csk7jiuhtgay0" path="res://Art/new fish added/japanese spider crab.png" id="1_01sxn"]
+
+[resource]
+script = ExtResource("1_0e46g")
+fish_name = "Japanese Spider Crab"
+fish_sprite = ExtResource("1_01sxn")
+can_spawn_trenches = true
+metadata/_custom_type_script = "uid://dan8mo2t512bj"

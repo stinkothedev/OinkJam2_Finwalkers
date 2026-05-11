@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="FishClass" format=3 uid="uid://fy0snpeu0dbg"]
+
+[ext_resource type="Texture2D" uid="uid://do2yf0qnrhikg" path="res://Art/new fish added/pufferfish.png" id="1_0lwry"]
+[ext_resource type="Script" uid="uid://dan8mo2t512bj" path="res://Fish Resources/FishClass.gd" id="1_ubqnk"]
+
+[resource]
+script = ExtResource("1_ubqnk")
+fish_name = "Pufferfish"
+fish_sprite = ExtResource("1_0lwry")
+can_spawn_abyss = true
+metadata/_custom_type_script = "uid://dan8mo2t512bj"

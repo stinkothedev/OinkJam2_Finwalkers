@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="FishClass" format=3 uid="uid://b0bcm13i3o11x"]
+
+[ext_resource type="Script" uid="uid://dan8mo2t512bj" path="res://Fish Resources/FishClass.gd" id="1_kr5ot"]
+[ext_resource type="Texture2D" uid="uid://cna6kjr7ogbe2" path="res://Art/new fish added/hatchetfish.png" id="1_ysti8"]
+
+[resource]
+script = ExtResource("1_kr5ot")
+fish_name = "Hatchet Fish"
+fish_sprite = ExtResource("1_ysti8")
+can_spawn_abyss = true
+metadata/_custom_type_script = "uid://dan8mo2t512bj"

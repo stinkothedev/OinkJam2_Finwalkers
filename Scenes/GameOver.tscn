@@ -8,6 +8,8 @@
 [ext_resource type="Script" uid="uid://b75q63uoxh8s0" path="res://Scripts/midnight_button.gd" id="5_a14ly"]
 [ext_resource type="Script" uid="uid://hv3kqoyxi62a" path="res://Scripts/abyss_button.gd" id="6_tr7xh"]
 [ext_resource type="Script" uid="uid://cc63w7eyj0x6m" path="res://Scripts/trench_button.gd" id="7_w0gmt"]
+[ext_resource type="Script" uid="uid://bldkx2deqwfdh" path="res://Scenes/main_menu_button.gd" id="9_a14ly"]
+[ext_resource type="Script" uid="uid://cwipq1q4t5jw0" path="res://Scenes/quit_button.gd" id="10_tr7xh"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_bnhvo"]
 font = ExtResource("1_k52d1")
@@ -108,8 +110,30 @@ text = "Try again?"
 label_settings = SubResource("LabelSettings_bnhvo")
 horizontal_alignment = 1
 
+[node name="MainMenuButton" type="Button" parent="." unique_id=1524715458]
+offset_left = -952.0
+offset_top = 400.0
+offset_right = -696.0
+offset_bottom = 483.0
+theme_override_fonts/font = ExtResource("1_k52d1")
+theme_override_font_sizes/font_size = 48
+text = "Main Menu"
+script = ExtResource("9_a14ly")
+
+[node name="QuitButton" type="Button" parent="." unique_id=362272507]
+offset_left = -896.0
+offset_top = 280.0
+offset_right = -765.0
+offset_bottom = 326.0
+theme_override_fonts/font = ExtResource("1_k52d1")
+theme_override_font_sizes/font_size = 24
+text = "Quit Game"
+script = ExtResource("10_tr7xh")
+
 [connection signal="pressed" from="SunlightButton" to="SunlightButton" method="_on_pressed"]
 [connection signal="pressed" from="TwilightButton" to="TwilightButton" method="_on_pressed"]
 [connection signal="pressed" from="MidnightButton" to="MidnightButton" method="_on_pressed"]
 [connection signal="pressed" from="AbyssButton" to="AbyssButton" method="_on_pressed"]
 [connection signal="pressed" from="TrenchButton" to="TrenchButton" method="_on_pressed"]
+[connection signal="pressed" from="MainMenuButton" to="MainMenuButton" method="_on_pressed"]
+[connection signal="pressed" from="QuitButton" to="QuitButton" method="_on_pressed"]

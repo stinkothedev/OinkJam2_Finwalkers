@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="FishClass" format=3 uid="uid://c18kjgydaarti"]
+
+[ext_resource type="Script" uid="uid://dan8mo2t512bj" path="res://Fish Resources/FishClass.gd" id="1_g03ub"]
+[ext_resource type="Texture2D" uid="uid://cwi8oxy7r4jff" path="res://Art/new fish added/coryphaenids rudis.png" id="1_m32tm"]
+
+[resource]
+script = ExtResource("1_g03ub")
+fish_name = "Coryphaenids Rudis"
+fish_sprite = ExtResource("1_m32tm")
+can_spawn_trenches = true
+metadata/_custom_type_script = "uid://dan8mo2t512bj"
