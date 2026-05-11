@@ -295,3 +295,13 @@ Trenches = 4
 - Added all current evil traits to Fihctionary
 - Added all current fish to Fihctionary
 - Create a small tutorial at Main Menu
+
+## Day 10 - 5/11
+- Added credits button on main menu
+- Added small tutorial text in level
+- Adjusted position of finwalker tracker -Finished win screen, with main menu button
+- Updated error icon
+- Added sounds for clicking, eliminating finwalker, and making a mistake
+- Added quit button at certain menus
+- Added pause menu with quit, main menu, and volume slider
+- Added 27 new fish
