@@ -1,7 +1,7 @@
 # OinkJam2_Finwalkers
 Repo for Finwalkers, an entry for Oink Game Jam 2
-Design, programming, music: stinko
-Art: mcbrib, stinko
+- Design, programming, music: stinko
+- Art: mcbrib, stinko
 
 ## Day 1 (4/30)
 - Initial planning and prep was done- document will be attached at the bottom of this daily log.
