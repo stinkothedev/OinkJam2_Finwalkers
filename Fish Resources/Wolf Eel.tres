@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="FishClass" format=3 uid="uid://8nmrf5qq2xie"]
+
+[ext_resource type="Script" uid="uid://dan8mo2t512bj" path="res://Fish Resources/FishClass.gd" id="1_aji6g"]
+[ext_resource type="Texture2D" uid="uid://cpoqrx1r32y0n" path="res://Art/Wolf Eel.png" id="1_gbamh"]
+
+[resource]
+script = ExtResource("1_aji6g")
+fish_name = "Wolf Eel"
+fish_sprite = ExtResource("1_gbamh")
+can_spawn_twilight = true
+can_spawn_midnight = true
+metadata/_custom_type_script = "uid://dan8mo2t512bj"

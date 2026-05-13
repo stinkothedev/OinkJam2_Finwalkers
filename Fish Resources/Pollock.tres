@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="FishClass" format=3 uid="uid://wjduf23yyh6b"]
+
+[ext_resource type="Texture2D" uid="uid://xokna7fowow2" path="res://Art/Pollock.png" id="1_1nf6l"]
+[ext_resource type="Script" uid="uid://dan8mo2t512bj" path="res://Fish Resources/FishClass.gd" id="1_vixbs"]
+
+[resource]
+script = ExtResource("1_vixbs")
+fish_name = "Pollock"
+fish_sprite = ExtResource("1_1nf6l")
+can_spawn_sunlight = true
+can_spawn_twilight = true
+metadata/_custom_type_script = "uid://dan8mo2t512bj"

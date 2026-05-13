@@ -69,5 +69,24 @@ var fish_list : Array[FishClass] = [
 	preload("res://Fish Resources/blobfish.tres"),
 	preload("res://Fish Resources/octopus.tres"),
 	preload("res://Fish Resources/tomopteris_worm.tres"),
-	preload("res://Fish Resources/hogfish.tres")
+	preload("res://Fish Resources/hogfish.tres"),
+	preload("res://Fish Resources/Carp.tres"),
+	preload("res://Fish Resources/Capelin.tres"),
+	preload("res://Fish Resources/Pollock.tres"),
+	preload("res://Fish Resources/Sea Horse.tres"),
+	preload("res://Fish Resources/Turtle.tres"),
+	preload("res://Fish Resources/Wahoo.tres"),
+	preload("res://Fish Resources/Great White Shark.tres"),
+	preload("res://Fish Resources/Blue Tang.tres"),
+	preload("res://Fish Resources/Stingray.tres"),
+	preload("res://Fish Resources/Sturgeon.tres"),
+	preload("res://Fish Resources/Lobster.tres"),
+	preload("res://Fish Resources/Crab.tres"),
+	preload("res://Fish Resources/LanternFish.tres"),
+	preload("res://Fish Resources/Vampire Squid.tres"),
+	preload("res://Fish Resources/Gigantocypris.tres"),
+	preload("res://Fish Resources/Swordfish.tres"),
+	preload("res://Fish Resources/Wolf Eel.tres"),
+	preload("res://Fish Resources/Catshark.tres")
+
 ]
