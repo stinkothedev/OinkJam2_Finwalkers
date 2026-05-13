@@ -12,8 +12,6 @@
 [ext_resource type="AudioStream" uid="uid://ior0hafjo248" path="res://Sounds/pressurecrack_sound.wav" id="9_5rd25"]
 [ext_resource type="AudioStream" uid="uid://cr7jb577323aq" path="res://Sounds/finwalker_kill.wav" id="9_4360b"]
 [ext_resource type="Shader" uid="uid://chhu1n1pkpq4o" path="res://Shaders/2d_water.gdshader" id="9_fahnt"]
-[ext_resource type="Texture2D" uid="uid://giuglswx0hdc" path="res://Art/TempArt/cracks_1.png" id="9_xix5s"]
-[ext_resource type="Texture2D" uid="uid://dtfil56emwfmj" path="res://Art/TempArt/cracks_2.png" id="10_3kf0f"]
 [ext_resource type="Texture2D" uid="uid://c1wmdqj278gh4" path="res://Art/TempArt/white.png" id="10_s02gn"]
 [ext_resource type="Script" uid="uid://cv7d3ohvp3khw" path="res://Scripts/button_flavor.gd" id="12_xe1be"]
 [ext_resource type="FontFile" uid="uid://ty6tbqn57plb" path="res://Fonts/BlackMetalSans.ttf" id="13_avfp4"]
@@ -21,7 +19,9 @@
 [ext_resource type="Script" uid="uid://dvpa0jfvbg2hu" path="res://Scripts/error_manager.gd" id="15_oi0m8"]
 [ext_resource type="Texture2D" uid="uid://bh01m3x74775n" path="res://Art/x_icon.png" id="15_vlkcm"]
 [ext_resource type="Texture2D" uid="uid://cw5b5o3ydvbsh" path="res://Art/error_holder_draft1.png" id="16_wvw54"]
+[ext_resource type="Texture2D" uid="uid://bgjb3vcbxhw08" path="res://Art/cracks_rev_1.png" id="18_4360b"]
 [ext_resource type="Script" uid="uid://clov3lukjdj05" path="res://Scripts/fihctionary_button.gd" id="18_ijug0"]
+[ext_resource type="Texture2D" uid="uid://c2tnaq33e5yj2" path="res://Art/cracks_rev_2.png" id="19_fahnt"]
 [ext_resource type="Texture2D" uid="uid://dean360ftdlib" path="res://Art/fihctionary-icon.png" id="19_ovb48"]
 [ext_resource type="PackedScene" uid="uid://bwgcdcnp2hiu6" path="res://Scenes/scrolling_list.tscn" id="20_jccqh"]
 [ext_resource type="Script" uid="uid://bq6xshstau75i" path="res://Scripts/finwalker_tracker_label.gd" id="21_u5e8x"]
@@ -156,7 +156,7 @@ shape = SubResource("SegmentShape2D_qbdml")
 
 [node name="FishSpawner" parent="." unique_id=465246732 instance=ExtResource("8_4360b")]
 total_num_of_fish = 100
-total_num_of_evil_fish = 99
+total_num_of_evil_fish = 5
 
 [node name="Objects" type="Node" parent="." unique_id=1585093953]
 
@@ -282,14 +282,16 @@ texture = ExtResource("15_vlkcm")
 [node name="Cracks1" type="Sprite2D" parent="CanvasLayer/ErrorManager" unique_id=890547968]
 visible = false
 top_level = true
-scale = Vector2(0.2, 0.2)
-texture = ExtResource("9_xix5s")
+texture_filter = 1
+scale = Vector2(2.1, 2.1)
+texture = ExtResource("18_4360b")
 
 [node name="Cracks2" type="Sprite2D" parent="CanvasLayer/ErrorManager" unique_id=568073325]
 visible = false
 top_level = true
-scale = Vector2(0.2, 0.2)
-texture = ExtResource("10_3kf0f")
+texture_filter = 1
+scale = Vector2(2.1, 2.1)
+texture = ExtResource("19_fahnt")
 
 [node name="CrackSoundPlayer" type="AudioStreamPlayer2D" parent="CanvasLayer/ErrorManager" unique_id=1188050076]
 stream = ExtResource("9_5rd25")

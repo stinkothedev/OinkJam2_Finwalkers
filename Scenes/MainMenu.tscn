@@ -19,6 +19,8 @@
 [ext_resource type="Script" uid="uid://b45ebp3f373rl" path="res://Scenes/credits.gd" id="17_yxkem"]
 [ext_resource type="LabelSettings" uid="uid://xepgras5341h" path="res://Fonts/Fihctionary_BigFormat.tres" id="18_yxkem"]
 [ext_resource type="Script" uid="uid://cwipq1q4t5jw0" path="res://Scenes/quit_button.gd" id="19_7v4os"]
+[ext_resource type="PackedScene" uid="uid://d8kivebla40e" path="res://Scenes/volume_slider.tscn" id="20_m7n2d"]
+[ext_resource type="LabelSettings" uid="uid://c78qj6wt0xbjc" path="res://Fonts/Fihctionary_SmallFormat.tres" id="21_65hh5"]
 
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_df05h"]
 
@@ -216,6 +218,21 @@ theme_override_fonts/font = ExtResource("1_853f1")
 theme_override_font_sizes/font_size = 24
 text = "Quit Game"
 script = ExtResource("19_7v4os")
+
+[node name="VolumeSlider" parent="." unique_id=1512417272 instance=ExtResource("20_m7n2d")]
+offset_left = -592.0
+offset_top = 500.0
+offset_right = -308.0
+offset_bottom = 524.0
+
+[node name="Label" type="Label" parent="VolumeSlider" unique_id=1266912079]
+layout_mode = 0
+offset_left = 88.0
+offset_top = -36.0
+offset_right = 205.0
+offset_bottom = -10.0
+text = "Master Volume"
+label_settings = ExtResource("21_65hh5")
 
 [connection signal="pressed" from="SunlightButton" to="SunlightButton" method="_on_pressed"]
 [connection signal="pressed" from="TwilightButton" to="TwilightButton" method="_on_pressed"]

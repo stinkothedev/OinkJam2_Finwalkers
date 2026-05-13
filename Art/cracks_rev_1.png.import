@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://giuglswx0hdc"
-path="res://.godot/imported/cracks_1.png-c0ab01bb431770cd0c3f2f3ef430deee.ctex"
+uid="uid://bgjb3vcbxhw08"
+path="res://.godot/imported/cracks_rev_1.png-759ad8ea5a30b5756ee71cd10635c17e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/TempArt/cracks_1.png"
-dest_files=["res://.godot/imported/cracks_1.png-c0ab01bb431770cd0c3f2f3ef430deee.ctex"]
+source_file="res://Art/cracks_rev_1.png"
+dest_files=["res://.godot/imported/cracks_rev_1.png-759ad8ea5a30b5756ee71cd10635c17e.ctex"]
 
 [params]
 

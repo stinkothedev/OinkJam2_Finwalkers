@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dtfil56emwfmj"
-path="res://.godot/imported/cracks_2.png-56a8dbe13741b0e95906666548e19331.ctex"
+uid="uid://lgkghdn8yo24"
+path="res://.godot/imported/finwalkers_logo1.png-093939f77268ce3d33e047d1cfa6e94d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/TempArt/cracks_2.png"
-dest_files=["res://.godot/imported/cracks_2.png-56a8dbe13741b0e95906666548e19331.ctex"]
+source_file="res://Art/finwalkers_logo1.png"
+dest_files=["res://.godot/imported/finwalkers_logo1.png-093939f77268ce3d33e047d1cfa6e94d.ctex"]
 
 [params]
 
