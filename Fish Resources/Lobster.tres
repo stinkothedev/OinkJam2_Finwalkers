@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="FishClass" format=3 uid="uid://b8ylxidp7oq42"]
+
+[ext_resource type="Texture2D" uid="uid://d0vdicrkvlemt" path="res://Art/lobster.png" id="1_e1prq"]
+[ext_resource type="Script" uid="uid://dan8mo2t512bj" path="res://Fish Resources/FishClass.gd" id="1_itghi"]
+
+[resource]
+script = ExtResource("1_itghi")
+fish_name = "Lobster"
+fish_sprite = ExtResource("1_e1prq")
+can_spawn_sunlight = true
+can_spawn_twilight = true
+can_spawn_midnight = true
+metadata/_custom_type_script = "uid://dan8mo2t512bj"

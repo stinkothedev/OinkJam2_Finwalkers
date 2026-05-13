@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="FishClass" format=3 uid="uid://cj57via5p8kkl"]
+
+[ext_resource type="Texture2D" uid="uid://c83alustvferr" path="res://Art/Gigantocypris.png" id="1_74iai"]
+[ext_resource type="Script" uid="uid://dan8mo2t512bj" path="res://Fish Resources/FishClass.gd" id="1_qyj3s"]
+
+[resource]
+script = ExtResource("1_qyj3s")
+fish_name = "Gigantocypris"
+fish_sprite = ExtResource("1_74iai")
+can_spawn_twilight = true
+can_spawn_midnight = true
+metadata/_custom_type_script = "uid://dan8mo2t512bj"

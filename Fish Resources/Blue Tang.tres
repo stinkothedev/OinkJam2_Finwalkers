@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="FishClass" format=3 uid="uid://dssdfopgcmohb"]
+
+[ext_resource type="Texture2D" uid="uid://bnuwbjhld1e0l" path="res://Art/BlueTang.png" id="1_bohsg"]
+[ext_resource type="Script" uid="uid://dan8mo2t512bj" path="res://Fish Resources/FishClass.gd" id="1_fvj4h"]
+
+[resource]
+script = ExtResource("1_fvj4h")
+fish_name = "Blue Tang"
+fish_sprite = ExtResource("1_bohsg")
+can_spawn_sunlight = true
+can_spawn_twilight = true
+metadata/_custom_type_script = "uid://dan8mo2t512bj"

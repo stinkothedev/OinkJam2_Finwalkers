@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="FishClass" format=3 uid="uid://cixcxthuq048f"]
+
+[ext_resource type="Texture2D" uid="uid://bmaqcj3tmpdv3" path="res://Art/Turtle.png" id="1_sv0qp"]
+[ext_resource type="Script" uid="uid://dan8mo2t512bj" path="res://Fish Resources/FishClass.gd" id="1_xmkwt"]
+
+[resource]
+script = ExtResource("1_xmkwt")
+fish_name = "Turtle"
+fish_sprite = ExtResource("1_sv0qp")
+can_spawn_sunlight = true
+can_spawn_twilight = true
+metadata/_custom_type_script = "uid://dan8mo2t512bj"

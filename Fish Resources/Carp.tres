@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="FishClass" format=3 uid="uid://bpn65pyiuucm1"]
+
+[ext_resource type="Script" uid="uid://dan8mo2t512bj" path="res://Fish Resources/FishClass.gd" id="1_msxhp"]
+[ext_resource type="Texture2D" uid="uid://d1awoarpxckjk" path="res://Art/Carp.png" id="1_xkpuu"]
+
+[resource]
+script = ExtResource("1_msxhp")
+fish_name = "Carp"
+fish_sprite = ExtResource("1_xkpuu")
+can_spawn_sunlight = true
+can_spawn_twilight = true
+metadata/_custom_type_script = "uid://dan8mo2t512bj"

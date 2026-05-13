@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="FishClass" format=3 uid="uid://df16psrjykacd"]
+
+[ext_resource type="Script" uid="uid://dan8mo2t512bj" path="res://Fish Resources/FishClass.gd" id="1_etmuh"]
+[ext_resource type="Texture2D" uid="uid://c8sw0q12qihco" path="res://Art/Capelin.png" id="1_w1bug"]
+
+[resource]
+script = ExtResource("1_etmuh")
+fish_name = "Capelin"
+fish_sprite = ExtResource("1_w1bug")
+can_spawn_sunlight = true
+can_spawn_twilight = true
+metadata/_custom_type_script = "uid://dan8mo2t512bj"
