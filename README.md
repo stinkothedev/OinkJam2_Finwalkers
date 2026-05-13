@@ -305,3 +305,13 @@ Trenches = 4
 - Added quit button at certain menus
 - Added pause menu with quit, main menu, and volume slider
 - Added 27 new fish
+
+## Day 11 - 5/13
+- Fixed a bug where friendly fish only spawned at center map
+- Added all remaining fish to game and Fihctionary
+- Adjusted evil fish spawn rate to actually make sense/no longer test parameters
+- Added basic particles for killing a finwalker
+- Swapped crack texture- seemed to be bogging down performance
+- Identified issue with turning off v-sync (caused game to act extremely funny)- leaving v-sync on as default/forced value
+
+- P.S, I noticed lots of weird issues and conflicts when exporting the build- of course on the last day. Most of them were too weird and seemed too indepth to fix on such a tight schedule, so game is being shipped as is.
