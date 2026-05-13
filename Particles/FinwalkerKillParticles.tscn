@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://bkm58cvewt5dw"]
+
+[ext_resource type="Texture2D" uid="uid://bla3wfuultqv0" path="res://Art/finwalker_kill_particle.png" id="1_c6mu7"]
+[ext_resource type="Script" uid="uid://bgsu43rvn8ios" path="res://Particles/finwalker_kill_particles.gd" id="2_c526b"]
+
+[sub_resource type="Gradient" id="Gradient_43v5c"]
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_e4p0y"]
+gradient = SubResource("Gradient_43v5c")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_6tyu1"]
+particle_flag_disable_z = true
+initial_velocity_min = -50.0
+initial_velocity_max = 50.0
+angular_velocity_min = -104.19001
+angular_velocity_max = 55.809982
+orbit_velocity_min = -0.10399991
+orbit_velocity_max = 0.1030001
+gravity = Vector3(0, 0, 0)
+scale_min = 2.0
+scale_max = 3.0
+color_ramp = SubResource("GradientTexture1D_e4p0y")
+
+[node name="FinwalkerParticles" type="GPUParticles2D" unique_id=1307988917]
+texture_filter = 1
+emitting = false
+texture = ExtResource("1_c6mu7")
+lifetime = 3.0
+one_shot = true
+explosiveness = 1.0
+randomness = 0.1
+process_material = SubResource("ParticleProcessMaterial_6tyu1")
+script = ExtResource("2_c526b")
+
+[node name="Timer" type="Timer" parent="." unique_id=1768313996]
+wait_time = 5.0
+one_shot = true
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

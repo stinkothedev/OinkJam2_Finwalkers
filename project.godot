@@ -11,8 +11,10 @@ config_version=5
 [application]
 
 config/name="Finwalkers"
+config/description="Finwalkers"
 run/main_scene="uid://c1ke7omglxx57"
 config/features=PackedStringArray("4.6", "Forward Plus")
+config/icon="uid://lgkghdn8yo24"
 
 [autoload]
 

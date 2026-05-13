@@ -29,9 +29,11 @@ var med_evil_allowed : bool
 var hard_evil_allowed : bool
 
 
-
-
 func _ready() -> void:
+	### Limits spawn area for fish, spawns fish
+	var random_x_pos = randi_range(-Global.sector_hor_bound, Global.sector_hor_bound)
+	var random_y_pos = randi_range(-Global.sector_vert_bound, Global.sector_vert_bound)
+	self.global_position = Vector2(random_x_pos, random_y_pos)
 	
 	if am_i_evil == true:
 		determine_evil_trait()
@@ -50,6 +52,8 @@ func _ready() -> void:
 
 ### Controls the movement of fish (has to be physics since its character body)
 func _physics_process(delta: float) -> void:
+
+	
 	var direction = Vector2(random_hor_val, random_vert_val)
 	velocity = direction * speed
 	look_at(position + velocity)
@@ -77,6 +81,7 @@ func _on_area_2d_input_event(viewport: Node, event: InputEvent, shape_idx: int) 
 		else:
 			fish_spawner.current_evil_fish -= 1
 			camera.play_finwalker_kill_sound()
+			camera.play_finwalker_kill_particles(global_position)
 		queue_free()
 
 ### Checks if the randomly selected fish can be spawned at this depth
@@ -132,10 +137,7 @@ func determine_evil_trait():
 		"unregistered_fish":
 			unregistered_fish(self)
 					
-	### Limits spawn area for fish, spawns fish
-	var random_x_pos = randi_range(-Global.sector_hor_bound, Global.sector_hor_bound)
-	var random_y_pos = randi_range(-Global.sector_vert_bound, Global.sector_vert_bound)
-	self.global_position = Vector2(random_x_pos, random_y_pos)
+
 		
 		
 ### NOTE: All the functions below handle creating the 'evil trait'

@@ -7,7 +7,8 @@ extends Camera2D
 @onready var harpoon_shoot_sound_player: AudioStreamPlayer2D = $HarpoonShootSoundPlayer
 @onready var death_sound_player: AudioStreamPlayer2D = $DeathSoundPlayer
 
-var bubble_particles = preload("res://Particles/Particles_Bubbles.tscn")
+@onready var bubble_particles = preload("res://Particles/Particles_Bubbles.tscn")
+@onready var kill_particles = preload("res://Particles/FinwalkerKillParticles.tscn")
 @onready var objects: Node = $"../../Objects"
 
 @export var flashlight_on : bool
@@ -58,3 +59,9 @@ func _process(delta: float) -> void:
 	
 func play_finwalker_kill_sound():
 	death_sound_player.play()
+
+func play_finwalker_kill_particles(fish_pos):
+	var particles = kill_particles.instantiate()
+	objects.add_child(particles)
+	particles.global_position = fish_pos
+	particles.emitting = true
